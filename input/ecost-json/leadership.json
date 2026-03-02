@@ -1,0 +1,242 @@
+{
+  "metadata": {
+    "action": "CA19130",
+    "action_name": "Fintech and Artificial Intelligence in Finance - Towards a transparent financial industry (FinAI)",
+    "action_status": "Complete",
+    "source": "COST e-services portal",
+    "source_url": "https://e-services.cost.eu/action/CA19130/leadership-positions",
+    "extracted_date": "2026-01-02T20:36:06.574440",
+    "pdf_file": "Leadership_Positions.pdf"
+  },
+  "grant_periods": [
+    {
+      "period": 1,
+      "start": "2020-11-01",
+      "end": "2021-10-31",
+      "institution": "Zurich University of Applied Sciences",
+      "status": "Closed"
+    },
+    {
+      "period": 2,
+      "start": "2021-11-01",
+      "end": "2022-05-31",
+      "institution": "Zurich University of Applied Sciences",
+      "status": "Closed"
+    },
+    {
+      "period": 3,
+      "start": "2022-06-01",
+      "end": "2022-10-31",
+      "institution": "Bern University of Applied Sciences",
+      "status": "Closed"
+    },
+    {
+      "period": 4,
+      "start": "2022-11-01",
+      "end": "2023-10-31",
+      "institution": "Bern University of Applied Sciences",
+      "status": "Closed"
+    },
+    {
+      "period": 5,
+      "start": "2023-11-01",
+      "end": "2024-09-13",
+      "institution": "Bern University of Applied Sciences",
+      "status": "Closed"
+    }
+  ],
+  "core_leadership": [
+    {
+      "title": "Action Chair",
+      "current_holder": "Prof Jorg Osterrieder",
+      "history": []
+    },
+    {
+      "title": "Action Vice-Chair",
+      "current_holder": "Prof Valerio Poti",
+      "history": []
+    },
+    {
+      "title": "Current GH Scientific Representative",
+      "current_holder": "Prof Branka Hadji Misheva",
+      "history": []
+    },
+    {
+      "title": "Current GH Manager",
+      "current_holder": "Prof Branka Hadji Misheva",
+      "history": []
+    }
+  ],
+  "working_groups": [
+    {
+      "number": 1,
+      "title": "Transparency in FinTech",
+      "leader": "Prof Wolfgang Hardle",
+      "participants": 281
+    },
+    {
+      "number": 2,
+      "title": "Transparent versus Black Box Decision-Support Models in the Financial Industry",
+      "leader": "Prof Petre Lameski",
+      "participants": 254
+    },
+    {
+      "number": 3,
+      "title": "Transparency into Investment Product Performance for Clients",
+      "leader": "Prof Peter Schwendner",
+      "participants": 223
+    }
+  ],
+  "coordinators": [
+    {
+      "title": "Science Communication Coordinator",
+      "current_holder": "Dr Ioana Coita",
+      "start_date": "2024-03-07",
+      "history": [
+        {
+          "name": "Prof Alessia Paccagnini",
+          "start": "2021-04-22",
+          "end": "2024-03-07"
+        },
+        {
+          "name": "Dr Anita Pelle",
+          "start": "2020-09-15",
+          "end": "2021-04-22"
+        }
+      ]
+    },
+    {
+      "title": "Grant Awarding Coordinator",
+      "current_holder": "Prof Codruta MARE",
+      "start_date": "2022-03-03",
+      "history": []
+    }
+  ],
+  "other_positions": [
+    {
+      "title": "Diversity team co-leader",
+      "current_holders": [
+        "Prof Claudia Tarantola",
+        "Prof Alessia Paccagnini",
+        "Dr Galena Pisoni"
+      ],
+      "start_date": "2022-03-03",
+      "history": [
+        {
+          "name": "Prof Alessandra Tanda",
+          "start": "2022-03-03",
+          "end": "2022-05-17"
+        }
+      ]
+    },
+    {
+      "title": "Scientific Advisory Board coordinator",
+      "current_holders": [
+        "Prof Valerio Poti"
+      ],
+      "start_date": "2022-08-01",
+      "history": []
+    },
+    {
+      "title": "Technical Coordinator",
+      "current_holders": [
+        "Prof Ronald Hochreiter"
+      ],
+      "start_date": "2022-03-03",
+      "history": []
+    },
+    {
+      "title": "Working Group 2 co-leader",
+      "current_holders": [
+        "Dr Kristina Sutiene"
+      ],
+      "start_date": "2022-03-03",
+      "history": []
+    },
+    {
+      "title": "Diversity team leader",
+      "current_holders": [
+        "Prof Alessandra Tanda"
+      ],
+      "start_date": "2022-05-17",
+      "history": [
+        {
+          "name": "Dr Galena Pisoni",
+          "start": "2022-03-04",
+          "end": "2022-05-17"
+        },
+        {
+          "name": "Prof Codruta MARE",
+          "start": "2022-03-03",
+          "end": "2022-03-04"
+        }
+      ]
+    },
+    {
+      "title": "Virtual Networking Support Manager",
+      "current_holders": [
+        "Prof Codruta MARE"
+      ],
+      "start_date": "2023-04-17",
+      "history": [
+        {
+          "name": "Mr Vasile Strat",
+          "start": "2022-07-07",
+          "end": "2023-04-17"
+        }
+      ]
+    },
+    {
+      "title": "Chief Privacy Officer",
+      "current_holders": [
+        "Dr Maria Moloney"
+      ],
+      "start_date": "2023-03-23",
+      "history": []
+    },
+    {
+      "title": "STSM Coordinator",
+      "current_holders": [
+        "Dr Catarina Silva",
+        "Dr Roman Matkovskyy"
+      ],
+      "start_date": "2024-03-07",
+      "history": [
+        {
+          "name": "Prof Codruta MARE",
+          "start": "2021-11-02",
+          "end": "2023-04-17"
+        }
+      ]
+    },
+    {
+      "title": "Virtual Grant Co-Coordinator",
+      "current_holders": [
+        "Dr Karolina Bolesta"
+      ],
+      "start_date": "2023-06-17",
+      "history": []
+    },
+    {
+      "title": "WG1 Co-Leader",
+      "current_holders": [
+        "Prof Daniel Traian Pele"
+      ],
+      "start_date": "2024-03-07",
+      "history": []
+    },
+    {
+      "title": "ITC CG Coordinator",
+      "current_holders": [
+        "Prof Enis Kayis"
+      ],
+      "start_date": "2021-11-02",
+      "history": []
+    }
+  ],
+  "mc_observers": [],
+  "statistics": {
+    "total_wg_participants": 758,
+    "initial_fsac_percentage": 15
+  }
+}

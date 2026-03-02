@@ -1,0 +1,317 @@
+[
+  {
+    "event_type": "meeting",
+    "event_id": "GP1_M19",
+    "title": "WG2 Workshop and Meeting in Skopje, North Macedonia",
+    "location": "Skopje / North Macedonia",
+    "date": "15/10/2021",
+    "grant_period": 1,
+    "amount": 500.0
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP1_M21",
+    "title": "COST FinAI Annual Meeting in Bucharest",
+    "location": "Bucharest / Romania",
+    "date": "28/10/2021",
+    "grant_period": 1,
+    "amount": 440.0
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP2_M1",
+    "title": "ML approaches Finance and Management",
+    "location": "Berlin / Germany",
+    "date": "24/03/2022",
+    "grant_period": 2,
+    "amount": 2000.0
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP2_M2",
+    "title": "WG1 meeting",
+    "location": "Rennes / France",
+    "date": "08/04/2022",
+    "grant_period": 2,
+    "amount": 2000.0
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP2_M3",
+    "title": "Technology, Innovation and Stability: New Directions in Finance (TINFIN)",
+    "location": "Zagreb / Croatia",
+    "date": "05/05/2022",
+    "grant_period": 2,
+    "amount": 3000.0
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP2_M4",
+    "title": "COST FinAI Diversity research workshop",
+    "location": "Naples / Italy",
+    "date": "16/05/2022",
+    "grant_period": 2,
+    "amount": 3000.0
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP3_M1",
+    "title": "COST FinAI - The 5th International conference on economics and social sciences",
+    "location": "Bucharest / Romania",
+    "date": "16/06/2022",
+    "grant_period": 3,
+    "amount": 1000.0
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP3_M3",
+    "title": "COST FinAI Research Workshop on Transparency in Financial Markets, Core group",
+    "location": "Enschede / Netherlands",
+    "date": "22/08/2022",
+    "grant_period": 3,
+    "amount": 6000.0
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP3_M4",
+    "title": "Women in Fintech and Artificial Intelligence",
+    "location": "Tirana / Albania",
+    "date": "21/09/2022",
+    "grant_period": 3,
+    "amount": 3000.0
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP3_M5",
+    "title": "European COST Conference on Artificial Intelligence in Finance",
+    "location": "Bern / Switzerland",
+    "date": "30/09/2022",
+    "grant_period": 3,
+    "amount": 6000.0
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP3_M6",
+    "title": "COST FinAI Transparency in Finance",
+    "location": "Utrecht / Netherlands",
+    "date": "05/10/2022",
+    "grant_period": 3,
+    "amount": 6000.0
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP3_M7",
+    "title": "Working group meeting - Action Deliverables and goals",
+    "location": "Skopje / North Macedonia",
+    "date": "10/10/2022",
+    "grant_period": 3,
+    "amount": 1000.0
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP3_M8",
+    "title": "Brno Workshop on Artificial Intelligence in Finance",
+    "location": "Brno / Czechia",
+    "date": "21/10/2022",
+    "grant_period": 3,
+    "amount": 500.0
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP3_M9",
+    "title": "Fintech across Europe and in Romania",
+    "location": "Bucharest / Romania",
+    "date": "28/10/2022",
+    "grant_period": 3,
+    "amount": 1000.0
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP4_M1",
+    "title": "Diversity challenges and stakeholders' engagement",
+    "location": "Cluj Napoca / Romania",
+    "date": "01/02/2023",
+    "grant_period": 4,
+    "amount": 2000.0
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP4_M2",
+    "title": "Diversity challenges for a sustainable Fintech",
+    "location": "Pavia / Italy",
+    "date": "13/04/2023",
+    "grant_period": 4,
+    "amount": 1000.0
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP4_M4",
+    "title": "Women in Fintech III - Portugal",
+    "location": "Lisbon / Portugal",
+    "date": "01/06/2023",
+    "grant_period": 4,
+    "amount": 1000.0
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP4_M5",
+    "title": "Nordic AI and Fintech",
+    "location": "Helsinki / Finland",
+    "date": "10/07/2023",
+    "grant_period": 4,
+    "amount": 1141.6
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP4_M6",
+    "title": "Machine Learning, Artificial Intelligence and Data Protection in Fintech Conference",
+    "location": "Horta Faial Azores / Portugal",
+    "date": "03/09/2023",
+    "grant_period": 4,
+    "amount": 930.0
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP4_M7",
+    "title": "COST FinAI - Fintech and AI in Finance - MC, WG and Core group meeting",
+    "location": "Bern / Switzerland",
+    "date": "27/09/2023",
+    "grant_period": 4,
+    "amount": 6000.0
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP4_M8",
+    "title": "AI Innovations in finance and society",
+    "location": "Barcelona / Spain",
+    "date": "30/10/2023",
+    "grant_period": 4,
+    "amount": 1585.53
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP5_M1",
+    "title": "Core Group and Working Group Meeting in Cluj-Napoca",
+    "location": "Cluj-Napoca / Romania",
+    "date": "24/04/2024",
+    "grant_period": 5,
+    "amount": 2000.0
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP5_M2",
+    "title": "COST FinAI meets Brussels",
+    "location": "Brussels / Belgium",
+    "date": "14/05/2024",
+    "grant_period": 5,
+    "amount": 161.43
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP5_M3",
+    "title": "Models for data analysis and integration for artificial intelligence: concepts,",
+    "location": "Naples / Italy",
+    "date": "16/05/2024",
+    "grant_period": 5,
+    "amount": 1000.0
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP5_M6",
+    "title": "Women in Fintech and AI - 4th edition",
+    "location": "Rethymno / Greece",
+    "date": "27/06/2024",
+    "grant_period": 5,
+    "amount": 1000.0
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP5_M7",
+    "title": "COST FinAI Meets Coimbra",
+    "location": "Coimbra / Portugal",
+    "date": "10/07/2024",
+    "grant_period": 5,
+    "amount": 1500.0
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP5_M8",
+    "title": "AI in finance and society - challenges and opportunities",
+    "location": "Gran Canaria / Spain",
+    "date": "18/07/2024",
+    "grant_period": 5,
+    "amount": 1694.33
+  },
+  {
+    "event_type": "meeting",
+    "event_id": "GP5_M9",
+    "title": "COST FinAI Meets Iceland",
+    "location": "Reykjavík / Iceland",
+    "date": "27/08/2024",
+    "grant_period": 5,
+    "amount": 2500.0
+  },
+  {
+    "event_type": "training_school",
+    "event_id": "GP4_TS1",
+    "title": "COSTFinAI-FintechandAIinFinance-TrainingSchoolforthelatesttechnologies",
+    "location": "Department of Informatics, Faculty of Natural Sciences, University of Tirana / Tirana /",
+    "date": "26/04/2023",
+    "grant_period": 4,
+    "amount": 3000.0
+  },
+  {
+    "event_type": "training_school",
+    "event_id": "GP4_TS2",
+    "title": "COSTFinAI-FintechandAIinFinance-TrainingSchooloncurrentstate-of-the-art",
+    "location": "University of Twente / Enschede / Netherlands",
+    "date": "12/06/2023",
+    "grant_period": 4,
+    "amount": 3000.0
+  },
+  {
+    "event_type": "training_school",
+    "event_id": "GP4_TS3",
+    "title": "COST FinAI Training school Data science for sustainable economics and finance",
+    "location": "HTW Berlin / Berlin / Germany",
+    "date": "28/08/2023",
+    "grant_period": 4,
+    "amount": 1000.0
+  },
+  {
+    "event_type": "training_school",
+    "event_id": "GP4_TS4",
+    "title": "Advanced Statistical Modelling for Fintech, financial inclusion and inequality (AFFINE)",
+    "location": "Uni Naples / Naples / Italy",
+    "date": "13/09/2023",
+    "grant_period": 4,
+    "amount": 1000.0
+  },
+  {
+    "event_type": "training_school",
+    "event_id": "GP5_TS1",
+    "title": "Advances in Data Science and AI for Finance: Bridging Academia and Industry",
+    "location": "University of Calabria / Cosenza / Italy",
+    "date": "03/06/2024",
+    "grant_period": 5,
+    "amount": 1000.0
+  },
+  {
+    "event_type": "training_school",
+    "event_id": "GP5_TS2",
+    "title": "COST FinAI PhD School on Fintech and AI in Finance",
+    "location": "University of Twente / Enschede / Netherlands",
+    "date": "10/06/2024",
+    "grant_period": 5,
+    "amount": 4000.0
+  },
+  {
+    "event_type": "training_school",
+    "event_id": "GP5_TS3",
+    "title": "Advanced Statistical Modelling for Fintech, Financial Inclusion and Inequality",
+    "location": "Aula G4, Department of Political Science, University of Naples Federico II, Via",
+    "date": "05/09/2024",
+    "grant_period": 5,
+    "amount": 2000.0
+  }
+]

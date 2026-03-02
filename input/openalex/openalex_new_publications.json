@@ -1,0 +1,4505 @@
+[
+  {
+    "doi": "10.1111/eufm.12365",
+    "title": "Big data, artificial intelligence and machine learning: A transformative symbiosis in favour of financial technology",
+    "year": 2022,
+    "cited_by_count": 142,
+    "type": "article",
+    "source": "European Financial Management",
+    "authors": [
+      "Duc Khuong Nguyen",
+      "Georgios Sermpinis",
+      "Charalampos Stasinakis"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4226318431"
+  },
+  {
+    "doi": "10.1016/j.ribaf.2021.101521",
+    "title": "The COVID-19 black swan crisis: Reaction and recovery of various financial markets",
+    "year": 2021,
+    "cited_by_count": 110,
+    "type": "article",
+    "source": "Research in International Business and Finance",
+    "authors": [
+      "Larisa Yarovaya",
+      "Roman Matkovskyy",
+      "Akanksha Jalan"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W3035939719"
+  },
+  {
+    "doi": "10.1016/j.qref.2020.02.004",
+    "title": "Effects of economic policy uncertainty shocks on the interdependence between Bitcoin and traditional financial markets",
+    "year": 2020,
+    "cited_by_count": 96,
+    "type": "article",
+    "source": "The Quarterly Review of Economics and Finance",
+    "authors": [
+      "Roman Matkovskyy",
+      "Akanksha Jalan",
+      "Michael Dowling"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3008053121"
+  },
+  {
+    "doi": "10.1093/rfs/hhaa078",
+    "title": "Microstructure in the Machine Age",
+    "year": 2020,
+    "cited_by_count": 93,
+    "type": "article",
+    "source": "Review of Financial Studies",
+    "authors": [
+      "David Easley",
+      "Marcos López de Prado",
+      "Maureen O’Hara",
+      "Zhibai Zhang"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W3126025507"
+  },
+  {
+    "doi": "10.1007/s42521-020-00019-x",
+    "title": "Forex exchange rate forecasting using deep recurrent neural networks",
+    "year": 2020,
+    "cited_by_count": 86,
+    "type": "article",
+    "source": "Digital Finance",
+    "authors": [
+      "Alexander Jakob Dautel",
+      "Wolfgang Karl Härdle",
+      "Stefan Lessmann",
+      "Hsin‐Vonn Seow"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3012955798"
+  },
+  {
+    "doi": "10.1017/9781108883658",
+    "title": "Machine learning for asset managers",
+    "year": 2020,
+    "cited_by_count": 85,
+    "type": "book",
+    "source": "",
+    "authors": [
+      "Marcos López de Prado"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4211177483"
+  },
+  {
+    "doi": "10.2139/ssrn.3586511",
+    "title": "The Effects of a 'Black Swan' Event (COVID-19) on Herding Behavior in Cryptocurrency Markets: Evidence from Cryptocurrency USD, EUR, JPY and KRW Markets",
+    "year": 2020,
+    "cited_by_count": 81,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Larisa Yarovaya",
+      "Roman Matkovskyy",
+      "Akanksha Jalan"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3021793031"
+  },
+  {
+    "doi": "10.1016/j.frl.2023.103670",
+    "title": "Systemic risks in the cryptocurrency market: Evidence from the FTX collapse",
+    "year": 2023,
+    "cited_by_count": 76,
+    "type": "article",
+    "source": "Finance research letters",
+    "authors": [
+      "Akanksha Jalan",
+      "Roman Matkovskyy"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4317753994"
+  },
+  {
+    "doi": "10.1016/j.asoc.2020.106164",
+    "title": "From Big Data to business analytics: The case study of churn prediction",
+    "year": 2020,
+    "cited_by_count": 61,
+    "type": "article",
+    "source": "Applied Soft Computing",
+    "authors": [
+      "Eftim Zdravevski",
+      "Petre Lameski",
+      "Cas Apanowicz",
+      "Dominik Ślȩzak"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W3005795666"
+  },
+  {
+    "doi": "10.1002/bse.2852",
+    "title": "Environmental transparency and investors' risk perception: Cross‐country evidence on multinational corporations' sustainability practices and cost of equity",
+    "year": 2021,
+    "cited_by_count": 61,
+    "type": "article",
+    "source": "Business Strategy and the Environment",
+    "authors": [
+      "Ellen Pei‐yi Yu",
+      "Alessandra Tanda",
+      "Bac Van Luu",
+      "Dominic Heesang Chai"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3175991710"
+  },
+  {
+    "doi": "10.1016/j.intfin.2022.101715",
+    "title": "The role of interpersonal trust in cryptocurrency adoption",
+    "year": 2022,
+    "cited_by_count": 60,
+    "type": "article",
+    "source": "Journal of International Financial Markets Institutions and Money",
+    "authors": [
+      "Akanksha Jalan",
+      "Roman Matkovskyy",
+      "Andrew Urquhart",
+      "Larisa Yarovaya"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4312221290"
+  },
+  {
+    "doi": "10.3390/en15144939",
+    "title": "Pathways to Overcoming Natural Gas Dependency on Russia—The German Case",
+    "year": 2022,
+    "cited_by_count": 58,
+    "type": "article",
+    "source": "Energies",
+    "authors": [
+      "Christoph Halser",
+      "Florentina Paraschiv"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4283831211"
+  },
+  {
+    "doi": "10.1002/csr.2624",
+    "title": "What do we know about <scp>ESG</scp> and risk? A systematic and bibliometric review",
+    "year": 2023,
+    "cited_by_count": 56,
+    "type": "article",
+    "source": "Corporate Social Responsibility and Environmental Management",
+    "authors": [
+      "Maria Elena De Giuli",
+      "Daniele Grechi",
+      "Alessandra Tanda"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4386914371"
+  },
+  {
+    "doi": "10.48550/arxiv.2009.11007",
+    "title": "Pricing Cryptocurrency Options",
+    "year": 2020,
+    "cited_by_count": 55,
+    "type": "preprint",
+    "source": "ENLIGHTEN (Jurnal Bimbingan dan Konseling Islam)",
+    "authors": [
+      "Ai Jun Hou",
+      "Ning Wang",
+      "Cathy Y. H. Chen",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3023136364"
+  },
+  {
+    "doi": "10.2196/36553",
+    "title": "Ambient Assisted Living: Scoping Review of Artificial Intelligence Models, Domains, Technology, and Concerns",
+    "year": 2022,
+    "cited_by_count": 51,
+    "type": "article",
+    "source": "Journal of Medical Internet Research",
+    "authors": [
+      "Mladjan Jovanovic",
+      "Goran Mitrov",
+      "Eftim Zdravevski",
+      "Petre Lameski",
+      "Sara Colantonio",
+      "Martin Kampel",
+      "Hilda Tellioğlu",
+      "Francisco Flórez‐Revuelta"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4296833458"
+  },
+  {
+    "doi": "10.1007/s10479-023-05311-8",
+    "title": "An interpretable system for predicting the impact of COVID-19 government interventions on stock market sectors",
+    "year": 2023,
+    "cited_by_count": 44,
+    "type": "article",
+    "source": "Annals of Operations Research",
+    "authors": [
+      "Cai Yang",
+      "Mohammad Zoynul Abedin",
+      "Hongwei Zhang",
+      "Futian Weng",
+      "Petr Hájek"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4366975814"
+  },
+  {
+    "doi": "10.1109/access.2020.2981315",
+    "title": "Health–Related ICT Solutions of Smart Environments for Elderly–Systematic Review",
+    "year": 2020,
+    "cited_by_count": 44,
+    "type": "article",
+    "source": "IEEE Access",
+    "authors": [
+      "Petra Marešová",
+      "Ondřej Krejcar",
+      "Sabina Baraković",
+      "Jasmina Baraković Husić",
+      "Petre Lameski",
+      "Eftim Zdravevski",
+      "Ivan Chorbev",
+      "Vladimir Trajkovik"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3011883395"
+  },
+  {
+    "doi": "10.3390/ijerph18147660",
+    "title": "Rural Healthcare IoT Architecture Based on Low-Energy LoRa",
+    "year": 2021,
+    "cited_by_count": 41,
+    "type": "article",
+    "source": "International Journal of Environmental Research and Public Health",
+    "authors": [
+      "Ace Dimitrievski",
+      "Sonja Filiposka",
+      "Francisco José Melero Muñoz",
+      "Eftim Zdravevski",
+      "Petre Lameski",
+      "Ivan Miguel Pires",
+      "Nuno M. García",
+      "José Paulo Lousado",
+      "Vladimir Trajkovik"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3183918103"
+  },
+  {
+    "doi": "10.1007/s10479-023-05810-8",
+    "title": "A blending ensemble learning model for crude oil price forecasting",
+    "year": 2024,
+    "cited_by_count": 40,
+    "type": "article",
+    "source": "Annals of Operations Research",
+    "authors": [
+      "Mahmudul Hasan",
+      "Mohammad Zoynul Abedin",
+      "Petr Hájek",
+      "Kristof Coussement",
+      "Md. Nahid Sultan",
+      "Brian M. Lucey"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4391217845"
+  },
+  {
+    "doi": "10.1007/s42521-021-00033-7",
+    "title": "CATE meets ML",
+    "year": 2021,
+    "cited_by_count": 39,
+    "type": "article",
+    "source": "Digital Finance",
+    "authors": [
+      "Daniel Jacob"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3175010102"
+  },
+  {
+    "doi": "10.3390/atmos14091441",
+    "title": "Methods for Urban Air Pollution Measurement and Forecasting: Challenges, Opportunities, and Solutions",
+    "year": 2023,
+    "cited_by_count": 39,
+    "type": "article",
+    "source": "Atmosphere",
+    "authors": [
+      "Elena Mitreska Jovanovska",
+      "Victoria Batz",
+      "Petre Lameski",
+      "Eftim Zdravevski",
+      "Michael Herzog",
+      "Vladimir Trajkovik"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4386814473"
+  },
+  {
+    "doi": "10.1016/j.ribaf.2022.101863",
+    "title": "Nonlinearity in forecasting energy commodity prices: Evidence from a focused time-delayed neural network",
+    "year": 2022,
+    "cited_by_count": 36,
+    "type": "article",
+    "source": "Research in International Business and Finance",
+    "authors": [
+      "Ahmed Bouteska",
+      "Petr Hájek",
+      "Ben Fisher",
+      "Mohammad Zoynul Abedin"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4313442674"
+  },
+  {
+    "doi": "10.3390/ijerph17207659",
+    "title": "Aging at Work: A Review of Recent Trends and Future Directions",
+    "year": 2020,
+    "cited_by_count": 35,
+    "type": "review",
+    "source": "International Journal of Environmental Research and Public Health",
+    "authors": [
+      "Jasmina Baraković Husić",
+      "Francisco José Melero Muñoz",
+      "Sabina Baraković",
+      "Petre Lameski",
+      "Eftim Zdravevski",
+      "Petra Maresova",
+      "Ondřej Krejcar",
+      "Ivan Chorbev",
+      "Nuno M. García",
+      "Vladimir Trajkovik"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3094084082"
+  },
+  {
+    "doi": "10.3389/frai.2024.1371502",
+    "title": "Enhancing portfolio management using artificial intelligence: literature review",
+    "year": 2024,
+    "cited_by_count": 35,
+    "type": "article",
+    "source": "Frontiers in Artificial Intelligence",
+    "authors": [
+      "Kristina Šutienė",
+      "Peter Schwendner",
+      "Ciprian Șipoș",
+      "Luis Lorenzo",
+      "Miroslav Mirchev",
+      "Petre Lameski",
+      "Audrius Kabašinskas",
+      "Chemseddine Tidjani",
+      "Belma Öztürkkal",
+      "Jurgita Černevičienė"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4394573649"
+  },
+  {
+    "doi": "10.3905/jfds.2021.1.066",
+    "title": "Interpretable Machine Learning for Diversified Portfolio Construction",
+    "year": 2021,
+    "cited_by_count": 32,
+    "type": "article",
+    "source": "The Journal of Financial Data Science",
+    "authors": [
+      "Markus Jaeger",
+      "Stephan Krügel",
+      "Dimitri Marinelli",
+      "Jochen Papenbrock",
+      "Peter Schwendner"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3170003288"
+  },
+  {
+    "doi": "10.3389/fmed.2020.00016",
+    "title": "The Supply of Rheumatology Specialist Care in Real Life. Results of a Nationwide Survey and Analysis of Supply and Needs",
+    "year": 2020,
+    "cited_by_count": 31,
+    "type": "article",
+    "source": "Frontiers in Medicine",
+    "authors": [
+      "Rudolf Puchner",
+      "Anna Vavrovsky",
+      "Herwig Pieringer",
+      "Ronald Hochreiter",
+      "Klaus Machold"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3003777374"
+  },
+  {
+    "doi": "10.1098/rsta.2019.0624",
+    "title": "An econometric model for intraday electricity trading",
+    "year": 2021,
+    "cited_by_count": 29,
+    "type": "article",
+    "source": "Philosophical Transactions of the Royal Society A Mathematical Physical and Engineering Sciences",
+    "authors": [
+      "Marcel Kremer",
+      "Rüdiger Kiesel",
+      "Florentina Paraschiv"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3171081667"
+  },
+  {
+    "doi": "10.48550/arxiv.2203.16612",
+    "title": "Decentralization illusion in Decentralized Finance: Evidence from tokenized voting in MakerDAO polls",
+    "year": 2022,
+    "cited_by_count": 29,
+    "type": "preprint",
+    "source": "arXiv (Cornell University)",
+    "authors": [
+      "Xiaotong Sun",
+      "Charalampos Stasinakis",
+      "Georgios Sermpinis"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4226096057"
+  },
+  {
+    "doi": "10.1002/csr.2548",
+    "title": "How to combine <scp>ESG</scp> scores? A proposal based on credit rating prediction",
+    "year": 2023,
+    "cited_by_count": 29,
+    "type": "article",
+    "source": "Corporate Social Responsibility and Environmental Management",
+    "authors": [
+      "Arianna Agosto",
+      "Paolo Giudici",
+      "Alessandra Tanda"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4381929129"
+  },
+  {
+    "doi": "10.1080/00036846.2020.1854671",
+    "title": "The Bitcoin options market: A first look at pricing and risk",
+    "year": 2020,
+    "cited_by_count": 27,
+    "type": "article",
+    "source": "Applied Economics",
+    "authors": [
+      "Akanksha Jalan",
+      "Roman Matkovskyy",
+      "Saqib Aziz"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W3118056868"
+  },
+  {
+    "doi": "10.1080/14697688.2022.2118071",
+    "title": "A data-driven explainable case-based reasoning approach for financial risk detection",
+    "year": 2022,
+    "cited_by_count": 26,
+    "type": "article",
+    "source": "Quantitative Finance",
+    "authors": [
+      "Wei Li",
+      "Florentina Paraschiv",
+      "Georgios Sermpinis"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3185895077"
+  },
+  {
+    "doi": "10.1186/s40854-022-00438-2",
+    "title": "Online risk-based portfolio allocation on subsets of crypto assets applying a prototype-based clustering algorithm",
+    "year": 2023,
+    "cited_by_count": 26,
+    "type": "article",
+    "source": "Financial Innovation",
+    "authors": [
+      "Luis Lorenzo",
+      "Javier Arroyo"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4315929321"
+  },
+  {
+    "doi": "10.1007/s13132-023-01607-z",
+    "title": "Knowledge Management and Data Analysis Techniques for Data-Driven Financial Companies",
+    "year": 2023,
+    "cited_by_count": 25,
+    "type": "article",
+    "source": "Journal of the Knowledge Economy",
+    "authors": [
+      "Galena Pisoni",
+      "Bálint Molnár",
+      "Ádám Tarcsi"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4389151073"
+  },
+  {
+    "doi": "10.3390/s21216986",
+    "title": "Mobile 5P-Medicine Approach for Cardiovascular Patients",
+    "year": 2021,
+    "cited_by_count": 25,
+    "type": "article",
+    "source": "Sensors",
+    "authors": [
+      "Ivan Miguel Pires",
+      "Hanna Vitaliyivna Denysyuk",
+      "María Vanessa Villasana",
+      "Juliana Sá",
+      "Petre Lameski",
+      "Ivan Chorbev",
+      "Eftim Zdravevski",
+      "Vladimir Trajkovik",
+      "José Morgado",
+      "Nuno M. García"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3208092765"
+  },
+  {
+    "doi": "10.1007/s10198-022-01506-1",
+    "title": "Were we happy and we didn’t know it? A subjective dynamic and financial assessment pre-, during and post-COVID-19",
+    "year": 2022,
+    "cited_by_count": 25,
+    "type": "article",
+    "source": "The European Journal of Health Economics",
+    "authors": [
+      "Gabriela-Mihaela Mureşan",
+      "Viorela Ligia Văidean",
+      "Codruța Mare",
+      "Monica Violeta Achim"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4294327636"
+  },
+  {
+    "doi": "10.3389/frai.2021.693022",
+    "title": "Employing Explainable AI to Optimize the Return Target Function of a Loan Portfolio",
+    "year": 2021,
+    "cited_by_count": 24,
+    "type": "article",
+    "source": "Frontiers in Artificial Intelligence",
+    "authors": [
+      "Thomas Gramespacher",
+      "Jan-Alexander Posth"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3166239307"
+  },
+  {
+    "doi": "10.1108/s0731-905320200000042016",
+    "title": "FRM Financial Risk Meter",
+    "year": 2020,
+    "cited_by_count": 24,
+    "type": "book-chapter",
+    "source": "",
+    "authors": [
+      "Andrija Mihoci",
+      "Michael Althof",
+      "Cathy Yi‐Hsuan Chen",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W2977661437"
+  },
+  {
+    "doi": "10.1016/j.iref.2020.03.003",
+    "title": "Precautionary motives for private firms’ cash holdings",
+    "year": 2020,
+    "cited_by_count": 23,
+    "type": "article",
+    "source": "International Review of Economics & Finance",
+    "authors": [
+      "Valerio Potì",
+      "Pierpaolo Pattitoni",
+      "Barbara Petracci"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3012737814"
+  },
+  {
+    "doi": "10.3390/s21175762",
+    "title": "Experimental Study on Wound Area Measurement with Mobile Devices",
+    "year": 2021,
+    "cited_by_count": 22,
+    "type": "article",
+    "source": "Sensors",
+    "authors": [
+      "Filipe Ferreira",
+      "Ivan Miguel Pires",
+      "Vasco Ponciano",
+      "Mónica Costa",
+      "María Vanessa Villasana",
+      "Nuno M. García",
+      "Eftim Zdravevski",
+      "Petre Lameski",
+      "Ivan Chorbev",
+      "Martin Mihajlov"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3194124024"
+  },
+  {
+    "doi": "10.1016/j.jfs.2024.101286",
+    "title": "Decentralization illusion in Decentralized Finance: Evidence from tokenized voting in MakerDAO polls",
+    "year": 2024,
+    "cited_by_count": 22,
+    "type": "article",
+    "source": "Journal of Financial Stability",
+    "authors": [
+      "Xiaotong Sun",
+      "Charalampos Stasinakis",
+      "Georgios Sermpinis"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4399040422"
+  },
+  {
+    "doi": "10.2139/ssrn.3663062",
+    "title": "Big Data, Artificial Intelligence and Machine Learning: A Transformative Symbiosis in Favour of Financial Technology",
+    "year": 2020,
+    "cited_by_count": 22,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Duc Khuong Nguyen",
+      "Georgios Sermpinis"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3096869117"
+  },
+  {
+    "doi": "10.1016/j.eswa.2024.124100",
+    "title": "Leveraging network topology for credit risk assessment in P2P lending: A comparative study under the lens of machine learning",
+    "year": 2024,
+    "cited_by_count": 21,
+    "type": "article",
+    "source": "Expert Systems with Applications",
+    "authors": [
+      "Yiting Liu",
+      "Lennart John Baals",
+      "Joerg Osterrieder",
+      "Branka Hadji Misheva"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4396699123"
+  },
+  {
+    "doi": "10.1080/14697688.2019.1703030",
+    "title": "Advances in Financial Machine Learning",
+    "year": 2020,
+    "cited_by_count": 21,
+    "type": "article",
+    "source": "Quantitative Finance",
+    "authors": [
+      "Peter Schwendner"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W2999546058"
+  },
+  {
+    "doi": "10.1016/j.seps.2023.101746",
+    "title": "Machine learning and credit risk: Empirical evidence from small- and mid-sized businesses",
+    "year": 2023,
+    "cited_by_count": 21,
+    "type": "article",
+    "source": "Socio-Economic Planning Sciences",
+    "authors": [
+      "Alessandro Bitetto",
+      "Paola Cerchiello",
+      "Stefano Filomeni",
+      "Alessandra Tanda",
+      "Barbara Tarantino"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4388019501"
+  },
+  {
+    "doi": "10.24136/oc.2915",
+    "title": "Economic and institutional determinants of environmental health and sustainability: Spatial and nonlinear effects for a panel of worldwide countries",
+    "year": 2024,
+    "cited_by_count": 20,
+    "type": "article",
+    "source": "Oeconomia Copernicana",
+    "authors": [
+      "Vasile Dinu",
+      "Cristian Mihai Dragoş",
+      "Codruța Mare",
+      "Simona Laura Dragoș",
+      "R.F. de la Mare"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4395004699"
+  },
+  {
+    "doi": "10.1080/07350015.2022.2146695",
+    "title": "A Time-Varying Network for Cryptocurrencies",
+    "year": 2022,
+    "cited_by_count": 19,
+    "type": "article",
+    "source": "Journal of Business and Economic Statistics",
+    "authors": [
+      "Li Guo",
+      "Wolfgang Karl Härdle",
+      "Yubo Tao"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4308918642"
+  },
+  {
+    "doi": "10.1007/s11147-023-09194-6",
+    "title": "Hedging cryptocurrency options",
+    "year": 2023,
+    "cited_by_count": 19,
+    "type": "article",
+    "source": "Review of Derivatives Research",
+    "authors": [
+      "Lili Matic",
+      "Natalie Packham",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3216562779"
+  },
+  {
+    "doi": "10.3390/s22176443",
+    "title": "Thought on Food: A Systematic Review of Current Approaches and Challenges for Food Intake Detection",
+    "year": 2022,
+    "cited_by_count": 19,
+    "type": "review",
+    "source": "Sensors",
+    "authors": [
+      "Paulo A. C. S. Neves",
+      "João Simões",
+      "Ricardo Costa",
+      "Luís Pimenta",
+      "Norberto Jorge Gonçalves",
+      "Carlos Albuquerque",
+      "Carlos Cunha",
+      "Eftim Zdravevski",
+      "Petre Lameski",
+      "Nuno M. García"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4293661103"
+  },
+  {
+    "doi": "10.2139/ssrn.3611587",
+    "title": "The COVID-19 Black Swan Crisis: Reaction and Recovery of Various Financial Markets",
+    "year": 2020,
+    "cited_by_count": 19,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Larisa Yarovaya",
+      "Roman Matkovskyy",
+      "Akanksha Jalan"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3198834400"
+  },
+  {
+    "doi": "10.1017/9781009397315",
+    "title": "Causal Factor Investing",
+    "year": 2023,
+    "cited_by_count": 18,
+    "type": "book",
+    "source": "Cambridge University Press eBooks",
+    "authors": [
+      "Marcos López de Prado"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4387520471"
+  },
+  {
+    "doi": "10.1007/s10198-022-01439-9",
+    "title": "Does voluntary health insurance improve health and longevity? Evidence from European OECD countries",
+    "year": 2022,
+    "cited_by_count": 18,
+    "type": "article",
+    "source": "The European Journal of Health Economics",
+    "authors": [
+      "Simona Laura Dragoș",
+      "Codruța Mare",
+      "Cristian Mihai Dragoş",
+      "Gabriela-Mihaela Mureşan",
+      "Alexandra-Anca Purcel"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4210445757"
+  },
+  {
+    "doi": "10.1016/j.eap.2023.06.025",
+    "title": "Does risk assessment and specific knowledge impact crop insurance underwriting? Evidence from Romanian farmers",
+    "year": 2023,
+    "cited_by_count": 17,
+    "type": "article",
+    "source": "Economic Analysis and Policy",
+    "authors": [
+      "Cristian Mihai Dragoş",
+      "Simona Laura Dragoș",
+      "Codruța Mare",
+      "Gabriela-Mihaela Mureşan",
+      "Alexandra-Anca Purcel"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4380854491"
+  },
+  {
+    "doi": "10.3390/en13174501",
+    "title": "Intraday Electricity Pricing of Night Contracts",
+    "year": 2020,
+    "cited_by_count": 16,
+    "type": "article",
+    "source": "Energies",
+    "authors": [
+      "Marcel Kremer",
+      "Rüdiger Kiesel",
+      "Florentina Paraschiv"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3082639620"
+  },
+  {
+    "doi": "10.3905/jfds.2021.1.056",
+    "title": "Matrix Evolutions: Synthetic Correlations and Explainable Machine Learning for Constructing Robust Investment Portfolios",
+    "year": 2021,
+    "cited_by_count": 16,
+    "type": "article",
+    "source": "The Journal of Financial Data Science",
+    "authors": [
+      "Jochen Papenbrock",
+      "Peter Schwendner",
+      "Markus Jaeger",
+      "Stephan Krügel"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W3136167367"
+  },
+  {
+    "doi": "10.1016/j.jempfin.2021.07.006",
+    "title": "Trading the foreign exchange market with technical analysis and Bayesian Statistics",
+    "year": 2021,
+    "cited_by_count": 15,
+    "type": "article",
+    "source": "Journal of Empirical Finance",
+    "authors": [
+      "Arman Hassanniakalager",
+      "Georgios Sermpinis",
+      "Charalampos Stasinakis"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3185522547"
+  },
+  {
+    "doi": "10.2139/ssrn.3730144",
+    "title": "Interpretable Machine Learning for Diversified Portfolio Construction",
+    "year": 2020,
+    "cited_by_count": 15,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Markus Jaeger",
+      "Stephan Krügel",
+      "Dimitri Marinelli",
+      "Jochen Papenbrock",
+      "Peter Schwendner"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3128376338"
+  },
+  {
+    "doi": "10.3390/smartcities6030061",
+    "title": "Blockchain-Based Business Process Management (BPM) for Finance: The Case of Credit and Claim Requests",
+    "year": 2023,
+    "cited_by_count": 14,
+    "type": "article",
+    "source": "Smart Cities",
+    "authors": [
+      "Bálint Molnár",
+      "Galena Pisoni",
+      "Meriem Kherbouche",
+      "Yossra Zghal"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4381730160"
+  },
+  {
+    "doi": "10.1016/j.jeconom.2021.02.008",
+    "title": "SONIC: SOcial Network analysis with Influencers and Communities",
+    "year": 2021,
+    "cited_by_count": 14,
+    "type": "article",
+    "source": "Journal of Econometrics",
+    "authors": [
+      "Cathy Yi‐Hsuan Chen",
+      "Wolfgang Karl Härdle",
+      "Yegor Klochkov"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3132209658"
+  },
+  {
+    "doi": "10.2139/ssrn.4316650",
+    "title": "A Primer on Deep Reinforcement Learning for Finance",
+    "year": 2023,
+    "cited_by_count": 14,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Joerg Osterrieder",
+      "Chat GPT"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4313481730"
+  },
+  {
+    "doi": "10.1007/s42521-020-00026-y",
+    "title": "Neural networks and arbitrage in the VIX",
+    "year": 2020,
+    "cited_by_count": 14,
+    "type": "article",
+    "source": "Digital Finance",
+    "authors": [
+      "Joerg Osterrieder",
+      "Dariusz Kucharczyk",
+      "Silas Rudolf",
+      "Daniel Wittwer"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W2945699837"
+  },
+  {
+    "doi": "10.12688/openreseurope.16278.1",
+    "title": "Navigating the Environmental, Social, and Governance (ESG) landscape: constructing a robust and reliable scoring engine - insights into Data Source Selection, Indicator Determination, Weighting and Aggregation Techniques, and Validation Processes for Comprehensive ESG Scoring Systems",
+    "year": 2023,
+    "cited_by_count": 14,
+    "type": "article",
+    "source": "Open Research Europe",
+    "authors": [
+      "Yiting Liu",
+      "Joerg Osterrieder",
+      "Branka Hadji Misheva",
+      "Nicole Koenigstein",
+      "Lennart John Baals"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4385277083"
+  },
+  {
+    "doi": "10.1016/j.frl.2024.105308",
+    "title": "Network centrality and credit risk: A comprehensive analysis of peer-to-peer lending dynamics",
+    "year": 2024,
+    "cited_by_count": 14,
+    "type": "article",
+    "source": "Finance research letters",
+    "authors": [
+      "Yiting Liu",
+      "Lennart John Baals",
+      "Joerg Osterrieder",
+      "Branka Hadji Misheva"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4393180944"
+  },
+  {
+    "doi": "10.1002/for.2922",
+    "title": "Forecasting and trading Bitcoin with machine learning techniques and a hybrid volatility/sentiment leverage",
+    "year": 2022,
+    "cited_by_count": 14,
+    "type": "article",
+    "source": "Journal of Forecasting",
+    "authors": [
+      "Mingzhe Wei",
+      "Georgios Sermpinis",
+      "Charalampos Stasinakis"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4306407955"
+  },
+  {
+    "doi": "10.2139/ssrn.4526732",
+    "title": "The Energy Consumption of the Ethereum-Ecosystem",
+    "year": 2023,
+    "cited_by_count": 13,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Patrick Woitschig",
+      "Gazi Salah Uddin",
+      "Taojun Xie",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4385449747"
+  },
+  {
+    "doi": "10.1016/j.cities.2023.104218",
+    "title": "“Exploded urbanism”: Processes of peri-urban formation in Romania",
+    "year": 2023,
+    "cited_by_count": 13,
+    "type": "article",
+    "source": "Cities",
+    "authors": [
+      "Norbert Petrovici",
+      "Florin Poenaru",
+      "Codruța Mare"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4318815282"
+  },
+  {
+    "doi": "10.2139/ssrn.3795322",
+    "title": "Explainable AI in Credit Risk Management",
+    "year": 2021,
+    "cited_by_count": 12,
+    "type": "preprint",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Branka Hadji Misheva"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3134447554"
+  },
+  {
+    "doi": "10.1016/j.jeconom.2022.12.006",
+    "title": "Robustifying Markowitz",
+    "year": 2023,
+    "cited_by_count": 12,
+    "type": "article",
+    "source": "Journal of Econometrics",
+    "authors": [
+      "Alla Petukhina",
+      "Yegor Klochkov",
+      "Wolfgang Karl Härdle",
+      "Nikita Zhivotovskiy"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4319080042"
+  },
+  {
+    "doi": "10.1016/j.jjimei.2024.100234",
+    "title": "How can artificial intelligence help customer intelligence for credit portfolio management? A systematic literature review",
+    "year": 2024,
+    "cited_by_count": 12,
+    "type": "article",
+    "source": "International Journal of Information Management Data Insights",
+    "authors": [
+      "Alessandra Amato",
+      "Joerg Osterrieder",
+      "Marcos Machado"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4394813939"
+  },
+  {
+    "doi": "10.1016/j.jcomm.2022.100289",
+    "title": "Commodity futures return predictability and intertemporal asset pricing",
+    "year": 2022,
+    "cited_by_count": 12,
+    "type": "article",
+    "source": "Journal of commodity markets",
+    "authors": [
+      "John Cotter",
+      "Emmanuel Eyiah-Donkor",
+      "Valerio Potì"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4300772623"
+  },
+  {
+    "doi": "10.1111/1467-8551.12750",
+    "title": "Corporate Social Responsibility and Firm Survival: Evidence from Chinese Listed Firms",
+    "year": 2023,
+    "cited_by_count": 12,
+    "type": "article",
+    "source": "British Journal of Management",
+    "authors": [
+      "Filipa Da Silva Fernandes",
+      "Georgios Sermpinis",
+      "Charalampos Stasinakis",
+      "Yang Zhao"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4384526385"
+  },
+  {
+    "doi": "10.5539/ijef.v12n11p1",
+    "title": "Governance and Performance in Insurance Companies: A Bibliometric Analysis and A Meta-Analysis",
+    "year": 2020,
+    "cited_by_count": 12,
+    "type": "article",
+    "source": "International Journal of Economics and Finance",
+    "authors": [
+      "Luisa Anderloni",
+      "Ornella Moro",
+      "Alessandra Tanda"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3093133284"
+  },
+  {
+    "doi": "10.1016/j.jfs.2021.100893",
+    "title": "How are network centrality metrics related to interest rates in the Mexican secured and unsecured interbank markets?",
+    "year": 2021,
+    "cited_by_count": 11,
+    "type": "article",
+    "source": "Journal of Financial Stability",
+    "authors": [
+      "Isela-Elizabeth Téllez-León",
+      "Serafín Martínez-Jaramillo",
+      "Luis O. L. Escobar-Farfán",
+      "Ronald Hochreiter"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3164314929"
+  },
+  {
+    "doi": "10.2139/ssrn.4364121",
+    "title": "Systemic Risks in the Cryptocurrency Market: Evidence from the FTX Collapse",
+    "year": 2023,
+    "cited_by_count": 11,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Akanksha Jalan",
+      "Roman Matkovskyy"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4321845067"
+  },
+  {
+    "doi": "10.1080/14697688.2023.2187316",
+    "title": "Hedging cryptos with Bitcoin futures",
+    "year": 2023,
+    "cited_by_count": 10,
+    "type": "article",
+    "source": "Quantitative Finance",
+    "authors": [
+      "Francis Liu",
+      "Natalie Packham",
+      "Meng-Jou Lu",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4361271044"
+  },
+  {
+    "doi": "10.3905/jfds.2022.1.101",
+    "title": "Machine Learning for Econometricians: The Readme Manual",
+    "year": 2022,
+    "cited_by_count": 10,
+    "type": "article",
+    "source": "The Journal of Financial Data Science",
+    "authors": [
+      "Marcos López de Prado"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4284993925"
+  },
+  {
+    "doi": "10.3390/en13226074",
+    "title": "The Nuclear Power Dilemma—Between Perception and Reality",
+    "year": 2020,
+    "cited_by_count": 10,
+    "type": "article",
+    "source": "Energies",
+    "authors": [
+      "Florentina Paraschiv",
+      "Dima Mohamad"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3098869123"
+  },
+  {
+    "doi": "10.1016/j.intfin.2021.101353",
+    "title": "Technical analysis profitability and Persistence: A discrete false discovery approach on MSCI indices",
+    "year": 2021,
+    "cited_by_count": 10,
+    "type": "article",
+    "source": "Journal of International Financial Markets Institutions and Money",
+    "authors": [
+      "Georgios Sermpinis",
+      "Arman Hassanniakalager",
+      "Charalampos Stasinakis",
+      "Ioannis Psaradellis"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3163252593"
+  },
+  {
+    "doi": "10.1007/s11156-024-01278-0",
+    "title": "Can we trust machine learning to predict the credit risk of small businesses?",
+    "year": 2024,
+    "cited_by_count": 10,
+    "type": "article",
+    "source": "Review of Quantitative Finance and Accounting",
+    "authors": [
+      "Alessandro Bitetto",
+      "Paola Cerchiello",
+      "Stefano Filomeni",
+      "Alessandra Tanda",
+      "Barbara Tarantino"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4399390605"
+  },
+  {
+    "doi": "10.3390/s22228913",
+    "title": "HeriLedger—A New Generation of Blockchains for Cultural Heritage Preservation",
+    "year": 2022,
+    "cited_by_count": 9,
+    "type": "article",
+    "source": "Sensors",
+    "authors": [
+      "Denis Trček"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4309460919"
+  },
+  {
+    "doi": "10.1111/rssc.12499",
+    "title": "Pricing Wind Power Futures",
+    "year": 2021,
+    "cited_by_count": 9,
+    "type": "article",
+    "source": "Journal of the Royal Statistical Society Series C (Applied Statistics)",
+    "authors": [
+      "Wolfgang Karl Härdle",
+      "Brenda López Cabrera",
+      "Awdesch Melzer"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3173519005"
+  },
+  {
+    "doi": "10.2139/ssrn.3623544",
+    "title": "Mitigation Strategies for COVID-19: Lessons from the K-SEIR Model",
+    "year": 2020,
+    "cited_by_count": 9,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Alex Lipton",
+      "Marcos López de Prado"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3035772616"
+  },
+  {
+    "doi": "10.3390/su16198680",
+    "title": "The Impact of Romanian Internal Auditors in ESG Reporting and Sustainable Development Goals",
+    "year": 2024,
+    "cited_by_count": 9,
+    "type": "article",
+    "source": "Sustainability",
+    "authors": [
+      "Dana Simona Gherai",
+      "Claudia Diana Sabău-Popa",
+      "Luminița Rus",
+      "Diana Elisabeta Matica",
+      "Codruța Mare"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4403217429"
+  },
+  {
+    "doi": "10.3390/ijerph20020957",
+    "title": "COVID-19 and Water Variables: Review and Scientometric Analysis",
+    "year": 2023,
+    "cited_by_count": 9,
+    "type": "review",
+    "source": "International Journal of Environmental Research and Public Health",
+    "authors": [
+      "R.F. de la Mare",
+      "Codruța Mare",
+      "Adriana Hadarean",
+      "Anca Hoțupan",
+      "Tania Rus"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4313573774"
+  },
+  {
+    "doi": "10.24818/18423264/54.3.20.04",
+    "title": "Customer Behavior in the Prior Purchase Stage – Information Search Versus Recommender Systems",
+    "year": 2020,
+    "cited_by_count": 9,
+    "type": "article",
+    "source": "ECONOMIC COMPUTATION AND ECONOMIC CYBERNETICS STUDIES AND RESEARCH",
+    "authors": [
+      "Dan‐Andrei Sitar‐Tăut",
+      "Daniel Mican",
+      "Codruța Mare"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3088786551"
+  },
+  {
+    "doi": "10.1016/j.socscimed.2023.116305",
+    "title": "Hybrid health regimes: Access to primary care physicians and COVID-19 vaccine uptake across municipalities in Romania",
+    "year": 2023,
+    "cited_by_count": 9,
+    "type": "article",
+    "source": "Social Science & Medicine",
+    "authors": [
+      "Norbert Petrovici",
+      "Ștefana Belbe",
+      "Codruța Mare",
+      "Călin Cotoi"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4387566247"
+  },
+  {
+    "doi": "10.3390/forecast4030035",
+    "title": "Modelling Financial Markets during Times of Extreme Volatility: Evidence from the GameStop Short Squeeze",
+    "year": 2022,
+    "cited_by_count": 9,
+    "type": "article",
+    "source": "Forecasting",
+    "authors": [
+      "B. A. Andreev",
+      "Georgios Sermpinis",
+      "Charalampos Stasinakis"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4285795245"
+  },
+  {
+    "doi": "10.1080/00036846.2021.1999384",
+    "title": "Does Shariah compliance affect investor behaviour in the COVID-19 times: evidence from herding in the global energy market",
+    "year": 2021,
+    "cited_by_count": 9,
+    "type": "article",
+    "source": "Applied Economics",
+    "authors": [
+      "Saqib Aziz",
+      "Akanksha Jalan",
+      "Roman Matkovskyy",
+      "Taoufik Bouraoui"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W3211516446"
+  },
+  {
+    "doi": "10.2139/ssrn.4099518",
+    "title": "The role of interpersonal trust in cryptocurrency adoption",
+    "year": 2022,
+    "cited_by_count": 9,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Akanksha Jalan",
+      "Roman Matkovskyy",
+      "Andrew Urquhart",
+      "Larisa Yarovaya"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4285160906"
+  },
+  {
+    "doi": "10.2139/ssrn.3548462",
+    "title": "A Statistical Classification of Cryptocurrencies",
+    "year": 2020,
+    "cited_by_count": 8,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Daniel Traian Pele",
+      "Niels Wesselhöfft",
+      "Wolfgang Karl Härdle",
+      "Michalis Kolossiatis",
+      "Yannis G. Yatracos"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3034932936"
+  },
+  {
+    "doi": "10.1007/s10479-024-06257-1",
+    "title": "Enhancing Markowitz's portfolio selection paradigm with machine learning",
+    "year": 2024,
+    "cited_by_count": 8,
+    "type": "article",
+    "source": "Annals of Operations Research",
+    "authors": [
+      "Marcos López de Prado",
+      "Joseph Simonian",
+      "Francesco A. Fabozzi",
+      "Frank J. Fabozzi"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4403185644"
+  },
+  {
+    "doi": "10.2139/ssrn.4317320",
+    "title": "A Primer on Natural Language Processing for Finance",
+    "year": 2023,
+    "cited_by_count": 8,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Joerg Osterrieder"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4313680321"
+  },
+  {
+    "doi": "10.1016/j.ribaf.2024.102451",
+    "title": "The impact of ESG scores on the value relevance of fair value hierarchy of financial instruments: Evidence from European Banks",
+    "year": 2024,
+    "cited_by_count": 8,
+    "type": "article",
+    "source": "Research in International Business and Finance",
+    "authors": [
+      "Gianluigi Martino",
+      "F. Miglietta",
+      "Valerio Potì"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4401000683"
+  },
+  {
+    "doi": "10.1016/j.econmod.2023.106190",
+    "title": "Voluntary health insurance and out-of-pocket payments in European OECD countries",
+    "year": 2023,
+    "cited_by_count": 8,
+    "type": "article",
+    "source": "Economic Modelling",
+    "authors": [
+      "Alexandra-Anca Purcel",
+      "Cristian Mihai Dragoş",
+      "Codruța Mare",
+      "Simona Laura Dragoș"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4313554851"
+  },
+  {
+    "doi": "10.1016/j.jcomm.2023.100347",
+    "title": "Oil–gas price relationships on three continents: Disruptions and equilibria",
+    "year": 2023,
+    "cited_by_count": 8,
+    "type": "article",
+    "source": "Journal of commodity markets",
+    "authors": [
+      "Christoph Halser",
+      "Florentina Paraschiv",
+      "Marianna Russo"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4385077374"
+  },
+  {
+    "doi": "10.1111/eufm.12369",
+    "title": "Modelling failure rates with machine‐learning models: Evidence from a panel of UK firms",
+    "year": 2022,
+    "cited_by_count": 8,
+    "type": "article",
+    "source": "European Financial Management",
+    "authors": [
+      "Georgios Sermpinis",
+      "Serafeim Tsoukas",
+      "Yiqun Zhang"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4229036052"
+  },
+  {
+    "doi": "10.1111/eufm.12531",
+    "title": "Sustainable Portfolio Construction via Machine Learning: ESG, SDG and Sentiment",
+    "year": 2024,
+    "cited_by_count": 8,
+    "type": "article",
+    "source": "European Financial Management",
+    "authors": [
+      "Xin Feng",
+      "Hans‐Jörg von Mettenheim",
+      "Georgios Sermpinis",
+      "Charalampos Stasinakis"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4404507309"
+  },
+  {
+    "doi": "10.1016/j.ejor.2024.08.032",
+    "title": "Industry return prediction via interpretable deep learning",
+    "year": 2024,
+    "cited_by_count": 8,
+    "type": "article",
+    "source": "European Journal of Operational Research",
+    "authors": [
+      "Lazaros Zografopoulos",
+      "Maria Chiara Iannino",
+      "Ioannis Psaradellis",
+      "Georgios Sermpinis"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4402082994"
+  },
+  {
+    "doi": "10.2139/ssrn.3796837",
+    "title": "'Shiny' Crypto Assets: A Systemic Look at Gold-Backed Cryptocurrencies during the COVID-19 Pandemic",
+    "year": 2021,
+    "cited_by_count": 8,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Akanksha Jalan",
+      "Roman Matkovskyy",
+      "Larisa Yarovaya"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3134156951"
+  },
+  {
+    "doi": "10.3389/frai.2025.1578190",
+    "title": "Explainable machine learning to predict the cost of capital",
+    "year": 2025,
+    "cited_by_count": 8,
+    "type": "article",
+    "source": "Frontiers in Artificial Intelligence",
+    "authors": [
+      "Niklas Bussmann",
+      "Paolo Giudici",
+      "Alessandra Tanda",
+      "Ellen Pei‐yi Yu"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4409345193"
+  },
+  {
+    "doi": "10.1007/s42521-023-00095-9",
+    "title": "Market impact and efficiency in cryptoassets markets",
+    "year": 2023,
+    "cited_by_count": 7,
+    "type": "article",
+    "source": "Digital Finance",
+    "authors": [
+      "Emilio Barucci",
+      "Giancarlo Giuffra Moncayo",
+      "Daniele Marazzina"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4386800773"
+  },
+  {
+    "doi": "10.1016/j.ejor.2022.10.016",
+    "title": "Data-driven support for policy and decision-making in university research management: A case study from Germany",
+    "year": 2022,
+    "cited_by_count": 7,
+    "type": "article",
+    "source": "European Journal of Operational Research",
+    "authors": [
+      "Alona Zharova",
+      "Wolfgang Karl Härdle",
+      "Stefan Lessmann"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4308038020"
+  },
+  {
+    "doi": "10.1016/j.ijforecast.2025.02.007",
+    "title": "Deep learning and NLP in cryptocurrency forecasting: Integrating financial, blockchain, and social media data",
+    "year": 2025,
+    "cited_by_count": 7,
+    "type": "article",
+    "source": "International Journal of Forecasting",
+    "authors": [
+      "Vincent Gurgul",
+      "Stefan Lessmann",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4408559206"
+  },
+  {
+    "doi": "10.1016/j.eneco.2024.108008",
+    "title": "Multivariate probabilistic forecasting of electricity prices with trading applications",
+    "year": 2024,
+    "cited_by_count": 7,
+    "type": "article",
+    "source": "Energy Economics",
+    "authors": [
+      "Ilyas Agakishiev",
+      "Wolfgang Karl Härdle",
+      "Miloš Kopa",
+      "Karel Kozmík",
+      "Alla Petukhina"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4404055289"
+  },
+  {
+    "doi": "10.2139/ssrn.3753421",
+    "title": "Tail Risk Network Effects in the Cryptocurrency Market during the COVID-19 Crisis",
+    "year": 2020,
+    "cited_by_count": 7,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Rui Ren",
+      "Michael Althof",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3119060848"
+  },
+  {
+    "doi": "10.1142/s0219024920500569",
+    "title": "A CLOSED-FORM SOLUTION FOR OPTIMAL ORNSTEIN–UHLENBECK DRIVEN TRADING STRATEGIES",
+    "year": 2020,
+    "cited_by_count": 7,
+    "type": "article",
+    "source": "International Journal of Theoretical and Applied Finance",
+    "authors": [
+      "Alexander Lipton",
+      "Marcos López de Prado"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W3111020180"
+  },
+  {
+    "doi": "10.2139/ssrn.3580185",
+    "title": "Three Quant Lessons from COVID-19",
+    "year": 2020,
+    "cited_by_count": 7,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Alex Lipton",
+      "Marcos López de Prado"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3024793229"
+  },
+  {
+    "doi": "10.1016/j.dajour.2025.100605",
+    "title": "An analytical approach to credit risk assessment using machine learning models",
+    "year": 2025,
+    "cited_by_count": 7,
+    "type": "article",
+    "source": "Decision Analytics Journal",
+    "authors": [
+      "Marcos Machado",
+      "Daniel Chen",
+      "Joerg Osterrieder"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4412450521"
+  },
+  {
+    "doi": "10.1016/j.physa.2024.130103",
+    "title": "Stylized facts of metaverse non-fungible tokens",
+    "year": 2024,
+    "cited_by_count": 7,
+    "type": "article",
+    "source": "Physica A Statistical Mechanics and its Applications",
+    "authors": [
+      "Stephen Chan",
+      "Durga Chandrashekhar",
+      "Ward Almazloum",
+      "Yuanyuan Zhang",
+      "Nicholas Lord",
+      "Joerg Osterrieder",
+      "Jeffrey Chu"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4402527136"
+  },
+  {
+    "doi": "10.1016/j.ipm.2024.103972",
+    "title": "How can consumers without credit history benefit from the use of information processing and machine learning tools by financial institutions?",
+    "year": 2024,
+    "cited_by_count": 7,
+    "type": "article",
+    "source": "Information Processing & Management",
+    "authors": [
+      "Bjorn van Braak",
+      "Joerg Osterrieder",
+      "Marcos Machado"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4404632218"
+  },
+  {
+    "doi": "10.2139/ssrn.4095741",
+    "title": "Commodity Futures Return Predictability and Intertemporal Asset Pricing",
+    "year": 2022,
+    "cited_by_count": 7,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "John Cotter",
+      "Emmanuel Eyiah-Donkor",
+      "Valerio Potì"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3101908665"
+  },
+  {
+    "doi": "10.3390/en14123667",
+    "title": "Study on Companies from the Energy Sector from the Perspective of Performance through the Operating Cash Flow",
+    "year": 2021,
+    "cited_by_count": 7,
+    "type": "article",
+    "source": "Energies",
+    "authors": [
+      "Claudia Diana Sabău-Popa",
+      "Luminița Rus",
+      "Dana Simona Gherai",
+      "Codruța Mare",
+      "Ioan Gheorghe Țara"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3173932923"
+  },
+  {
+    "doi": "10.2139/ssrn.4253868",
+    "title": "Multiparty Democracy in Decentralized Autonomous Organization (DAO): Evidence from MakerDAO",
+    "year": 2022,
+    "cited_by_count": 7,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Xiaotong Sun",
+      "Xi Chen",
+      "Charalampos Stasinakis",
+      "Georgios Sermpinis"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4312742632"
+  },
+  {
+    "doi": "10.2139/ssrn.3528616",
+    "title": "Understanding Machine Learning for Diversified Portfolio Construction by Explainable AI",
+    "year": 2020,
+    "cited_by_count": 7,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Markus Jaeger",
+      "Stephan Krügel",
+      "Dimitri Marinelli",
+      "Jochen Papenbrock",
+      "Peter Schwendner"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3006218227"
+  },
+  {
+    "doi": "10.2139/ssrn.3722347",
+    "title": "Does Religious Philosophy Affect Investor Behaviour in the COVID-19 Times: Evidence from Herding in (Non-)Shariah Compliant Energy Firms",
+    "year": 2020,
+    "cited_by_count": 7,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Saqib Aziz",
+      "Akanksha Jalan",
+      "Roman Matkovskyy",
+      "Taoufik Bouraoui"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3175773392"
+  },
+  {
+    "doi": "10.1007/s44206-024-00105-2",
+    "title": "Responsible AI-Based Business Process Management and Improvement",
+    "year": 2024,
+    "cited_by_count": 6,
+    "type": "article",
+    "source": "Digital Society",
+    "authors": [
+      "Galena Pisoni",
+      "Maria Moloney"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4398167418"
+  },
+  {
+    "doi": "10.1007/s10693-024-00433-x",
+    "title": "The Early Days of Neobanks in Europe: Identification, Performance, and Riskiness",
+    "year": 2024,
+    "cited_by_count": 6,
+    "type": "article",
+    "source": "Journal of Financial Services Research",
+    "authors": [
+      "Alberto Citterio",
+      "Bernardo P. Marques",
+      "Alessandra Tanda"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4400327897"
+  },
+  {
+    "doi": "10.48550/arxiv.2303.10387",
+    "title": "A novel statistical framework for the analysis of the degree of technology adoption",
+    "year": 2023,
+    "cited_by_count": 6,
+    "type": "preprint",
+    "source": "arXiv (Cornell University)",
+    "authors": [
+      "Vahidin Jeleskovic",
+      "David Alexander Behrens",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4330337538"
+  },
+  {
+    "doi": "10.48550/arxiv.2311.14759",
+    "title": "Deep Learning and NLP in Cryptocurrency Forecasting: Integrating Financial, Blockchain, and Social Media Data",
+    "year": 2023,
+    "cited_by_count": 6,
+    "type": "preprint",
+    "source": "arXiv (Cornell University)",
+    "authors": [
+      "Vincent Gurgul",
+      "Stefan Lessmann",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4389115219"
+  },
+  {
+    "doi": "10.1111/rssa.12963",
+    "title": "Bayesian Spatio-Temporal Modeling for the Inpatient Hospital Costs of Alcohol-Related Disorders",
+    "year": 2022,
+    "cited_by_count": 6,
+    "type": "article",
+    "source": "Journal of the Royal Statistical Society Series A (Statistics in Society)",
+    "authors": [
+      "Zhen Yu",
+      "Keming Yu",
+      "Wolfgang Karl Härdle",
+      "Xueliang Zhang",
+      "Kai Wang",
+      "Maozai Tian"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4309723650"
+  },
+  {
+    "doi": "10.1002/bimj.202200060",
+    "title": "Smoothed quantile regression for partially functional linear models in high dimensions",
+    "year": 2023,
+    "cited_by_count": 6,
+    "type": "article",
+    "source": "Biometrical Journal",
+    "authors": [
+      "Zhihao Wang",
+      "Yongxin Bai",
+      "Wolfgang Karl Härdle",
+      "Maozai Tian"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4372332189"
+  },
+  {
+    "doi": "10.1007/s11222-024-10487-5",
+    "title": "A comprehensive comparison of goodness-of-fit tests for logistic regression models",
+    "year": 2024,
+    "cited_by_count": 6,
+    "type": "article",
+    "source": "Statistics and Computing",
+    "authors": [
+      "Huiling Liu",
+      "Xinmin Li",
+      "Feifei Chen",
+      "Wolfgang Karl Härdle",
+      "Hua Liang"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4402071574"
+  },
+  {
+    "doi": "10.1007/s00180-019-00951-6",
+    "title": "Estimation and determinants of Chinese banks’ total factor efficiency: a new vision based on unbalanced development of Chinese banks and their overall risk",
+    "year": 2020,
+    "cited_by_count": 6,
+    "type": "article",
+    "source": "Computational Statistics",
+    "authors": [
+      "Shiyi Chen",
+      "Wolfgang Karl Härdle",
+      "Li Wang"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W3122763016"
+  },
+  {
+    "doi": "10.2139/ssrn.3895330",
+    "title": "Finance is Not Excused: Why Finance Should Not Flout Basic Principles of Statistics",
+    "year": 2021,
+    "cited_by_count": 6,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "David H. Bailey",
+      "Marcos López de Prado"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3193098941"
+  },
+  {
+    "doi": "10.3390/jrfm15060248",
+    "title": "Mitigation Strategies for COVID-19: Lessons from the K-SEIR Model Calibrated to the Observable Data",
+    "year": 2022,
+    "cited_by_count": 6,
+    "type": "article",
+    "source": "Journal of risk and financial management",
+    "authors": [
+      "Alexander Lipton",
+      "Marcos López de Prado"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4281762165"
+  },
+  {
+    "doi": "10.48550/arxiv.2103.00949",
+    "title": "Explainable AI in Credit Risk Management",
+    "year": 2021,
+    "cited_by_count": 6,
+    "type": "preprint",
+    "source": "Data Archiving and Networked Services (DANS)",
+    "authors": [
+      "Branka Hadji Misheva",
+      "Joerg Osterrieder",
+      "Ali Hirsa",
+      "Onkar P. Kulkarni",
+      "Stephen Fung Lin"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4287319433"
+  },
+  {
+    "doi": "10.2139/ssrn.4349078",
+    "title": "A Primer on Artificial Intelligence and Machine Learning for the Financial Services Industry",
+    "year": 2023,
+    "cited_by_count": 6,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Joerg Osterrieder"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4319592075"
+  },
+  {
+    "doi": "10.1016/j.jretconser.2024.104101",
+    "title": "Predicting retail customers' distress in the finance industry: An early warning system approach",
+    "year": 2024,
+    "cited_by_count": 6,
+    "type": "article",
+    "source": "Journal of Retailing and Consumer Services",
+    "authors": [
+      "Jaap Beltman",
+      "Marcos Machado",
+      "Joerg Osterrieder"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4403463602"
+  },
+  {
+    "doi": "10.2139/ssrn.3710435",
+    "title": "Commodity Futures Return Predictability and Intertemporal Asset Pricing",
+    "year": 2020,
+    "cited_by_count": 6,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "John Cotter",
+      "Emmanuel Eyiah-Donkor",
+      "Valerio Potì"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3123455154"
+  },
+  {
+    "doi": "10.1016/j.frl.2023.104608",
+    "title": "Can private health insurance improve happiness? Evidence from European countries",
+    "year": 2023,
+    "cited_by_count": 6,
+    "type": "article",
+    "source": "Finance research letters",
+    "authors": [
+      "Gabriela-Mihaela Mureşan",
+      "Cristina Ciumaş",
+      "Simona Laura Dragoș",
+      "Codruța Mare"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4387807113"
+  },
+  {
+    "doi": "10.1016/j.spasta.2021.100558",
+    "title": "Spatial clustering behaviour of Covid-19 conditioned by the development level: Case study for the administrative units in Romania",
+    "year": 2021,
+    "cited_by_count": 6,
+    "type": "article",
+    "source": "Spatial Statistics",
+    "authors": [
+      "Ștefana Cioban",
+      "Codruța Mare"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4200562321"
+  },
+  {
+    "doi": "10.24818/ea/2021/56/290",
+    "title": "Socio-Economic and Macro-Financial Determinants and Spatial Effects on European Private Health Insurance Markets",
+    "year": 2021,
+    "cited_by_count": 6,
+    "type": "article",
+    "source": "Amfiteatru Economic",
+    "authors": [
+      "Gabriela-Mihaela Mureşan",
+      "Cristian Mihai Dragoş",
+      "Codruța Mare",
+      "Simona Laura Dragoș",
+      "Alexandra Pintea"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3128507922"
+  },
+  {
+    "doi": "10.2139/ssrn.3600775",
+    "title": "Modelling the Evolution of Wind and Solar Power Infeed Forecasts",
+    "year": 2020,
+    "cited_by_count": 6,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Wei Li",
+      "Florentina Paraschiv"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3176806101"
+  },
+  {
+    "doi": "10.5547/01956574.44.4.imas",
+    "title": "Cross-border Effects between the Spanish and French Electricity Markets: Asymmetric Dynamics and Benefits in the Light of European Market Integration",
+    "year": 2022,
+    "cited_by_count": 6,
+    "type": "article",
+    "source": "The Energy Journal",
+    "authors": [
+      "Ignacio Mas Urquijo",
+      "Florentina Paraschiv"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4285724889"
+  },
+  {
+    "doi": "10.1016/j.jbankfin.2023.106992",
+    "title": "Back to the roots of internal credit risk models: Does risk explain why banks' risk-weighted asset levels converge over time?",
+    "year": 2023,
+    "cited_by_count": 6,
+    "type": "article",
+    "source": "Journal of Banking & Finance",
+    "authors": [
+      "Victoria Böhnke",
+      "Steven Ongena",
+      "Florentina Paraschiv",
+      "Endre J. Reite"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4386629773"
+  },
+  {
+    "doi": "10.2139/ssrn.3663220",
+    "title": "Matrix Evolutions: Synthetic Correlations and Explainable Machine Learning for Constructing Robust Investment Portfolios",
+    "year": 2020,
+    "cited_by_count": 6,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Jochen Papenbrock",
+      "Peter Schwendner",
+      "Markus Jaeger",
+      "Stephan Krügel"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3091492931"
+  },
+  {
+    "doi": "10.1142/s109440602440002x",
+    "title": "The Stock and Option Market Response to Negative ESG News",
+    "year": 2024,
+    "cited_by_count": 6,
+    "type": "article",
+    "source": "The International journal of accounting/International journal of accounting",
+    "authors": [
+      "Tomasz Orpiszewski",
+      "Mark R. Thompson",
+      "Peter Schwendner"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4404882895"
+  },
+  {
+    "doi": "10.3917/reco.pr2.0173",
+    "title": "Can Bitcoin Be an Inflation Hedge? Evidence from a Quantile-on-Quantile Model",
+    "year": 2021,
+    "cited_by_count": 6,
+    "type": "article",
+    "source": "Revue économique",
+    "authors": [
+      "Roman Matkovskyy",
+      "Akanksha Jalan"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W3135638932"
+  },
+  {
+    "doi": "10.24818/ea/2023/64/903",
+    "title": "Can Health Insurance Improve the Happiness of the Romanian People?",
+    "year": 2023,
+    "cited_by_count": 5,
+    "type": "article",
+    "source": "Amfiteatru Economic",
+    "authors": [
+      "Gabriela-Mihaela Mureşan",
+      "Codruța Mare",
+      "Dan Tudor Lazăr",
+      "Paul Lazar"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4386275070"
+  },
+  {
+    "doi": "10.2139/ssrn.3804861",
+    "title": "Understanding Smart Contracts: Hype or Hope?",
+    "year": 2021,
+    "cited_by_count": 5,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Elizaveta Zinovyeva",
+      "Raphael Constantin Georg Reule",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3160832198"
+  },
+  {
+    "doi": "10.1002/sim.9889",
+    "title": "A Bayesian multistage spatio‐temporally dependent model for spatial clustering and variable selection",
+    "year": 2023,
+    "cited_by_count": 5,
+    "type": "article",
+    "source": "Statistics in Medicine",
+    "authors": [
+      "Shaopei Ma",
+      "Keming Yu",
+      "Man‐Lai Tang",
+      "Jianxin Pan",
+      "Wolfgang Karl Härdle",
+      "Maozai Tian"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4386315486"
+  },
+  {
+    "doi": "10.24818/ida-cl/2024.63",
+    "title": "Calibrating CAT Bonds for Mexican Earthquakes",
+    "year": 2024,
+    "cited_by_count": 5,
+    "type": "preprint",
+    "source": "",
+    "authors": [
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3122174070"
+  },
+  {
+    "doi": "10.2139/ssrn.4238213",
+    "title": "Financial Analytics of Inverse BTC Options in a Stochastic Volatility World",
+    "year": 2022,
+    "cited_by_count": 5,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Huei-Wen Teng",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4312889595"
+  },
+  {
+    "doi": "10.1017/s0266466620000304",
+    "title": "FACTORISABLE MULTITASK QUANTILE REGRESSION",
+    "year": 2020,
+    "cited_by_count": 5,
+    "type": "article",
+    "source": "Econometric Theory",
+    "authors": [
+      "Shih-Kang Chao",
+      "Wolfgang Karl Härdle",
+      "Ming Yuan"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W3123835220"
+  },
+  {
+    "doi": "10.3905/jpm.2023.1.477",
+    "title": "Where Are the Factors in Factor Investing?",
+    "year": 2023,
+    "cited_by_count": 5,
+    "type": "article",
+    "source": "The Journal of Portfolio Management",
+    "authors": [
+      "Marcos López de Prado"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4321456354"
+  },
+  {
+    "doi": "10.2139/ssrn.3534445",
+    "title": "A Closed-Form Solution for Optimal Mean-Reverting Trading Strategies",
+    "year": 2020,
+    "cited_by_count": 5,
+    "type": "preprint",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Alexander Lipton",
+      "Marcos López de Prado"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3005413475"
+  },
+  {
+    "doi": "10.2139/ssrn.4511992",
+    "title": "Unraveling Market Mysteries: A Comprehensive Review of Financial Anomalies and Puzzles",
+    "year": 2023,
+    "cited_by_count": 5,
+    "type": "review",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Joerg Osterrieder",
+      "Michael Seigne"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4385190919"
+  },
+  {
+    "doi": "10.1145/3529190.3534753",
+    "title": "Are Active and Assisted Living applications addressing the main acceptance concerns of their beneficiaries? Preliminary insights from a scoping review",
+    "year": 2022,
+    "cited_by_count": 5,
+    "type": "review",
+    "source": "",
+    "authors": [
+      "Sara Colantonio",
+      "Mladjan Jovanovic",
+      "Eftim Zdravevski",
+      "Petre Lameski",
+      "Hilda Tellioğlu",
+      "Martin Kampel",
+      "Francisco Flórez‐Revuelta"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4285014537"
+  },
+  {
+    "doi": "10.15439/2024f3979",
+    "title": "Benchmarking OpenAI's APIs and Large Language Models for Repeatable, Efficient Question Answering Across Multiple Documents",
+    "year": 2024,
+    "cited_by_count": 5,
+    "type": "article",
+    "source": "Annals of Computer Science and Information Systems",
+    "authors": [
+      "Elena Filipovska",
+      "Ana Mladenovska",
+      "Merxhan Bajrami",
+      "Jovana Dobreva",
+      "Velislava Hillman",
+      "Petre Lameski",
+      "Eftim Zdravevski"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4403674165"
+  },
+  {
+    "doi": "10.1007/s10287-020-00370-9",
+    "title": "Portfolio stress testing applied to commodity futures",
+    "year": 2020,
+    "cited_by_count": 5,
+    "type": "article",
+    "source": "Computational Management Science",
+    "authors": [
+      "Florentina Paraschiv",
+      "Stine Marie Reese",
+      "Margrethe Ringkjøb Skjelstad"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W2908883189"
+  },
+  {
+    "doi": "10.2139/ssrn.3666485",
+    "title": "Intraday Electricity Pricing of Night Contracts",
+    "year": 2020,
+    "cited_by_count": 5,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Marcel Kremer",
+      "Ruediger Kiesel",
+      "Florentina Paraschiv"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3131078568"
+  },
+  {
+    "doi": "10.2139/ssrn.4475327",
+    "title": "Oil-Gas Price Relationships on Three Continents: Disruptions and Equilibria",
+    "year": 2023,
+    "cited_by_count": 5,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Christoph Halser",
+      "Florentina Paraschiv",
+      "Marianna Russo"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4380563043"
+  },
+  {
+    "doi": "10.2139/ssrn.3750619",
+    "title": "Bitcoin vs Inflation: Can Bitcoin Be a Macro Hedge? Evidence From a Quantile-on-Quantile Model.",
+    "year": 2020,
+    "cited_by_count": 5,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Roman Matkovskyy",
+      "Akanksha Jalan"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3134775448"
+  },
+  {
+    "doi": "10.3389/frai.2020.629105",
+    "title": "Editorial: Financial Intermediation Versus Disintermediation: Opportunities and Challenges in the FinTech Era",
+    "year": 2021,
+    "cited_by_count": 5,
+    "type": "editorial",
+    "source": "Frontiers in Artificial Intelligence",
+    "authors": [
+      "Meryem Duygun",
+      "Shatha Qamhieh Hashem",
+      "Alessandra Tanda"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3118275546"
+  },
+  {
+    "doi": "10.1007/978-3-030-81835-7_2",
+    "title": "A Historical Perspective on Disruptive Technologies",
+    "year": 2021,
+    "cited_by_count": 5,
+    "type": "book-chapter",
+    "source": "Palgrave studies in financial services technology",
+    "authors": [
+      "Rossella Locatelli",
+      "Cristiana Schena",
+      "Alessandra Tanda"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W3208979099"
+  },
+  {
+    "doi": "10.1016/j.frl.2023.104549",
+    "title": "Modelling taxpayers’ behaviour based on prediction of trust using sentiment analysis",
+    "year": 2023,
+    "cited_by_count": 4,
+    "type": "article",
+    "source": "Finance research letters",
+    "authors": [
+      "Ioana-Florina Coita",
+      "Ștefana Belbe",
+      "Codruța Mare",
+      "Joerg Osterrieder",
+      "Christian Hopp"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4387232416"
+  },
+  {
+    "doi": "10.1007/s00180-025-01629-y",
+    "title": "A machine learning based regulatory risk index for cryptocurrencies",
+    "year": 2025,
+    "cited_by_count": 4,
+    "type": "article",
+    "source": "Computational Statistics",
+    "authors": [
+      "Xinwen Ni",
+      "Taojun Xie",
+      "Wolfgang Karl Härdle",
+      "Xiaorui Zuo"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3089295752"
+  },
+  {
+    "doi": "10.2139/ssrn.4594467",
+    "title": "Mitigating Digital Asset Risks",
+    "year": 2023,
+    "cited_by_count": 4,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Huei-Wen Teng",
+      "Wolfgang Karl Härdle",
+      "Joerg Osterrieder",
+      "Lennart John Baals",
+      "Vassilios G. Papavassiliou",
+      "Karolina Bolesta",
+      "Audrius Kabašinskas",
+      "Olivija Filipovska",
+      "Nikolaos S. Thomaidis",
+      "Alexios Ioannis Moukas"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4388584837"
+  },
+  {
+    "doi": "10.1016/j.irfa.2024.103246",
+    "title": "Cross-exchange crypto risk: A high-frequency dynamic network perspective",
+    "year": 2024,
+    "cited_by_count": 4,
+    "type": "article",
+    "source": "International Review of Financial Analysis",
+    "authors": [
+      "Yifu Wang",
+      "Wanbo Lu",
+      "Min-Bin Lin",
+      "Rui Ren",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4394014244"
+  },
+  {
+    "doi": "10.1142/9781800612723_0001",
+    "title": "Understanding Smart Contracts: Hype or Hope?",
+    "year": 2023,
+    "cited_by_count": 4,
+    "type": "book-chapter",
+    "source": "Transformations in banking, finance and regulation",
+    "authors": [
+      "Elizaveta Zinovyeva",
+      "Raphael Constantin Georg Reule",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W3138646832"
+  },
+  {
+    "doi": "10.1111/1740-9713.01588",
+    "title": "How “Backtest Overfitting” in Finance Leads to False Discoveries",
+    "year": 2021,
+    "cited_by_count": 4,
+    "type": "article",
+    "source": "Significance",
+    "authors": [
+      "David H. Bailey",
+      "Marcos López de Prado"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3214812164"
+  },
+  {
+    "doi": "10.3905/jpm.2022.1.403",
+    "title": "Type I and Type II Errors of the Sharpe Ratio under Multiple Testing",
+    "year": 2022,
+    "cited_by_count": 4,
+    "type": "article",
+    "source": "The Journal of Portfolio Management",
+    "authors": [
+      "Marcos López de Prado"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4288757836"
+  },
+  {
+    "doi": "10.48550/arxiv.2107.06008",
+    "title": "Wasserstein GAN: Deep Generation applied on Bitcoins financial time series",
+    "year": 2021,
+    "cited_by_count": 4,
+    "type": "preprint",
+    "source": "arXiv (Cornell University)",
+    "authors": [
+      "Samuel Rikli",
+      "Daniel Nico Bigler",
+      "Moritz Pfenninger",
+      "Joerg Osterrieder"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3177703093"
+  },
+  {
+    "doi": "10.2139/ssrn.4634266",
+    "title": "An Overview - Stress Test Designs for the Evaluation of AI and ML Models Under Shifting Financial Conditions to Improve the Robustness of Models",
+    "year": 2023,
+    "cited_by_count": 4,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Joerg Osterrieder",
+      "Veni Arakelian",
+      "Ioana Florina Coita",
+      "Branka Hadji Misheva",
+      "Audrius Kabašinskas",
+      "Marcos Machado",
+      "Codruța Mare"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4388901089"
+  },
+  {
+    "doi": "10.1007/s10203-025-00512-1",
+    "title": "Modeling commodity price co-movement: building on traditional time series models and exploring applications of machine learning algorithms",
+    "year": 2025,
+    "cited_by_count": 4,
+    "type": "article",
+    "source": "Decisions in Economics and Finance",
+    "authors": [
+      "Luca L. Kozian",
+      "Marcos Machado",
+      "Joerg Osterrieder"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4407070070"
+  },
+  {
+    "doi": "10.1145/3677052.3698644",
+    "title": "Evaluating Financial Relational Graphs: Interpretation Before Prediction",
+    "year": 2024,
+    "cited_by_count": 4,
+    "type": "article",
+    "source": "",
+    "authors": [
+      "Y. Niu",
+      "Lixian Lu",
+      "Rian Dolphin",
+      "Valerio Potì",
+      "Ruihai Dong"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4404351500"
+  },
+  {
+    "doi": "10.2139/ssrn.3800819",
+    "title": "Shall the winning last? A Study of Recent Bubbles and Persistence",
+    "year": 2021,
+    "cited_by_count": 4,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Akanksha Jalan",
+      "Roman Matkovskyy",
+      "Valerio Potì"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3154998671"
+  },
+  {
+    "doi": "10.1007/s10182-024-00520-3",
+    "title": "Exploring the spatial clustering and spillover effects of COVID-19 vaccination uptake in Romania: an analysis at municipality level",
+    "year": 2024,
+    "cited_by_count": 4,
+    "type": "article",
+    "source": "AStA Advances in Statistical Analysis",
+    "authors": [
+      "Codruța Mare",
+      "Ștefana Belbe",
+      "Norbert Petrovici"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4405892250"
+  },
+  {
+    "doi": "10.1016/j.ijforecast.2021.10.002",
+    "title": "Technical analysis, spread trading, and data snooping control",
+    "year": 2021,
+    "cited_by_count": 4,
+    "type": "article",
+    "source": "International Journal of Forecasting",
+    "authors": [
+      "Ioannis Psaradellis",
+      "Jason Laws",
+      "Athanasios A. Pantelous",
+      "Georgios Sermpinis"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3215706775"
+  },
+  {
+    "doi": "10.1080/00472778.2024.2431232",
+    "title": "Peer-to-peer lending: Exploring borrowers’ motivations and expectations",
+    "year": 2024,
+    "cited_by_count": 4,
+    "type": "article",
+    "source": "Journal of Small Business Management",
+    "authors": [
+      "Luisa Anderloni",
+      "Alla Petukhina",
+      "Alessandra Tanda"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4405105370"
+  },
+  {
+    "doi": "10.15308/finiz-2020-125-130",
+    "title": "The Necessity of Digitalization of the Banking System - A Chance or a Threat to the Development of the Banking Market?",
+    "year": 2020,
+    "cited_by_count": 3,
+    "type": "article",
+    "source": "",
+    "authors": [
+      "Tamara Vesić",
+      "Cvetko Lazović",
+      "Dora Petronijević"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3113294764"
+  },
+  {
+    "doi": "10.2139/ssrn.3714632",
+    "title": "Tail-Risk Protection: Machine Learning Meets Modern Econometrics",
+    "year": 2020,
+    "cited_by_count": 3,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Bruno Spilak",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3134720201"
+  },
+  {
+    "doi": "10.2139/ssrn.3816558",
+    "title": "CATE Meets ML - Conditional Average Treatment Effect and Machine Learning",
+    "year": 2021,
+    "cited_by_count": 3,
+    "type": "preprint",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Daniel Jacob"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3155977228"
+  },
+  {
+    "doi": "10.2139/ssrn.4483490",
+    "title": "Portfolio Tail-Risk Protection With Non-linear Latent Factors",
+    "year": 2023,
+    "cited_by_count": 3,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Bruno Spilak",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4381955825"
+  },
+  {
+    "doi": "10.2139/ssrn.3512994",
+    "title": "Codependence (Presentation Slides)",
+    "year": 2020,
+    "cited_by_count": 3,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Marcos López de Prado"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3008111835"
+  },
+  {
+    "doi": "10.2139/ssrn.3637020",
+    "title": "Interpretable Machine Learning: Shapley Values (Seminar Slides)",
+    "year": 2020,
+    "cited_by_count": 3,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Marcos López de Prado"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3086283753"
+  },
+  {
+    "doi": "10.3389/frai.2022.1007074",
+    "title": "Editorial: Artificial intelligence in finance and industry: Highlights from 6 European COST conferences",
+    "year": 2022,
+    "cited_by_count": 3,
+    "type": "editorial",
+    "source": "Frontiers in Artificial Intelligence",
+    "authors": [
+      "Andreas Henrici",
+      "Joerg Osterrieder"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4295066518"
+  },
+  {
+    "doi": "10.2139/ssrn.4588767",
+    "title": "Bankruptcy Prediction of Privately Held Smes Using Feature Selection Methods",
+    "year": 2023,
+    "cited_by_count": 3,
+    "type": "preprint",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Florentina Paraschiv",
+      "Markus Schmid",
+      "Ranik Raaen Wahlstrøm"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4387225461"
+  },
+  {
+    "doi": "10.1002/ijfe.2863",
+    "title": "Cryptocurrencies and Lucky Factors: The value of technical and fundamental analysis",
+    "year": 2023,
+    "cited_by_count": 3,
+    "type": "article",
+    "source": "International Journal of Finance & Economics",
+    "authors": [
+      "Mingzhe Wei",
+      "Ioannis Kyriakou",
+      "Georgios Sermpinis",
+      "Charalampos Stasinakis"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4385256573"
+  },
+  {
+    "doi": "10.3389/frai.2024.1448045",
+    "title": "Editorial: Trends in AI4ESG: AI for sustainable finance and ESG technology",
+    "year": 2024,
+    "cited_by_count": 3,
+    "type": "editorial",
+    "source": "Frontiers in Artificial Intelligence",
+    "authors": [
+      "Peter Schwendner",
+      "Jan-Alexander Posth"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4400014594"
+  },
+  {
+    "doi": "10.37190/ord230402",
+    "title": "Has the pandemic changed the relationships between fintechs and banks?",
+    "year": 2023,
+    "cited_by_count": 2,
+    "type": "article",
+    "source": "Badania Operacyjne i Decyzje/Operations Research and Decisions",
+    "authors": [
+      "Barbara Będowska-Sójka",
+      "Agata Kliber",
+      "Laivi Laidroo"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4390680794"
+  },
+  {
+    "doi": "10.24294/jipd.v8i2.2582",
+    "title": "The legal regulation of artificial intelligence security in Ukrainian banking",
+    "year": 2023,
+    "cited_by_count": 2,
+    "type": "article",
+    "source": "Journal of Infrastructure Policy and Development",
+    "authors": [
+      "Alona Mykolaivna Klochko",
+      "Мykola Kurylo",
+      "O.V. Rohovenko",
+      "Н.В. Волченко",
+      "Assol Shulzhenko"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4390298389"
+  },
+  {
+    "doi": "10.2478/zireb-2022-0025",
+    "title": "Overseas Transaction Fees: Sending Money via Bitcoin vs. Banks",
+    "year": 2022,
+    "cited_by_count": 2,
+    "type": "article",
+    "source": "Zagreb international review of economics and business/Zagreb international review of economics & business",
+    "authors": [
+      "Domagoj Sajter"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4311130415"
+  },
+  {
+    "doi": "10.1007/s10260-023-00717-x",
+    "title": "Hidden Markov models for longitudinal rating data with dynamic response styles",
+    "year": 2023,
+    "cited_by_count": 2,
+    "type": "article",
+    "source": "Statistical Methods & Applications",
+    "authors": [
+      "Roberto Colombi",
+      "Sabrina Giordano",
+      "Maria Kateri"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4387133771"
+  },
+  {
+    "doi": "10.1186/s41937-023-00107-w",
+    "title": "Regime-dependent drivers of the EUR/CHF exchange rate",
+    "year": 2023,
+    "cited_by_count": 2,
+    "type": "article",
+    "source": "Zeitschrift für schweizerische Statistik und Volkswirtschaft/Schweizerische Zeitschrift für Volkswirtschaft und Statistik/Swiss journal of economics and statistics",
+    "authors": [
+      "Piotr Kotlarz",
+      "Michael Hanke",
+      "Sebastian Stöckl"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4321371465"
+  },
+  {
+    "doi": "10.5445/ir/1000134345",
+    "title": "Short-term Risk Management for Electricity Retailers Under Rising Shares of Decentralized Solar Generation",
+    "year": 2021,
+    "cited_by_count": 2,
+    "type": "preprint",
+    "source": "Repository KITopen (Karlsruhe Institute of Technology)",
+    "authors": [
+      "Marianna Russo",
+      "Emil Kraft",
+      "Valentin Bertsch",
+      "Dogan Keles"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3185483999"
+  },
+  {
+    "doi": "10.1016/j.jspi.2020.10.007",
+    "title": "Simultaneous inference of the partially linear model with a multivariate unknown function",
+    "year": 2020,
+    "cited_by_count": 2,
+    "type": "article",
+    "source": "Journal of Statistical Planning and Inference",
+    "authors": [
+      "Kun Ho Kim",
+      "Shih-Kang Chao",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W3107261956"
+  },
+  {
+    "doi": "10.48550/arxiv.2103.12461",
+    "title": "Cryptocurrency Dynamics: Rodeo or Ascot?",
+    "year": 2021,
+    "cited_by_count": 2,
+    "type": "preprint",
+    "source": "arXiv (Cornell University)",
+    "authors": [
+      "Konstantin Häusler",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4287257322"
+  },
+  {
+    "doi": "10.1007/s11156-024-01313-0",
+    "title": "Spectral risk for digital assets",
+    "year": 2024,
+    "cited_by_count": 2,
+    "type": "article",
+    "source": "Review of Quantitative Finance and Accounting",
+    "authors": [
+      "Meng-Jou Lu",
+      "Matúš Horváth",
+      "XingJia Wang",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4400227246"
+  },
+  {
+    "doi": "10.1007/978-3-030-91231-4_94",
+    "title": "Tail-Risk Protection: Machine Learning Meets Modern Econometrics",
+    "year": 2022,
+    "cited_by_count": 2,
+    "type": "book-chapter",
+    "source": "",
+    "authors": [
+      "Bruno Spilak",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W3160094744"
+  },
+  {
+    "doi": "10.2139/ssrn.3517595",
+    "title": "Clustered Feature Importance (Presentation Slides)",
+    "year": 2020,
+    "cited_by_count": 2,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Marcos López de Prado"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3006612813"
+  },
+  {
+    "doi": "10.1142/9789819813049_0003",
+    "title": "Overcoming Markowitz’s Instability with the Help of the Hierarchical Risk Parity (HRP): Theoretical Evidence",
+    "year": 2025,
+    "cited_by_count": 2,
+    "type": "book-chapter",
+    "source": "WORLD SCIENTIFIC eBooks",
+    "authors": [
+      "Alexandre Antonov",
+      "Alexander Lipton",
+      "Marcos López de Prado"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4410797662"
+  },
+  {
+    "doi": "10.2139/ssrn.4748151",
+    "title": "Overcoming Markowitz's Instability with the Help of the Hierarchical Risk Parity (HRP): Theoretical Evidence",
+    "year": 2024,
+    "cited_by_count": 2,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Alexandre Antonov",
+      "Alex Lipton",
+      "Marcos López de Prado"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4393082859"
+  },
+  {
+    "doi": "10.48550/arxiv.2311.07513",
+    "title": "A Hypothesis on Good Practices for AI-based Systems for Financial Time Series Forecasting: Towards Domain-Driven XAI Methods",
+    "year": 2023,
+    "cited_by_count": 2,
+    "type": "preprint",
+    "source": "arXiv (Cornell University)",
+    "authors": [
+      "Branka Hadji Misheva",
+      "Joerg Osterrieder"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4388685694"
+  },
+  {
+    "doi": "10.2139/ssrn.3885659",
+    "title": "Wasserstein GAN: Deep Generation Applied on Financial Time Series",
+    "year": 2021,
+    "cited_by_count": 2,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Moritz Pfenninger",
+      "Daniel Nico Bigler",
+      "Samuel Rikli",
+      "Joerg Osterrieder"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4285553811"
+  },
+  {
+    "doi": "10.2139/ssrn.4893677",
+    "title": "A discussion paper for possible approaches to building a statistically valid backtesting framework",
+    "year": 2024,
+    "cited_by_count": 2,
+    "type": "preprint",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Veni Arakelian",
+      "Karolina Bolesta",
+      "Silvija Vlah Jerić",
+      "Yiting Liu",
+      "Joerg Osterrieder",
+      "Valerio Potì",
+      "Peter Schwendner",
+      "Kristina Šutienė",
+      "Abraham Itzhak Weinberg"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4400729802"
+  },
+  {
+    "doi": "10.2139/ssrn.4393371",
+    "title": "Sentiment, Productivity, and Economic Growth",
+    "year": 2023,
+    "cited_by_count": 2,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "George M. Constantinides",
+      "Maurizio Montone",
+      "Valerio Potì",
+      "Stella Spilioti"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4328021723"
+  },
+  {
+    "doi": "10.2139/ssrn.4209207",
+    "title": "Sentiment, productivity, and economic growth",
+    "year": 2022,
+    "cited_by_count": 2,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "George M. Constantinides",
+      "Maurizio Montone",
+      "Valerio Potì",
+      "Stella Spilioti"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4296250769"
+  },
+  {
+    "doi": "10.2139/ssrn.3770061",
+    "title": "Deep Reinforcement Learning and Genetic Algorithm for a Pairs Trading Task on commodities",
+    "year": 2020,
+    "cited_by_count": 2,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Georgios Sermpinis",
+      "Charalampos Stasinakis",
+      "Xiangyu Zong"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3183825346"
+  },
+  {
+    "doi": "10.1016/j.engappai.2025.110834",
+    "title": "A temporal graph-based contrastive approach for financial time series forecasting",
+    "year": 2025,
+    "cited_by_count": 2,
+    "type": "article",
+    "source": "Engineering Applications of Artificial Intelligence",
+    "authors": [
+      "Iman Barazandeh",
+      "Saman Haratizadeh",
+      "Georgios Sermpinis"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4409653870"
+  },
+  {
+    "doi": "10.2139/ssrn.3942764",
+    "title": "Tackling the exponential scaling of signature-based GANs for high-dimensional financial time series generation",
+    "year": 2021,
+    "cited_by_count": 2,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Fernando De Meer",
+      "Peter Schwendner",
+      "Marcus Wunsch"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3206062124"
+  },
+  {
+    "doi": "10.1080/00036846.2021.1985075",
+    "title": "Price transmission in European fish markets",
+    "year": 2021,
+    "cited_by_count": 2,
+    "type": "article",
+    "source": "Applied Economics",
+    "authors": [
+      "Suikai Gao",
+      "Guillaume Bagnarosa",
+      "Michael Dowling",
+      "Roman Matkovskyy",
+      "Dima Tawil"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W3207440413"
+  },
+  {
+    "doi": "10.1007/s10614-024-10763-6",
+    "title": "Explaining Mortgage Defaults Using SHAP and LASSO",
+    "year": 2024,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "Computational Economics",
+    "authors": [
+      "Belma Öztürkkal",
+      "Ranik Raaen Wahlstrøm"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4405815404"
+  },
+  {
+    "doi": "10.3389/frai.2023.1276804",
+    "title": "Share buybacks: a theoretical exploration of genetic algorithms and mathematical optionality",
+    "year": 2023,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "Frontiers in Artificial Intelligence",
+    "authors": [
+      "Joerg Osterrieder"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4388294010"
+  },
+  {
+    "doi": "10.3390/computers13120345",
+    "title": "Blockchain-Enabled Pension System Innovations: A Hungarian Case Study on Business Process Management Integration",
+    "year": 2024,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "Computers",
+    "authors": [
+      "Dániel Kovács",
+      "Bálint Molnár",
+      "Viktor Weininger"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4405537140"
+  },
+  {
+    "doi": "10.1145/3543873.3587621",
+    "title": "Regime-based Implied Stochastic Volatility Model for Crypto Option Pricing",
+    "year": 2023,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "",
+    "authors": [
+      "Danial Saef",
+      "Yuanrong Wang",
+      "Tomaso Aste"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4367310402"
+  },
+  {
+    "doi": "10.1016/j.jcomm.2022.100288",
+    "title": "Revisiting the Silver Crisis",
+    "year": 2022,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "Journal of commodity markets",
+    "authors": [
+      "Don Bredın",
+      "Valerio Potì",
+      "Enrique Salvador"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4298008282"
+  },
+  {
+    "doi": "10.48550/arxiv.2009.12129",
+    "title": "A first econometric analysis of the CRIX family",
+    "year": 2020,
+    "cited_by_count": 1,
+    "type": "preprint",
+    "source": "arXiv (Cornell University)",
+    "authors": [
+      "Shi Chen",
+      "Cathy Yi‐Hsuan Chen",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3122914528"
+  },
+  {
+    "doi": "10.2139/ssrn.4076843",
+    "title": "Does non-linear factorization of financial returns help build better and stabler portfolios?",
+    "year": 2022,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Bruno Spilak",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4226020911"
+  },
+  {
+    "doi": "10.48550/arxiv.2009.12121",
+    "title": "A Machine Learning Based Regulatory Risk Index for Cryptocurrencies",
+    "year": 2020,
+    "cited_by_count": 1,
+    "type": "preprint",
+    "source": "arXiv (Cornell University)",
+    "authors": [
+      "Xinwen Ni",
+      "Wolfgang Karl Härdle",
+      "Taojun Xie"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3124061092"
+  },
+  {
+    "doi": "10.2139/ssrn.4308825",
+    "title": "Cross-exchange Crypto Risk: A High-frequency Dynamic Network Perspective",
+    "year": 2022,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Wanbo Lu",
+      "Yifu Wang",
+      "Min-Bin Lin",
+      "Rui Ren",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4313158830"
+  },
+  {
+    "doi": "10.1007/s42521-024-00123-2",
+    "title": "Regime switching forecasting for cryptocurrencies",
+    "year": 2025,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "Digital Finance",
+    "authors": [
+      "Ilyas Agakishiev",
+      "Wolfgang Karl Härdle",
+      "Denis Becker",
+      "Xiaorui Zuo"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4406937210"
+  },
+  {
+    "doi": "10.2139/ssrn.3786669",
+    "title": "Data Analytics Driven Controlling: Bridging Statistical Modeling and Managerial Intuition",
+    "year": 2020,
+    "cited_by_count": 1,
+    "type": "preprint",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Kainat Khowaja",
+      "Danial Saef",
+      "Sergej Sizov",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3111601542"
+  },
+  {
+    "doi": "10.2139/ssrn.4527675",
+    "title": "Multivariate Probabilistic Forecasting of Electricity Prices With Trading Applications",
+    "year": 2023,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Ilyas Agakishiev",
+      "Wolfgang Karl Härdle",
+      "Karel Kozmík",
+      "Miloš Kopa",
+      "Alla Petukhina"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4385500230"
+  },
+  {
+    "doi": "10.1080/07350015.2024.2365781",
+    "title": "Shapley Curves: A Smoothing Perspective",
+    "year": 2024,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "Journal of Business and Economic Statistics",
+    "authors": [
+      "Ratmir Miftachov",
+      "Georg Keilbar",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4401087060"
+  },
+  {
+    "doi": "10.2139/ssrn.3588594",
+    "title": "Three Machine Learning Solutions to the Bias-Variance Dilemma (Seminar Slides)",
+    "year": 2020,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Marcos López de Prado"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3037475332"
+  },
+  {
+    "doi": "10.1080/00029890.2021.1965068",
+    "title": "The False Strategy Theorem: A Financial Application of Experimental Mathematics",
+    "year": 2021,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "American Mathematical Monthly",
+    "authors": [
+      "Marcos López de Prado",
+      "David H. Bailey"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W2885393607"
+  },
+  {
+    "doi": "10.1007/978-3-030-36568-4_17",
+    "title": "Do Financial Gurus Produce Reliable Forecasts?",
+    "year": 2020,
+    "cited_by_count": 1,
+    "type": "book-chapter",
+    "source": "Springer proceedings in mathematics & statistics",
+    "authors": [
+      "David H. Bailey",
+      "Jonathan M. Borwein",
+      "Amir Salehipour",
+      "Marcos López de Prado"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W2935653598"
+  },
+  {
+    "doi": "10.4324/9781003145714-11",
+    "title": "Detection of false investment strategies using unsupervised learning methods",
+    "year": 2021,
+    "cited_by_count": 1,
+    "type": "book-chapter",
+    "source": "",
+    "authors": [
+      "Marcos López de Prado",
+      "Michael J. Lewis"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4251110876"
+  },
+  {
+    "doi": "10.2139/ssrn.4425855",
+    "title": "The Hierarchy of Empirical Evidence in Finance",
+    "year": 2023,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Marcos López de Prado"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4368232740"
+  },
+  {
+    "doi": "10.48550/arxiv.2206.14267",
+    "title": "Applications of Reinforcement Learning in Finance -- Trading with a Double Deep Q-Network",
+    "year": 2022,
+    "cited_by_count": 1,
+    "type": "preprint",
+    "source": "arXiv (Cornell University)",
+    "authors": [
+      "Frensi Zejnullahu",
+      "Maurice Moser",
+      "Joerg Osterrieder"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4283747621"
+  },
+  {
+    "doi": "10.2139/ssrn.4726481",
+    "title": "Leveraging Network Topology for Credit Risk Assessment in P2P Lending: A Comparative Study under the Lens of Machine Learning",
+    "year": 2024,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Yiting Liu",
+      "Lennart John Baals",
+      "Joerg Osterrieder",
+      "Branka Hadji Misheva"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4392720551"
+  },
+  {
+    "doi": "10.2139/ssrn.4698153",
+    "title": "Hypothesizing Multimodal Influence: Assessing the Impact of Textual and Non-Textual Data on Financial Instrument Pricing Using NLP and Generative AI",
+    "year": 2024,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Karolina Bolesta",
+      "Gabin Taibi",
+      "Codruța Mare",
+      "Branka Hadji Misheva",
+      "Christian Hopp",
+      "Joerg Osterrieder"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4391548116"
+  },
+  {
+    "doi": "10.2139/ssrn.4730470",
+    "title": "Predicting Retail Customers' Distress: Early Warning Systems and Machine Learning Applications",
+    "year": 2024,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Jaap Beltman",
+      "Joerg Osterrieder",
+      "Marcos Machado"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4392626702"
+  },
+  {
+    "doi": "10.1016/j.datak.2025.102490",
+    "title": "Advancing credit risk assessment in the retail banking industry: A hybrid approach using time series and supervised learning models",
+    "year": 2025,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "Data & Knowledge Engineering",
+    "authors": [
+      "Sebastian H. Goldmann",
+      "Marcos Machado",
+      "Joerg Osterrieder"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4412609461"
+  },
+  {
+    "doi": "10.48550/arxiv.2208.07168",
+    "title": "AI for trading strategies",
+    "year": 2022,
+    "cited_by_count": 1,
+    "type": "preprint",
+    "source": "arXiv (Cornell University)",
+    "authors": [
+      "Danijel Jevtic",
+      "Romain Deleze",
+      "Joerg Osterrieder"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4292122205"
+  },
+  {
+    "doi": "10.2139/ssrn.4638186",
+    "title": "Machine Learning for Asset Management",
+    "year": 2023,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Joerg Osterrieder"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4389711970"
+  },
+  {
+    "doi": "10.48550/arxiv.2207.00493",
+    "title": "Simulating financial time series using attention",
+    "year": 2022,
+    "cited_by_count": 1,
+    "type": "preprint",
+    "source": "arXiv (Cornell University)",
+    "authors": [
+      "Weilong Fu",
+      "Ali Hirsa",
+      "Joerg Osterrieder"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4283808649"
+  },
+  {
+    "doi": "10.2139/ssrn.4539469",
+    "title": "Navigating Share Buyback Programs: A Genetic Algorithm Approach to Outperform the Buyback Benchmark",
+    "year": 2023,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Joerg Osterrieder",
+      "Michael Seigne"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4385789912"
+  },
+  {
+    "doi": "10.2139/ssrn.3591755",
+    "title": "Neural Networks and Arbitrage in the VIX",
+    "year": 2020,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Joerg Osterrieder",
+      "Dariusz Kucharczyk",
+      "Silas Rudolf",
+      "Daniel Wittwer"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3199024931"
+  },
+  {
+    "doi": "10.2139/ssrn.4525781",
+    "title": "Temporal Optionality in Share Buyback Execution: An Empirical Anomaly and Value Optimization Approach",
+    "year": 2023,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Joerg Osterrieder",
+      "Michael Seigne"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4385790464"
+  },
+  {
+    "doi": "10.2139/ssrn.3737714",
+    "title": "The Applicability of Self-Play Algorithms to Trading and Forecasting Financial Markets: A Feasibility Study",
+    "year": 2020,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Piotr Kotlarz",
+      "Branka Hadji Misheva",
+      "Jan-Alexander Posth",
+      "Joerg Osterrieder",
+      "Peter Schwendner"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3135824988"
+  },
+  {
+    "doi": "10.2139/ssrn.4317520",
+    "title": "A Primer on Anomaly and Fraud Detection in Blockchain Networks",
+    "year": 2023,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Joerg Osterrieder",
+      "Stephen Chan",
+      "Jeffrey Chu",
+      "Yuanyuan Zhang"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4313680464"
+  },
+  {
+    "doi": "10.1016/j.procs.2022.07.103",
+    "title": "Facilitating privacy-preserving activity recognition in age-friendly environments through low-power devices",
+    "year": 2022,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "Procedia Computer Science",
+    "authors": [
+      "Ace Dimitrievski",
+      "Eftim Zdravevski",
+      "Petre Lameski",
+      "Vladimir Trajkovik"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4290928383"
+  },
+  {
+    "doi": "10.2139/ssrn.4390554",
+    "title": "Corporate Cash Policy and Double Machine Learning",
+    "year": 2023,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Georgios Sermpinis",
+      "Serafeim Tsoukas",
+      "Evangelos Vagenas‐Nanos",
+      "Hadi Movaghari"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4327653292"
+  },
+  {
+    "doi": "10.1002/ijfe.3116",
+    "title": "Deep Learning for Bond Yield Forecasting: The <scp>LSTM</scp> ‐ <scp>LagLasso</scp>",
+    "year": 2025,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "International Journal of Finance & Economics",
+    "authors": [
+      "Manuel Nunes",
+      "Enrico Gerding",
+      "Frank McGroarty",
+      "Mahesan Niranjan",
+      "Georgios Sermpinis"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4406809658"
+  },
+  {
+    "doi": "10.5539/ijef.v14n2p1",
+    "title": "Does Board Collective Suitability Affect Performance and Risk? Evidence from European Banks",
+    "year": 2022,
+    "cited_by_count": 1,
+    "type": "article",
+    "source": "International Journal of Economics and Finance",
+    "authors": [
+      "Maria Luisa Di Battista",
+      "Laura Nieri",
+      "Marina Resta",
+      "Alessandra Tanda"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4205396711"
+  },
+  {
+    "doi": "10.1007/978-3-032-03523-3_7",
+    "title": "Knowledge and Use of Fintech Products by the Young Generations: A Zero-Inflated Ordinal Data Model",
+    "year": 2025,
+    "cited_by_count": 0,
+    "type": "book-chapter",
+    "source": "Palgrave studies in financial services technology",
+    "authors": [
+      "Maria Iannario",
+      "Claudia Tarantola",
+      "Alessandra Tanda",
+      "Belma Öztürkkal"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4415402677"
+  },
+  {
+    "doi": "10.1007/s42521-022-00070-w",
+    "title": "SI women in Fintech and AI",
+    "year": 2022,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "Digital Finance",
+    "authors": [
+      "Galena Pisoni",
+      "Alessia Paccagnini",
+      "Claudia Tarantola",
+      "Alessandra Tanda",
+      "Albulena Shala",
+      "Meriem Kherbouche"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4306880216"
+  },
+  {
+    "doi": "10.46793/icemit23.183v",
+    "title": "New mechanisms and managing of money supply in monetary-credit system within financial system",
+    "year": 2023,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "",
+    "authors": [
+      "Tamara Vesić",
+      "Nenad Ravić",
+      "Vladan Cogoljevic",
+      "Raica Milicevic"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4390737365"
+  },
+  {
+    "doi": "10.3389/fams.2023.1278146",
+    "title": "Multilevel IRT models to explore heterogeneity in subjective financial knowledge at individual and regional levels: the Italian case",
+    "year": 2023,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "Frontiers in Applied Mathematics and Statistics",
+    "authors": [
+      "Rosa Fabbricatore",
+      "Lucio Palazzo"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4387341118"
+  },
+  {
+    "doi": "10.15308/finiz-2023-143-153",
+    "title": "Are Serbian companies ready for the German supply chain due diligence act?",
+    "year": 2023,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "",
+    "authors": [
+      "Lidija Barjaktarović",
+      "Danko Kalkan"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4389478239"
+  },
+  {
+    "doi": "10.15308/finiz-2023-154-161",
+    "title": "Toward stock price forecasting on newly acquired belex dataset",
+    "year": 2023,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "",
+    "authors": [
+      "Lidija Barjaktarović",
+      "Marko Barjaktarović",
+      "Mihailo Todorović",
+      "Ana Obradović"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4389478257"
+  },
+  {
+    "doi": "10.2478/picbe-2021-0004",
+    "title": "Improvements in PD models. A case-study approach",
+    "year": 2021,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "Proceedings of the ... International Conference on Business Excellence",
+    "authors": [
+      "Raluca Căplescu",
+      "Simona Cojocea",
+      "Daniel Traian Pele",
+      "Vasile Alecsandru Strat"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3164171262"
+  },
+  {
+    "doi": "10.24818/ida-cl/2021.48",
+    "title": "Understanding Smart Contracts - Hype or Hope?",
+    "year": 2020,
+    "cited_by_count": 0,
+    "type": "preprint",
+    "source": "",
+    "authors": [
+      "Elizaveta Zinovyeva",
+      "Raphael Constantin Georg Reule"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3172821966"
+  },
+  {
+    "doi": "10.48550/arxiv.2009.13222",
+    "title": "An AI approach to measuring financial risk",
+    "year": 2020,
+    "cited_by_count": 0,
+    "type": "preprint",
+    "source": "Institutional Knowledge (InK) - Institutional Knowledge at Singapore Management University (Singapore Management University)",
+    "authors": [
+      "Lining Yu",
+      "Wolfgang Karl Härdle",
+      "Lukas Borke",
+      "Thijs Benschop"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3185251379"
+  },
+  {
+    "doi": "10.24818/ida-cl/2023.126",
+    "title": "Tail-Risk Protection: Machine Learning Meets Modern Econometrics",
+    "year": 2023,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "",
+    "authors": [
+      "Bruno Spilak",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4416312695"
+  },
+  {
+    "doi": "10.24818/ida-cl/2023.119",
+    "title": "A Neural Network Based Factor Model for Cryptocurrencies",
+    "year": 2023,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "",
+    "authors": [
+      "Lucas Valentin Umann",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4416312683"
+  },
+  {
+    "doi": "10.48550/arxiv.2012.06577",
+    "title": "Data Analytics Driven Controlling: bridging statistical modeling and\\n managerial intuition",
+    "year": 2020,
+    "cited_by_count": 0,
+    "type": "preprint",
+    "source": "arXiv (Cornell University)",
+    "authors": [
+      "Kainat Khowaja",
+      "Danial Saef",
+      "Sergej Sizov",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4287554423"
+  },
+  {
+    "doi": "10.2139/ssrn.4834352",
+    "title": "Dynamic Forward Intensities for Multiperiod Default",
+    "year": 2024,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Dedy Dwi Prastyo",
+      "Kainat Khowaja",
+      "Cathy Yi‐Hsuan Chen",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4399731378"
+  },
+  {
+    "doi": "10.24818/ida-cl/2025.6",
+    "title": "Regime switching forecasting for cryptocurrencies",
+    "year": 2025,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "",
+    "authors": [
+      "Wolfgang Karl Härdle",
+      "Xiaorui Zuo"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4416312888"
+  },
+  {
+    "doi": "10.24818/ida-cl/2024.56",
+    "title": "Multivariate probabilistic forecasting of electricity prices with trading applications",
+    "year": 2024,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "",
+    "authors": [
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4416312558"
+  },
+  {
+    "doi": "10.24818/ida-cl/2023.162",
+    "title": "Cryptocurrency Liquidity Forecasting",
+    "year": 2023,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "",
+    "authors": [
+      "Daniel Traian Pele",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4416312662"
+  },
+  {
+    "doi": "10.48550/arxiv.2010.03315",
+    "title": "Tail-risk protection: Machine Learning meets modern Econometrics",
+    "year": 2020,
+    "cited_by_count": 0,
+    "type": "preprint",
+    "source": "arXiv (Cornell University)",
+    "authors": [
+      "Bruno Spilak",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4287645276"
+  },
+  {
+    "doi": "10.2139/ssrn.4595672",
+    "title": "Cryptocurrency Liquidity Forecasting",
+    "year": 2023,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Daniel Traian Pele",
+      "Wolfgang Karl Härdle",
+      "Ilyas Agakishiev"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4388286225"
+  },
+  {
+    "doi": "10.2139/ssrn.3817729",
+    "title": "Rodeo or Ascot: which hat to wear at the crypto race?",
+    "year": 2021,
+    "cited_by_count": 0,
+    "type": "preprint",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Konstantin Häusler",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3167709201"
+  },
+  {
+    "doi": "10.2478/mmcks-2024-0026",
+    "title": "Scenario based merger &amp; acquisition forecasting",
+    "year": 2024,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "Management & Marketing",
+    "authors": [
+      "Kainat Khowaja",
+      "Danial Saef",
+      "Sergej Sizov",
+      "Wolfgang Karl Härdle"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4406284878"
+  },
+  {
+    "doi": "10.3905/pa.2023.pa569",
+    "title": "Practical Applications of Machine Learning for Econometricians: The Readme Manual",
+    "year": 2023,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "Practical Applications",
+    "authors": [
+      "Marcos López de Prado"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4386888107"
+  },
+  {
+    "doi": "10.3905/jpm.2025.1.778",
+    "title": "Implementing AI Foundation Models in Asset Management: A Practical Guide",
+    "year": 2025,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "The Journal of Portfolio Management",
+    "authors": [
+      "Francesco A. Fabozzi",
+      "Marcos López de Prado"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4415246437"
+  },
+  {
+    "doi": "10.3905/pa.2024.pa587",
+    "title": "Practical Applications of The Hierarchy of Empirical Evidence in Finance",
+    "year": 2024,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "Practical Applications",
+    "authors": [
+      "Marcos López de Prado"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4391167960"
+  },
+  {
+    "doi": "10.2139/ssrn.3799803",
+    "title": "Detection of False Investment Strategies through FWER and FDR (Seminar Slides)",
+    "year": 2021,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Marcos López de Prado"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3142931318"
+  },
+  {
+    "doi": "10.2139/ssrn.4730479",
+    "title": "Integration of Early Warning Systems and Customer Segmentation Methods in the Financial Industry - A Systematic Literature Review",
+    "year": 2024,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Alessandro Amato",
+      "Joerg Osterrieder",
+      "Marcos Machado"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4392606005"
+  },
+  {
+    "doi": "10.24818/ida-ql/2025.223",
+    "title": "NLP_TokenJourney",
+    "year": 2025,
+    "cited_by_count": 0,
+    "type": "dataset",
+    "source": "",
+    "authors": [
+      "Joerg Osterrieder"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4416311387"
+  },
+  {
+    "doi": "10.2139/ssrn.5112295",
+    "title": "&lt;div&gt; Reaction Times to Economic News in High-Frequency Trading:&amp;nbsp;&lt;span&gt;An Analysis of Latency and Informed Trading Ahead of Macro-News Announcements&lt;/span&gt;&lt;/div&gt;",
+    "year": 2025,
+    "cited_by_count": 0,
+    "type": "preprint",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Joerg Osterrieder",
+      "Stefan Schlamp"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4406842556"
+  },
+  {
+    "doi": "10.48550/arxiv.2208.07254",
+    "title": "The Efficient Market Hypothesis for Bitcoin in the context of neural networks",
+    "year": 2022,
+    "cited_by_count": 0,
+    "type": "preprint",
+    "source": "arXiv (Cornell University)",
+    "authors": [
+      "Mike Kraehenbuehl",
+      "Joerg Osterrieder"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4292121323"
+  },
+  {
+    "doi": "10.24818/ida-cl/2025.77",
+    "title": "NLP - Tokenization and Subword Models",
+    "year": 2025,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "",
+    "authors": [
+      "Joerg Osterrieder"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4416312488"
+  },
+  {
+    "doi": "10.2139/ssrn.4754568",
+    "title": "Forecasting Commercial Customers Credit Risk Through Early Warning Signals Data: A Machine Learning based Approach",
+    "year": 2024,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Marcos Machado",
+      "Joerg Osterrieder",
+      "Daniel Chen"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4394594362"
+  },
+  {
+    "doi": "10.2139/ssrn.4956387",
+    "title": "Generative Artificial Intelligence for Finance Professionals",
+    "year": 2024,
+    "cited_by_count": 0,
+    "type": "preprint",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Joerg Osterrieder"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4403595775"
+  },
+  {
+    "doi": "10.2139/ssrn.4316960",
+    "title": "A Primer on Time Series Analysis with R",
+    "year": 2023,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Joerg Osterrieder"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4313702924"
+  },
+  {
+    "doi": "10.2139/ssrn.4779632",
+    "title": "Integrating Early Warning Systems with Customer Segmentation: An Information Management Approach to Identifying Business Opportunities for Commercial Customers in the Financial Industry",
+    "year": 2024,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Marcos Machado",
+      "Joerg Osterrieder",
+      "Alessandra Amato"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4394828508"
+  },
+  {
+    "doi": "10.2139/ssrn.4730474",
+    "title": "Modeling Commodity Price Co-Movement: Building on Traditional Methods &amp;amp; Exploring Applications of Machine Learning Models",
+    "year": 2024,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Luca L. Kozian",
+      "Joerg Osterrieder",
+      "Marcos Machado"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4392607122"
+  },
+  {
+    "doi": "10.2139/ssrn.4730445",
+    "title": "How can Consumers Without Credit History Benefit from the Use of Information Processing and Machine Learning Tools by Financial Institutions?",
+    "year": 2024,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Marcos Machado",
+      "Joerg Osterrieder",
+      "Bjoern van Braak"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4392607116"
+  },
+  {
+    "doi": "10.2139/ssrn.4550985",
+    "title": "Leveraging Network Topology for Credit Risk Assessment in P2p Lending: A Comparative Study Under the Lens of Machine Learning",
+    "year": 2023,
+    "cited_by_count": 0,
+    "type": "preprint",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Lennart John Baals",
+      "Yiting Liu",
+      "Joerg Osterrieder",
+      "Branka Hadji Misheva"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4386186193"
+  },
+  {
+    "doi": "10.3389/frai.2025.1715929",
+    "title": "Editorial: Applications of AI and machine learning in finance and economics",
+    "year": 2025,
+    "cited_by_count": 0,
+    "type": "editorial",
+    "source": "Frontiers in Artificial Intelligence",
+    "authors": [
+      "Alessia Paccagnini",
+      "Maria Iannario",
+      "Joerg Osterrieder",
+      "Adamaria Perrotta",
+      "Fabio Parla",
+      "Hanna Kristín Skaftadóttir"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4415376695"
+  },
+  {
+    "doi": "10.48550/arxiv.2102.02119",
+    "title": "The VIX index under scrutiny of machine learning techniques and neural\\n networks",
+    "year": 2021,
+    "cited_by_count": 0,
+    "type": "preprint",
+    "source": "arXiv (Cornell University)",
+    "authors": [
+      "Ali Hirsa",
+      "Joerg Osterrieder",
+      "Branka Hadji Misheva",
+      "Wenxin Cao",
+      "Yiwen Fu",
+      "Hanze Sun",
+      "Kin Wai Wong"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4287332385"
+  },
+  {
+    "doi": "10.21256/zhaw-22850",
+    "title": "Deep reinforcement learning on a multi-asset environment for trading",
+    "year": 2021,
+    "cited_by_count": 0,
+    "type": "preprint",
+    "source": "arXiv (Cornell University)",
+    "authors": [
+      "Ali Hirsa",
+      "Joerg Osterrieder",
+      "Branka Hadji Misheva",
+      "Jan-Alexander Posth"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3168060176"
+  },
+  {
+    "doi": "10.2139/ssrn.4885037",
+    "title": "Ethical Artificial Intelligence, Fintech and Data Protection: A Path Forward for Training in Europe",
+    "year": 2024,
+    "cited_by_count": 0,
+    "type": "preprint",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Maria Moloney",
+      "Ioana Florina Coita",
+      "Eleftheria G. Paschalidou",
+      "Ekaterina Svetlova",
+      "Codruța Mare",
+      "Liana Stanca",
+      "Galena Pisoni",
+      "Karolina Bolesta",
+      "Olivija Filipovska",
+      "Valerio Potì"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4400521487"
+  },
+  {
+    "doi": "10.2139/ssrn.4625594",
+    "title": "Temporal Optionality in Share Buyback Execution: An Empirical Anomaly and Value Optimization Approach",
+    "year": 2023,
+    "cited_by_count": 0,
+    "type": "preprint",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Joerg Osterrieder",
+      "Michael Seigne"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4388671222"
+  },
+  {
+    "doi": "10.2196/preprints.45081",
+    "title": "Correction: Ambient Assisted Living: Scoping Review of Artificial Intelligence Models, Domains, Technology, and Concerns (Preprint)",
+    "year": 2022,
+    "cited_by_count": 0,
+    "type": "preprint",
+    "source": "",
+    "authors": [
+      "Mladjan Jovanovic",
+      "Goran Mitrov",
+      "Eftim Zdravevski",
+      "Petre Lameski",
+      "Sara Colantonio",
+      "Martin Kampel",
+      "Hilda Tellioğlu",
+      "Francisco Flórez‐Revuelta"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4311601628"
+  },
+  {
+    "doi": "10.1109/bigdata52589.2021.9671330",
+    "title": "Are central-zone restaurants better for consumers? -An analytical approach",
+    "year": 2021,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "2021 IEEE International Conference on Big Data (Big Data)",
+    "authors": [
+      "Filip Markoski",
+      "Lasko Basnarkov",
+      "Biljana Risteska Stojkoska",
+      "Petre Lameski",
+      "Eftim Zdravevski"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4205109766"
+  },
+  {
+    "doi": "10.2196/preprints.36553",
+    "title": "Ambient Assisted Living: A Scoping Review of Artificial Intelligence Models, Domains, Technology and Concerns (Preprint)",
+    "year": 2022,
+    "cited_by_count": 0,
+    "type": "review",
+    "source": "",
+    "authors": [
+      "Mladjan Jovanovic",
+      "Goran Mitrov",
+      "Eftim Zdravevski",
+      "Petre Lameski",
+      "Sara Colantonio",
+      "Martin Kampel",
+      "Hilda Tellioğlu",
+      "Francisco Flórez‐Revuelta"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4205226453"
+  },
+  {
+    "doi": "10.5220/0014377900004848",
+    "title": "The Environment and Wind Energy Production by Analyzing Noise Filtering in Wind Signals to Improve the Efficiency of Energy Systems",
+    "year": 2025,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "",
+    "authors": [
+      "Naim Baftiu",
+      "A. Atanasova",
+      "Tatjana Atanasova Pacemska",
+      "Petre Lameski"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W7118166048"
+  },
+  {
+    "doi": "10.1007/978-3-032-04555-3_17",
+    "title": "NGAT: A Node-Level Graph Attention Network for Long-Term Stock Prediction",
+    "year": 2025,
+    "cited_by_count": 0,
+    "type": "book-chapter",
+    "source": "Lecture notes in computer science",
+    "authors": [
+      "Y. Niu",
+      "Mingyu Zhao",
+      "Valerio Potì",
+      "Ruihai Dong"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4414131968"
+  },
+  {
+    "doi": "10.2139/ssrn.4803039",
+    "title": "A Direct Optimal Portfolio Construction Method Relying on Image Processing",
+    "year": 2024,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Lan‐Xin Lü",
+      "Yingjie Niu",
+      "Ruihai Dong",
+      "Valerio Potì"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4396638286"
+  },
+  {
+    "doi": "10.48550/arxiv.2410.07216",
+    "title": "Evaluating Financial Relational Graphs: Interpretation Before Prediction",
+    "year": 2024,
+    "cited_by_count": 0,
+    "type": "preprint",
+    "source": "arXiv (Cornell University)",
+    "authors": [
+      "Yingjie Niu",
+      "Lan‐Xin Lü",
+      "Rian Dolphin",
+      "Valerio Potì",
+      "Ruihai Dong"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4403363664"
+  },
+  {
+    "doi": "10.1007/978-3-031-54468-2_2",
+    "title": "Uncertainty in Latent Trait Models and Dimensionality Reduction Methods for Complex Data: An Analysis of Taxpayer Perception on the Fiscal System",
+    "year": 2024,
+    "cited_by_count": 0,
+    "type": "book-chapter",
+    "source": "Studies in classification, data analysis, and knowledge organization",
+    "authors": [
+      "Ioana-Florina Coita",
+      "Maria Iannario",
+      "Alfonso Iodice D’Enza",
+      "Codruța Mare",
+      "Rosaria Romano"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4401408546"
+  },
+  {
+    "doi": "10.1007/978-3-031-64350-7_111",
+    "title": "Investigating Gender Gap in Editorial Boards of Finance Journals: A Social Network Perspective",
+    "year": 2025,
+    "cited_by_count": 0,
+    "type": "book-chapter",
+    "source": "",
+    "authors": [
+      "Claudia Tarantola",
+      "Barbara Będowska-Sójka",
+      "Codruța Mare",
+      "Alessia Paccagnini",
+      "Belma Öztürkkal",
+      "Galena Pisoni",
+      "Rezarta Shkurti",
+      "Albulena Shala",
+      "Hanna Kristín Skaftadóttir"
+    ],
+    "is_oa": false,
+    "openalex_id": "https://openalex.org/W4408085271"
+  },
+  {
+    "doi": "10.2139/ssrn.5068625",
+    "title": "Cyber Risk, ChatGPT and Firm Value",
+    "year": 2025,
+    "cited_by_count": 0,
+    "type": "preprint",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Fearghal Kearney",
+      "Tren Ma",
+      "Hadi Movaghari",
+      "Georgios Sermpinis"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4407396399"
+  },
+  {
+    "doi": "10.2139/ssrn.4716505",
+    "title": "Conditional Tests for the Profitability of Technical Analysis in Currency Trading and its Economic Fundamentals",
+    "year": 2024,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Ilias Filippou",
+      "Po-Hsuan Hsu",
+      "Tren Ma",
+      "Georgios Sermpinis",
+      "Mark P. Taylor"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4392503679"
+  },
+  {
+    "doi": "10.3389/frai.2023.1267377",
+    "title": "Editorial: Artificial Intelligence in Finance and Industry: volume II—highlights from the 7th European conference",
+    "year": 2023,
+    "cited_by_count": 0,
+    "type": "editorial",
+    "source": "Frontiers in Artificial Intelligence",
+    "authors": [
+      "Andreas Henrici",
+      "Rudolf Marcel Füchslin",
+      "Peter Schwendner"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W4385952865"
+  },
+  {
+    "doi": "10.2139/ssrn.3806714",
+    "title": "'Adaptive Seriational Risk Parity' and other Extensions for Heuristic Portfolio Construction using Machine Learning and Graph Theory",
+    "year": 2021,
+    "cited_by_count": 0,
+    "type": "article",
+    "source": "SSRN Electronic Journal",
+    "authors": [
+      "Peter Schwendner",
+      "Jochen Papenbrock",
+      "Markus Jaeger",
+      "Stephan Krügel"
+    ],
+    "is_oa": true,
+    "openalex_id": "https://openalex.org/W3208511364"
+  }
+]

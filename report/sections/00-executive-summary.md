@@ -1,0 +1,13 @@
+# Executive Summary
+
+COST Action CA19130 "Fintech and Artificial Intelligence in Finance -- Towards a Transparent Financial Industry" (FinAI) operated from 14 September 2020 to 13 September 2024. Chaired by Prof. Dr. Joerg Osterrieder and coordinated through the Zurich University of Applied Sciences, the Action established one of the largest and most active COST research networks in Europe, comprising over 420 interdisciplinary researchers from 55 countries, of which 39 were European COST member states.
+
+The Action investigated AI and Fintech from three complementary perspectives through its Working Groups: WG1 (Transparency in FinTech, 281 participants), WG2 (Transparent versus Black Box Decision-Support Models in the Financial Industry, 254 participants), and WG3 (Transparency into Investment Product Performance for Clients, 223 participants). All 16 MoU objectives were achieved at the 76--100% level, and all 15 planned deliverables were successfully completed.
+
+Over its four-year duration, the Action organized more than 150 research conferences and events, attracting over 6,000 participants and featuring 300 distinguished speakers. The network's publications received more than 10,000 citations, and the Action produced a significant body of co-authored publications spanning peer-reviewed journals, conference proceedings, books, and preprints. Five special issues were published in leading journals.
+
+The Action was strongly committed to inclusiveness: 22 of the 39 participating COST countries were Inclusiveness Target Countries (ITC), representing 53% of all members. Gender balance stood at 41% female and 56% male, with 46% female representation on the Management Committee. Young researchers constituted 41.3% of all members, with more than 20 PhD completions and 10 promotions to professorships facilitated through the network. Short-Term Scientific Missions (STSMs), Virtual Mobility Grants, and ITC Conference Grants were prioritized for early-career and ITC researchers.
+
+Key legacy outputs include the platforms quantlet.com, quantinar.com, and explainableaiforfinance.com, the Blockchain Research Centre at HU Berlin, and a Meetup community of over 2,000 members worldwide. The Action successfully bridged academia, industry, and regulatory bodies, collaborating with organizations including ING Group, the European Central Bank, and the Confederation of European Data Protection Organisations (CEDPO).
+
+The network established during the Action continues to thrive beyond its formal conclusion, with ongoing research collaborations, joint publications, and follow-up project proposals ensuring lasting impact in the fields of Fintech and AI in Finance.
