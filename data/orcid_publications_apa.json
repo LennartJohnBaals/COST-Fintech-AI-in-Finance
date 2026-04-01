@@ -1,11 +1,11 @@
 {
   "metadata": {
     "source": "ORCID",
-    "date_fetched": "2026-01-03T08:18:59.820180",
+    "date_fetched": "2026-04-01T04:46:41.321890",
     "date_range": "2020-2025",
     "total_authors": 295,
-    "total_publications": 4506,
-    "authors_with_publications": 246
+    "total_publications": 4580,
+    "authors_with_publications": 249
   },
   "publications": [
     {
@@ -46,13 +46,6 @@
     {
       "apa": "IVANOVIC, M. (2025). Aligning the Operationalization of Digital Competences with Perceived AI Literacy: The Case of HE Students in IT Engineering and Teacher Education. *Education Sciences*. https://doi.org/10.3390/educsci15121582",
       "doi": "https://doi.org/10.3390/educsci15121582",
-      "year": 2025,
-      "cost_author": "MIRJANA IVANOVIC",
-      "cost_author_orcid": "0000-0003-1946-0384"
-    },
-    {
-      "apa": "IVANOVIC, M. (2025). ECaps-GTR: optimizing spatiotemporal EEG emotion recognition via the augmented capsule-gated transformer. *The Computer Journal*. https://doi.org/10.1093/comjnl/bxaf119",
-      "doi": "https://doi.org/10.1093/comjnl/bxaf119",
       "year": 2025,
       "cost_author": "MIRJANA IVANOVIC",
       "cost_author_orcid": "0000-0003-1946-0384"
@@ -121,6 +114,13 @@
       "cost_author_orcid": "0000-0003-1946-0384"
     },
     {
+      "apa": "IVANOVIC, M. (2025). Recent Advances in Time-Series Classification—Methodology and Applications. https://doi.org/10.1007/978-3-031-77527-7",
+      "doi": "https://doi.org/10.1007/978-3-031-77527-7",
+      "year": 2025,
+      "cost_author": "MIRJANA IVANOVIC",
+      "cost_author_orcid": "0000-0003-1946-0384"
+    },
+    {
       "apa": "Ribeiro, B. (2025). Bayesian Optimization with 1D-CSNN. *Zenodo*. https://doi.org/10.5281/zenodo.12628434",
       "doi": "https://doi.org/10.5281/zenodo.12628434",
       "year": 2025,
@@ -163,6 +163,13 @@
       "cost_author_orcid": "0000-0002-9770-7672"
     },
     {
+      "apa": "Rodrigo, G. (2025). Future Circular Collider Feasibility Study Report: Volume 1, Physics, Experiments, Detectors. *Eur.Phys.J.C*. https://doi.org/10.1140/epjc/s10052-025-15077-x",
+      "doi": "https://doi.org/10.1140/epjc/s10052-025-15077-x",
+      "year": 2025,
+      "cost_author": "German Rodrigo",
+      "cost_author_orcid": "0000-0003-0451-0529"
+    },
+    {
       "apa": "Rodrigo, G. (2025). Quantum Chebyshev probabilistic models for fragmentation functions. *Commun.Phys.*. https://doi.org/10.1038/s42005-025-02361-1",
       "doi": "https://doi.org/10.1038/s42005-025-02361-1",
       "year": 2025,
@@ -170,7 +177,7 @@
       "cost_author_orcid": "0000-0003-0451-0529"
     },
     {
-      "apa": "Rodrigo, G. (2025). Future circular collider feasibility study report. *Eur.Phys.J.ST*. https://doi.org/10.1140/epjs/s11734-025-01967-4",
+      "apa": "Rodrigo, G. (2025). Future Circular Collider Feasibility Study Report: Volume 2, Accelerators, Technical Infrastructure and Safety. *Eur.Phys.J.ST*. https://doi.org/10.1140/epjs/s11734-025-01967-4",
       "doi": "https://doi.org/10.1140/epjs/s11734-025-01967-4",
       "year": 2025,
       "cost_author": "German Rodrigo",
@@ -310,13 +317,6 @@
       "cost_author_orcid": "0000-0002-1206-8294"
     },
     {
-      "apa": "Das, R. (2025). A spatio-temporal deep learning-based decision support system for energy awareness in IoT-based smart buildings. *Internet of Things*. https://doi.org/10.1016/j.iot.2025.101856",
-      "doi": "https://doi.org/10.1016/j.iot.2025.101856",
-      "year": 2025,
-      "cost_author": "Resul Das",
-      "cost_author_orcid": "0000-0002-6113-4649"
-    },
-    {
       "apa": "Das, R. (2025). Discovery of new anti-HIV candidate molecules with an AI-based multi-stage system approach using molecular docking and ADME predictions. *Chemometrics and Intelligent Laboratory Systems*. https://doi.org/10.1016/j.chemolab.2025.105543",
       "doi": "https://doi.org/10.1016/j.chemolab.2025.105543",
       "year": 2025,
@@ -422,25 +422,18 @@
       "cost_author_orcid": "0000-0002-6113-4649"
     },
     {
-      "apa": "Das, R. (2025). Emotion Recognition from Text and Audio Dataset Using Cumulative Attribute Graph Neural Networks (CA-GNN). https://doi.org/10.1007/978-3-031-78238-1_16",
-      "doi": "https://doi.org/10.1007/978-3-031-78238-1_16",
+      "apa": "Das, R. (2025). A novel effective key synchronization approach based on optimized deep neural networks for IoT-based low-power wide area networks. *The Journal of Supercomputing*. https://doi.org/10.1007/S11227-024-06571-2",
+      "doi": "https://doi.org/10.1007/S11227-024-06571-2",
       "year": 2025,
       "cost_author": "Resul Das",
       "cost_author_orcid": "0000-0002-6113-4649"
     },
     {
-      "apa": "Tiron-Tudor, A. (2025). Accounting and auditing in the age of blockchain technology: review and research agenda. *The Journal of Risk Finance*. https://doi.org/10.1108/JRF-05-2025-0222",
-      "doi": "https://doi.org/10.1108/JRF-05-2025-0222",
+      "apa": "Das, R. (2025). Emotion Recognition from Text and Audio Dataset Using Cumulative Attribute Graph Neural Networks (CA-GNN). https://doi.org/10.1007/978-3-031-78238-1_16",
+      "doi": "https://doi.org/10.1007/978-3-031-78238-1_16",
       "year": 2025,
-      "cost_author": "Adriana Tiron-Tudor",
-      "cost_author_orcid": "0000-0001-5530-5635"
-    },
-    {
-      "apa": "Tiron-Tudor, A. (2025). Charting the course: embedding corporate digital responsibility into service organizations’ decision-making. *Journal of Service Management*. https://doi.org/10.1108/JOSM-04-2024-0205",
-      "doi": "https://doi.org/10.1108/JOSM-04-2024-0205",
-      "year": 2025,
-      "cost_author": "Adriana Tiron-Tudor",
-      "cost_author_orcid": "0000-0001-5530-5635"
+      "cost_author": "Resul Das",
+      "cost_author_orcid": "0000-0002-6113-4649"
     },
     {
       "apa": "Tiron-Tudor, A. (2025). The Sustainability Performance of SMEs in Industry 5.0: A Proposal for a Synergetic Digital Sustainable Development Maturity Model (SDSDMM). *Eastern European Economics*. https://doi.org/10.1080/00128775.2024.2442306",
@@ -508,13 +501,6 @@
     {
       "apa": "Marinkovic, M. (2025). PINN surrogate model for nonlinear equilibrium path analysis of von Mises shallow truss. *Journal of Big Data*. https://doi.org/10.1186/s40537-025-01095-9",
       "doi": "https://doi.org/10.1186/s40537-025-01095-9",
-      "year": 2025,
-      "cost_author": "Marko Marinkovic",
-      "cost_author_orcid": "0000-0001-6642-8403"
-    },
-    {
-      "apa": "Marinkovic, M. (2025). Seismic Perfomance of RC Frame Buildings with Decoupled Infills. *Journal of Earthquake Engineering*. https://doi.org/10.1080/13632469.2025.2459787",
-      "doi": "https://doi.org/10.1080/13632469.2025.2459787",
       "year": 2025,
       "cost_author": "Marko Marinkovic",
       "cost_author_orcid": "0000-0001-6642-8403"
@@ -695,7 +681,21 @@
       "cost_author_orcid": "0000-0001-7664-0168"
     },
     {
-      "apa": "Iosifidis, A. (2025). Dual guidance. *PHYSICS OF FLUIDS*. https://doi.org/10.1063/5.0285462",
+      "apa": "Timovski, R. (2025). FROM CLASSROOM TO LECTURE HALL: HOW AI ALTERS TEACHER ROLES AND CORE COMPETENCIES ACROSS EDUCATIONAL STAGES. *Journal of Educational Sciences Theory and Practice*. https://doi.org/10.46763/JESPT2520210t",
+      "doi": "https://doi.org/10.46763/JESPT2520210t",
+      "year": 2025,
+      "cost_author": "Riste Timovski",
+      "cost_author_orcid": "0000-0001-5409-4872"
+    },
+    {
+      "apa": "Iosifidis, A. (2025). Unlocking AIoT Efficiency in the Computing Continuum - the PANDORA framework. *IOT 2025 - Proceedings of the 15th International Conference on the Internet of Things 2025*. https://doi.org/10.1145/3770501.3770525",
+      "doi": "https://doi.org/10.1145/3770501.3770525",
+      "year": 2025,
+      "cost_author": "Alexandros Iosifidis",
+      "cost_author_orcid": "0000-0003-4807-1345"
+    },
+    {
+      "apa": "Iosifidis, A. (2025). Dual guidance. *Physics of Fluids*. https://doi.org/10.1063/5.0285462",
       "doi": "https://doi.org/10.1063/5.0285462",
       "year": 2025,
       "cost_author": "Alexandros Iosifidis",
@@ -725,6 +725,13 @@
     {
       "apa": "Iosifidis, A. (2025). Dynamic Semantic Compression for CNN Inference in Multi-Access Edge Computing: A Graph Reinforcement Learning-Based Autoencoder. *IEEE Transactions on Wireless Communications*. https://doi.org/10.1109/TWC.2024.3518399",
       "doi": "https://doi.org/10.1109/TWC.2024.3518399",
+      "year": 2025,
+      "cost_author": "Alexandros Iosifidis",
+      "cost_author_orcid": "0000-0003-4807-1345"
+    },
+    {
+      "apa": "Iosifidis, A. (2025). InJecteD. *HAIC 2025 - Workshop on Human-AI Collaborative Systems 2025*.",
+      "doi": null,
       "year": 2025,
       "cost_author": "Alexandros Iosifidis",
       "cost_author_orcid": "0000-0003-4807-1345"
@@ -767,6 +774,13 @@
     {
       "apa": "Arroyo, J. (2025). Credit Risk Meets Large Language Models: Building a Risk Indicator from Loan Descriptions in P2P Lending. *Inteligencia Artificial*. https://doi.org/10.4114/intartif.vol28iss75pp220-247",
       "doi": "https://doi.org/10.4114/intartif.vol28iss75pp220-247",
+      "year": 2025,
+      "cost_author": "Javier Arroyo",
+      "cost_author_orcid": "0000-0001-6127-7538"
+    },
+    {
+      "apa": "Arroyo, J. (2025). Uncovering bridging diseases in complex multimorbidity pathways: A network science approach. *PLOS One*. https://doi.org/10.1371/journal.pone.0323208",
+      "doi": "https://doi.org/10.1371/journal.pone.0323208",
       "year": 2025,
       "cost_author": "Javier Arroyo",
       "cost_author_orcid": "0000-0001-6127-7538"
@@ -861,6 +875,20 @@
       "year": 2025,
       "cost_author": "Peter Schwendner",
       "cost_author_orcid": "0000-0001-9366-3564"
+    },
+    {
+      "apa": "Pele, D. T. (2025). AI Adoption in EU Enterprises: a Comprehensive Analysis and Modelling of Usage Patterns, Sectoral Differences and Acquisition Trends. *Statistika: Statistics and Economy Journal*. https://doi.org/10.54694/stat.2024.75",
+      "doi": "https://doi.org/10.54694/stat.2024.75",
+      "year": 2025,
+      "cost_author": "Daniel Traian Pele",
+      "cost_author_orcid": "0000-0002-5891-5495"
+    },
+    {
+      "apa": "Pele, D. T. (2025). The link between energy prices and stock markets in European Union countries. *The North American Journal of Economics and Finance*. https://doi.org/10.1016/j.najef.2025.102420",
+      "doi": "https://doi.org/10.1016/j.najef.2025.102420",
+      "year": 2025,
+      "cost_author": "Daniel Traian Pele",
+      "cost_author_orcid": "0000-0002-5891-5495"
     },
     {
       "apa": "Arakelian, V. (2025). Determinants of potential cultural engagement and the case for a cross-national cultural needs database. *Open Research Europe*. https://doi.org/10.12688/openreseurope.20680.1",
@@ -1073,13 +1101,6 @@
       "cost_author_orcid": "0000-0002-7225-5649"
     },
     {
-      "apa": "Linnertova, D. V. (2025). Does Context Matter? ESG‐Contingent Effects of Board Cultural Diversity on Corporate Capital Investments. *Corporate Social Responsibility and Environmental Management*. https://doi.org/10.1002/csr.70175",
-      "doi": "https://doi.org/10.1002/csr.70175",
-      "year": 2025,
-      "cost_author": "Dagmar Vagnerova Linnertova",
-      "cost_author_orcid": "0000-0002-7225-5649"
-    },
-    {
       "apa": "Linnertova, D. V. (2025). How the interaction between board gender diversity and ESG shapes dividend policy. *Corporate Social Responsibility and Environmental Management*. https://doi.org/10.1002/csr.3068",
       "doi": "https://doi.org/10.1002/csr.3068",
       "year": 2025,
@@ -1124,6 +1145,13 @@
     {
       "apa": "Djordjevic, J. (2025). Corrigendum to \"Dynamical analysis of a stochastic delayed epidemic model with Lévy jumps and regime switching\" [Journal of the Franklin Institute 360 (2023) 1252–1283]. *Journal of the Franklin Institute*. https://doi.org/10.1016/j.jfranklin.2025.107582",
       "doi": "https://doi.org/10.1016/j.jfranklin.2025.107582",
+      "year": 2025,
+      "cost_author": "Jasmina Djordjevic",
+      "cost_author_orcid": "0000-0001-6204-1789"
+    },
+    {
+      "apa": "Djordjevic, J. (2025). Corrigendum to \"Analysis of Stability and Sensitivity of Deterministic and Stochastic Models for the Spread of the New Corona Virus SARS-CoV-2\" [Filomat 35:3 (2021), 1045-1063]. *Filomat*. https://doi.org/10.2298/FIL2522539J",
+      "doi": "https://doi.org/10.2298/FIL2522539J",
       "year": 2025,
       "cost_author": "Jasmina Djordjevic",
       "cost_author_orcid": "0000-0001-6204-1789"
@@ -1178,22 +1206,8 @@
       "cost_author_orcid": "0000-0003-4927-2755"
     },
     {
-      "apa": "Dörry, S. (2025). The dark side of innovation in financial centres: legal designs and territorialities of law. *Regional Studies*. https://doi.org/10.1080/00343404.2022.2107629",
-      "doi": "https://doi.org/10.1080/00343404.2022.2107629",
-      "year": 2025,
-      "cost_author": "Sabine Dörry",
-      "cost_author_orcid": "0000-0002-3599-8371"
-    },
-    {
       "apa": "Dörry, S. (2025). Future Finance. Legal Geographies of Financial Centres and the Asset Economy. *Agenda Publishing*.",
       "doi": null,
-      "year": 2025,
-      "cost_author": "Sabine Dörry",
-      "cost_author_orcid": "0000-0002-3599-8371"
-    },
-    {
-      "apa": "Dörry, S. (2025). Bringing in the asset economy. *Dialogues in Human Geography*. https://doi.org/10.1177/20438206241253559",
-      "doi": "https://doi.org/10.1177/20438206241253559",
       "year": 2025,
       "cost_author": "Sabine Dörry",
       "cost_author_orcid": "0000-0002-3599-8371"
@@ -1206,7 +1220,21 @@
       "cost_author_orcid": "0000-0002-3599-8371"
     },
     {
-      "apa": "Dörry, S. (2025). Chinese bank networks in Europe: FDI-oriented by legal and strategic design. *Eurasian Geography and Economics*. https://doi.org/10.1080/15387216.2023.2182805",
+      "apa": "Dörry, S. (2025). Beyond the contradictions of capitalist green finance: Alternative paths to sustainability. *COMPETITION & CHANGE*. https://doi.org/10.1177/10245294251345586",
+      "doi": "https://doi.org/10.1177/10245294251345586",
+      "year": 2025,
+      "cost_author": "Sabine Dörry",
+      "cost_author_orcid": "0000-0002-3599-8371"
+    },
+    {
+      "apa": "Dörry, S. (2025). Bringing in the asset economy. *DIALOGUES IN HUMAN GEOGRAPHY*. https://doi.org/10.1177/20438206241253559",
+      "doi": "https://doi.org/10.1177/20438206241253559",
+      "year": 2025,
+      "cost_author": "Sabine Dörry",
+      "cost_author_orcid": "0000-0002-3599-8371"
+    },
+    {
+      "apa": "Dörry, S. (2025). Chinese bank networks in Europe: FDI-oriented by legal and strategic design. *EURASIAN GEOGRAPHY AND ECONOMICS*. https://doi.org/10.1080/15387216.2023.2182805",
       "doi": "https://doi.org/10.1080/15387216.2023.2182805",
       "year": 2025,
       "cost_author": "Sabine Dörry",
@@ -1271,6 +1299,13 @@
     {
       "apa": "Hajek, P. (2025). Blockchain and Machine Learning in the Green Economy: Pioneering Carbon Neutrality Through Innovative Trading Technologies. *IEEE Transactions on Engineering Management*. https://doi.org/10.1109/TEM.2025.3547730",
       "doi": "https://doi.org/10.1109/TEM.2025.3547730",
+      "year": 2025,
+      "cost_author": "Petr Hajek",
+      "cost_author_orcid": "0000-0001-5579-1215"
+    },
+    {
+      "apa": "Hajek, P. (2025). Data-driven decadal climate forecasting using Wasserstein time-series generative adversarial networks. *Annals of Operations Research*. https://doi.org/10.1007/S10479-023-05722-7",
+      "doi": "https://doi.org/10.1007/S10479-023-05722-7",
       "year": 2025,
       "cost_author": "Petr Hajek",
       "cost_author_orcid": "0000-0001-5579-1215"
@@ -1682,6 +1717,34 @@
       "cost_author_orcid": "0000-0002-6441-833X"
     },
     {
+      "apa": "Simović, V. (2025). Human-Centric, Sustainable, and Resilient Organizations in the Digital Age. *Human Centric Sustainable and Resilient Organizations in the Digital Age*. https://doi.org/10.4018/979-8-3693-8181-6",
+      "doi": "https://doi.org/10.4018/979-8-3693-8181-6",
+      "year": 2025,
+      "cost_author": "Vladimir Simović",
+      "cost_author_orcid": "0000-0002-6441-833X"
+    },
+    {
+      "apa": "Simović, V. (2025). Preface. *Human Centric Sustainable and Resilient Organizations in the Digital Age*.",
+      "doi": null,
+      "year": 2025,
+      "cost_author": "Vladimir Simović",
+      "cost_author_orcid": "0000-0002-6441-833X"
+    },
+    {
+      "apa": "Simović, V. (2025). Sustainability, Circular Economy, and Transformation in Organizations. *Sustainability Circular Economy and Transformation in Organizations*. https://doi.org/10.4018/979-8-3373-2523-1",
+      "doi": "https://doi.org/10.4018/979-8-3373-2523-1",
+      "year": 2025,
+      "cost_author": "Vladimir Simović",
+      "cost_author_orcid": "0000-0002-6441-833X"
+    },
+    {
+      "apa": "Simović, V. (2025). ‘I know that I know nothing’–the perceptions of remote work competencies of the persons with disabilities. *Information Communication and Society*. https://doi.org/10.1080/1369118X.2024.2320903",
+      "doi": "https://doi.org/10.1080/1369118X.2024.2320903",
+      "year": 2025,
+      "cost_author": "Vladimir Simović",
+      "cost_author_orcid": "0000-0002-6441-833X"
+    },
+    {
       "apa": "Vučetić, M. (2025). Synthesis of Sources of Common Randomness Based on Keystream Generators with Shared Secret Keys. *Mathematics*. https://doi.org/10.3390/math13152443",
       "doi": "https://doi.org/10.3390/math13152443",
       "year": 2025,
@@ -1948,6 +2011,13 @@
       "cost_author_orcid": "0000-0002-5630-8595"
     },
     {
+      "apa": "Barjaktarović, L. (2025). The impact of economic crises on the business operations of pharmaceutical companies in Serbia and the countries of the region. *International Review*. https://doi.org/10.5937/intrev2504118P",
+      "doi": "https://doi.org/10.5937/intrev2504118P",
+      "year": 2025,
+      "cost_author": "Lidija Barjaktarović",
+      "cost_author_orcid": "0000-0002-5630-8595"
+    },
+    {
       "apa": "Sousa, S. M. A. d. (2025). A causalidade jurídico-penal como estrutura normativa de um ‘real construído’  . *José de Faria Costa. Estudos por ocasião dos seus 75 anos (org. Manuel de Almeida Damásio e Fábio Roberto D’Avila)*.",
       "doi": null,
       "year": 2025,
@@ -1955,8 +2025,50 @@
       "cost_author_orcid": "0000-0003-4808-2466"
     },
     {
-      "apa": "Óskarsdóttir, M. (2025). Digital nudging in digital health technologies. *Health and Technology*. https://doi.org/10.1007/s12553-025-01000-7",
-      "doi": "https://doi.org/10.1007/s12553-025-01000-7",
+      "apa": "Kompan, M. (2025). Cross-Validated Off-Policy Evaluation. *Proceedings of the AAAI Conference on Artificial Intelligence*. https://doi.org/10.1609/aaai.v39i15.33765",
+      "doi": "https://doi.org/10.1609/aaai.v39i15.33765",
+      "year": 2025,
+      "cost_author": "Michal Kompan",
+      "cost_author_orcid": "0000-0002-4649-5120"
+    },
+    {
+      "apa": "Kompan, M. (2025). Towards Trustworthy Multi-stakeholder Recommender Systems. *Proceedings of Fourth European Workshop on Algorithmic Fairness*.",
+      "doi": null,
+      "year": 2025,
+      "cost_author": "Michal Kompan",
+      "cost_author_orcid": "0000-0002-4649-5120"
+    },
+    {
+      "apa": "Krištoufek, L. (2025). Beyond GARCH in cryptocurrency volatility modelling: superiority of range-based estimators. *Applied Economics Letters*. https://doi.org/10.1080/13504851.2024.2363295",
+      "doi": "https://doi.org/10.1080/13504851.2024.2363295",
+      "year": 2025,
+      "cost_author": "Ladislav Krištoufek",
+      "cost_author_orcid": "0000-0003-4843-9373"
+    },
+    {
+      "apa": "Krištoufek, L. (2025). Crypto market betas: the limits of predictability and hedging. *Financial Innovation*. https://doi.org/10.1186/s40854-025-00777-w",
+      "doi": "https://doi.org/10.1186/s40854-025-00777-w",
+      "year": 2025,
+      "cost_author": "Ladislav Krištoufek",
+      "cost_author_orcid": "0000-0003-4843-9373"
+    },
+    {
+      "apa": "Krištoufek, L. (2025). Dynamic price interactions in energy commodities benchmarks: Insights from multifractal analysis during crisis periods. *Physica A: Statistical Mechanics and its Applications*. https://doi.org/10.1016/j.physa.2024.130314",
+      "doi": "https://doi.org/10.1016/j.physa.2024.130314",
+      "year": 2025,
+      "cost_author": "Ladislav Krištoufek",
+      "cost_author_orcid": "0000-0003-4843-9373"
+    },
+    {
+      "apa": "Óskarsdóttir, M. (2025). Design principles for enhancing a digital health platform for patients with atrial fibrillation. *Health Informatics Journal*. https://doi.org/10.1177/14604582251401411",
+      "doi": "https://doi.org/10.1177/14604582251401411",
+      "year": 2025,
+      "cost_author": "María Óskarsdóttir",
+      "cost_author_orcid": "0000-0001-5095-5356"
+    },
+    {
+      "apa": "Óskarsdóttir, M. (2025). Design in the wild. *Lecture Notes in Information Systems and Organisation*. https://doi.org/10.1007/978-3-032-01697-3_17",
+      "doi": "https://doi.org/10.1007/978-3-032-01697-3_17",
       "year": 2025,
       "cost_author": "María Óskarsdóttir",
       "cost_author_orcid": "0000-0001-5095-5356"
@@ -1964,6 +2076,13 @@
     {
       "apa": "Óskarsdóttir, M. (2025). World of ScoreCraft: novel multi-scorer experiment on the impact of a decision support system in sleep staging. *Journal of Sleep Research*. https://doi.org/10.1111/jsr.70113",
       "doi": "https://doi.org/10.1111/jsr.70113",
+      "year": 2025,
+      "cost_author": "María Óskarsdóttir",
+      "cost_author_orcid": "0000-0001-5095-5356"
+    },
+    {
+      "apa": "Óskarsdóttir, M. (2025). Harnessing social media for activism: a case study of tweets driving change in Ghana. *Electronic Journal of Information Systems in Developing Countries*. https://doi.org/10.1002/isd2.70009",
+      "doi": "https://doi.org/10.1002/isd2.70009",
       "year": 2025,
       "cost_author": "María Óskarsdóttir",
       "cost_author_orcid": "0000-0001-5095-5356"
@@ -1978,13 +2097,6 @@
     {
       "apa": "Óskarsdóttir, M. (2025). Supporting teachers in higher education: design of an institutional programme from a socio-technical perspective. *Journal of Workplace Learning*. https://doi.org/10.1108/JWL-09-2024-0219",
       "doi": "https://doi.org/10.1108/JWL-09-2024-0219",
-      "year": 2025,
-      "cost_author": "María Óskarsdóttir",
-      "cost_author_orcid": "0000-0001-5095-5356"
-    },
-    {
-      "apa": "Óskarsdóttir, M. (2025). Design in the Wild. *Lecture Notes in Information Systems and Organisation*. https://doi.org/10.1007/978-3-032-01697-3_17",
-      "doi": "https://doi.org/10.1007/978-3-032-01697-3_17",
       "year": 2025,
       "cost_author": "María Óskarsdóttir",
       "cost_author_orcid": "0000-0001-5095-5356"
@@ -2214,6 +2326,20 @@
       "cost_author_orcid": "0000-0002-7563-2374"
     },
     {
+      "apa": "Nguyen, C. (2025). Guest editorial: Investing in a climate-resilient world: the role of finance in the climate solution. *Review of Accounting and Finance*. https://doi.org/10.1108/RAF-05-2025-531",
+      "doi": "https://doi.org/10.1108/RAF-05-2025-531",
+      "year": 2025,
+      "cost_author": "Cuong Nguyen",
+      "cost_author_orcid": "0000-0002-7563-2374"
+    },
+    {
+      "apa": "Nguyen, C. (2025). How does carbon transition risk drive corporate diversification? Evidence from heavy emitter firms in China. *Economic Analysis and Policy*. https://doi.org/10.1016/j.eap.2025.02.033",
+      "doi": "https://doi.org/10.1016/j.eap.2025.02.033",
+      "year": 2025,
+      "cost_author": "Cuong Nguyen",
+      "cost_author_orcid": "0000-0002-7563-2374"
+    },
+    {
       "apa": "Iannario, M. (2025). Multivariate mixed models accounting for don’t know options in ordinal data. *Journal of the Royal Statistical Society Series A: Statistics in Society*. https://doi.org/10.1093/jrsssa/qnaf197",
       "doi": "https://doi.org/10.1093/jrsssa/qnaf197",
       "year": 2025,
@@ -2256,6 +2382,20 @@
       "cost_author_orcid": "0000-0003-2973-9098"
     },
     {
+      "apa": "Mináriková, E. (2025). Multi-metric genetic optimization of ordinal sums of conjunctive and disjunctive functions in classification tasks. *14th Conference of the European Society for Fuzzy Logic and Technology*.",
+      "doi": null,
+      "year": 2025,
+      "cost_author": "Erika Mináriková",
+      "cost_author_orcid": "0000-0002-4230-2109"
+    },
+    {
+      "apa": "Mináriková, E. (2025). Explaining asymmetrical dependencies in time series by short quantified sentences and correlation. *16th International Conference on Strategic Management and Its Support by Information Systems 2025*. https://doi.org/10.31490/9788024848112",
+      "doi": "https://doi.org/10.31490/9788024848112",
+      "year": 2025,
+      "cost_author": "Erika Mináriková",
+      "cost_author_orcid": "0000-0002-4230-2109"
+    },
+    {
       "apa": "Bolesta, K. (2025). Social Inclusion for People with Intellectual Disability and on the Autism Spectrum through Assistive Technologies: Current Needs and Future Priorities. *Disability and Rehabilitation: Assistive Technology*. https://doi.org/10.1080/17483107.2024.2414414",
       "doi": "https://doi.org/10.1080/17483107.2024.2414414",
       "year": 2025,
@@ -2272,13 +2412,6 @@
     {
       "apa": "Cosma, S. (2025). Does biodiversity matter for firm value?. *Journal of International Financial Markets, Institutions and Money*. https://doi.org/10.1016/j.intfin.2025.102240",
       "doi": "https://doi.org/10.1016/j.intfin.2025.102240",
-      "year": 2025,
-      "cost_author": "Simona Cosma",
-      "cost_author_orcid": "0000-0002-9167-2237"
-    },
-    {
-      "apa": "Cosma, S. (2025). Credit Risk Assessment in the Climate Shadow: Evidence From White and Grey Literature. *Business Strategy and the Environment*. https://doi.org/10.1002/bse.70276",
-      "doi": "https://doi.org/10.1002/bse.70276",
       "year": 2025,
       "cost_author": "Simona Cosma",
       "cost_author_orcid": "0000-0002-9167-2237"
@@ -2340,6 +2473,20 @@
       "cost_author_orcid": "0000-0001-8703-3232"
     },
     {
+      "apa": "Demaidi, M. (2025). The AI Peace Nexus: Elevating WPS Agenda in Yemen’s Digital Future. *Office of the Special Envoy of the Secretary-General for Yemen (OSESGY) in collaboration with the United Nations System Staff College (UNSSC)*.",
+      "doi": null,
+      "year": 2025,
+      "cost_author": "Mona Demaidi",
+      "cost_author_orcid": "0000-0001-8161-4992"
+    },
+    {
+      "apa": "Demaidi, M. (2025). Preparing national research ecosystems for AI: strategies and progress. *International Science Council (ISC)*.",
+      "doi": null,
+      "year": 2025,
+      "cost_author": "Mona Demaidi",
+      "cost_author_orcid": "0000-0001-8161-4992"
+    },
+    {
       "apa": "Demaidi, M. (2025). Artificial intelligence national strategy in a developing country. *AI & SOCIETY*. https://doi.org/10.1007/s00146-023-01779-x",
       "doi": "https://doi.org/10.1007/s00146-023-01779-x",
       "year": 2025,
@@ -2349,20 +2496,6 @@
     {
       "apa": "Chen, Y. (2025). Exploring interdisciplinary research trends through critical years for interdisciplinary citation. *Journal of Informetrics*. https://doi.org/10.1016/j.joi.2025.101726",
       "doi": "https://doi.org/10.1016/j.joi.2025.101726",
-      "year": 2025,
-      "cost_author": "Ying Chen",
-      "cost_author_orcid": "0000-0002-2577-7348"
-    },
-    {
-      "apa": "Chen, Y. (2025). Optimal Trade Execution Under Endogenous Order Flow. *Operations Research*. https://doi.org/10.1287/opre.2023.0151",
-      "doi": "https://doi.org/10.1287/opre.2023.0151",
-      "year": 2025,
-      "cost_author": "Ying Chen",
-      "cost_author_orcid": "0000-0002-2577-7348"
-    },
-    {
-      "apa": "Chen, Y. (2025). Neural Tangent Kernel in Implied Volatility Forecasting: A Nonlinear Functional Autoregression Approach. *Journal of Business & Economic Statistics*. https://doi.org/10.1080/07350015.2025.2489087",
-      "doi": "https://doi.org/10.1080/07350015.2025.2489087",
       "year": 2025,
       "cost_author": "Ying Chen",
       "cost_author_orcid": "0000-0002-2577-7348"
@@ -2394,6 +2527,20 @@
       "year": 2025,
       "cost_author": "Luisa Anderloni",
       "cost_author_orcid": "0000-0003-3159-5943"
+    },
+    {
+      "apa": "Xhumari, E. (2025). Review of AI Applications in Oncology: Current Tools, Challenges, and Opportunities for Clinical Decision Support. *Ceur Workshop Proceedings*.",
+      "doi": null,
+      "year": 2025,
+      "cost_author": "Elda Xhumari",
+      "cost_author_orcid": "0000-0002-1206-6424"
+    },
+    {
+      "apa": "Nasir, J. A. (2025). MultiplEYE. *Proceedings, ETRA 2025 - ACM Symposium on Eye Tracking Research and Applications*. https://doi.org/10.1145/3715669.3726843",
+      "doi": "https://doi.org/10.1145/3715669.3726843",
+      "year": 2025,
+      "cost_author": "Jamal Abdul Nasir",
+      "cost_author_orcid": "0000-0002-7866-0020"
     },
     {
       "apa": "Sejdini, I. (2025). Navigating the Digital Economy. https://doi.org/10.4018/979-8-3693-5623-4.ch011",
@@ -2501,6 +2648,13 @@
       "cost_author_orcid": "0000-0003-1056-2368"
     },
     {
+      "apa": "Machado, M. (2025). A Retail-Corpus for Aspect-Based Sentiment Analysis with Large Language Models. *8th International Conference on Natural Language and Speech Processing, ICNLSP 2025, Odense, Denmark, 25/08/25*.",
+      "doi": null,
+      "year": 2025,
+      "cost_author": "Marcos Machado",
+      "cost_author_orcid": "0000-0003-1056-2368"
+    },
+    {
       "apa": "Machado, M. (2025). How can consumers without credit history benefit from the use of information processing and machine learning tools by financial institutions?. *Information Processing & Management*. https://doi.org/10.1016/j.ipm.2024.103972",
       "doi": "https://doi.org/10.1016/j.ipm.2024.103972",
       "year": 2025,
@@ -2543,6 +2697,48 @@
       "cost_author_orcid": "0000-0002-6035-800X"
     },
     {
+      "apa": "Mateus, C. (2025). Modelling volatility spillovers between prices of petroleum and stock sector indices. *Modern Finance*. https://doi.org/10.61351/mf.v3i3.318",
+      "doi": "https://doi.org/10.61351/mf.v3i3.318",
+      "year": 2025,
+      "cost_author": "Cesario Mateus",
+      "cost_author_orcid": "0000-0003-0336-5219"
+    },
+    {
+      "apa": "Mateus, C. (2025). Exposure of stock sector returns to petroleum price shocks. *Research in International Business and Finance*. https://doi.org/10.1016/j.ribaf.2025.102869",
+      "doi": "https://doi.org/10.1016/j.ribaf.2025.102869",
+      "year": 2025,
+      "cost_author": "Cesario Mateus",
+      "cost_author_orcid": "0000-0003-0336-5219"
+    },
+    {
+      "apa": "Mateus, C. (2025). Analyzing Intraday Volatility Spillovers between Oil Prices and Stock Sectors. https://doi.org/10.2139/ssrn.5190275",
+      "doi": "https://doi.org/10.2139/ssrn.5190275",
+      "year": 2025,
+      "cost_author": "Cesario Mateus",
+      "cost_author_orcid": "0000-0003-0336-5219"
+    },
+    {
+      "apa": "Mateus, C. (2025). Infrastructure Development in Europe. *The Routledge Handbook of Infrastructure Finance*. https://doi.org/10.4324/9781032712031-6",
+      "doi": "https://doi.org/10.4324/9781032712031-6",
+      "year": 2025,
+      "cost_author": "Cesario Mateus",
+      "cost_author_orcid": "0000-0003-0336-5219"
+    },
+    {
+      "apa": "Mateus, C. (2025). Intraday Volatility Spillovers between Oil Prices and Stock Sectors. https://doi.org/10.2139/ssrn.5311395",
+      "doi": "https://doi.org/10.2139/ssrn.5311395",
+      "year": 2025,
+      "cost_author": "Cesario Mateus",
+      "cost_author_orcid": "0000-0003-0336-5219"
+    },
+    {
+      "apa": "Mateus, C. (2025). Modelling Volatility Spillovers Between Prices of Petroleum and Stock Sectors. https://doi.org/10.2139/ssrn.5273787",
+      "doi": "https://doi.org/10.2139/ssrn.5273787",
+      "year": 2025,
+      "cost_author": "Cesario Mateus",
+      "cost_author_orcid": "0000-0003-0336-5219"
+    },
+    {
       "apa": "Mateus, C. (2025). Mutual fund performance. *European Journal of Finance*. https://doi.org/10.1080/1351847X.2024.2425401",
       "doi": "https://doi.org/10.1080/1351847X.2024.2425401",
       "year": 2025,
@@ -2564,7 +2760,14 @@
       "cost_author_orcid": "0000-0003-3718-7449"
     },
     {
-      "apa": "Akar, M. (2025). Exact solutions of the generalized Huxley–Burgers’ equations. *Modern Physics Letters B*. https://doi.org/10.1142/S0217984924504529",
+      "apa": "Akar, M. (2025). Computing Y-index of V-phenylenic nanostructures. *JOURNAL OF DISCRETE MATHEMATICAL SCIENCES & CRYPTOGRAPHY*. https://doi.org/10.47974/JDMSC-1832",
+      "doi": "https://doi.org/10.47974/JDMSC-1832",
+      "year": 2025,
+      "cost_author": "Mutlu Akar",
+      "cost_author_orcid": "0000-0003-3718-7449"
+    },
+    {
+      "apa": "Akar, M. (2025). Exact solutions of the generalized Huxley-Burgers' equations. *MODERN PHYSICS LETTERS B*. https://doi.org/10.1142/S0217984924504529",
       "doi": "https://doi.org/10.1142/S0217984924504529",
       "year": 2025,
       "cost_author": "Mutlu Akar",
@@ -2599,6 +2802,13 @@
       "cost_author_orcid": "0000-0002-7737-9675"
     },
     {
+      "apa": "Belbe, S. (2025). Exploring the spatial clustering and spillover effects of COVID-19 vaccination uptake in Romania: an analysis at municipality level. *AStA Advances in Statistical Analysis*. https://doi.org/10.1007/s10182-024-00520-3",
+      "doi": "https://doi.org/10.1007/s10182-024-00520-3",
+      "year": 2025,
+      "cost_author": "Stefana Belbe",
+      "cost_author_orcid": "0000-0002-1838-620X"
+    },
+    {
       "apa": "Citterio, A. (2025). Do Environmental Certifications Pay? A Bibliometric and Systematic Review of Environmental Management Systems and Eco‐Label Impacts. *Business Strategy and the Environment*. https://doi.org/10.1002/bse.70392",
       "doi": "https://doi.org/10.1002/bse.70392",
       "year": 2025,
@@ -2620,8 +2830,29 @@
       "cost_author_orcid": "0000-0001-6939-9097"
     },
     {
+      "apa": "Mihus, I. (2025). Information and Analytical Support for Assessing Employee Loyalty in the Economic Security System of an Industrial Enterprise. https://doi.org/10.36690/IM-PAS-299-325",
+      "doi": "https://doi.org/10.36690/IM-PAS-299-325",
+      "year": 2025,
+      "cost_author": "Iryna Mihus",
+      "cost_author_orcid": "0000-0001-6939-9097"
+    },
+    {
       "apa": "Mihus, I. (2025). Risk-Based Digital Supervision and Anti-Fraud Governance: Policy Instruments, Compliance, and Administrative Burden Reduction. https://doi.org/10.36690/PUBADM-79-101",
       "doi": "https://doi.org/10.36690/PUBADM-79-101",
+      "year": 2025,
+      "cost_author": "Iryna Mihus",
+      "cost_author_orcid": "0000-0001-6939-9097"
+    },
+    {
+      "apa": "Mihus, I. (2025). ДІДЖИТАЛІЗАЦІЯ ВНУТРІШНІХ КОМУНІКАЦІЙ ЯК ЧИННИК ТРАНСФОРМАЦІЇ КОРПОРАТИВНОЇ КУЛЬТУРИ: ДЕТЕРМІНАНТИ МОТИВАЦІЇ ПЕРСОНАЛУ ТА ОРГАНІЗАЦІЙНОЇ ІДЕНТИЧНОСТІ. *Grail of Science*. https://doi.org/10.36074/grail-of-science.12.12.2025.070",
+      "doi": "https://doi.org/10.36074/grail-of-science.12.12.2025.070",
+      "year": 2025,
+      "cost_author": "Iryna Mihus",
+      "cost_author_orcid": "0000-0001-6939-9097"
+    },
+    {
+      "apa": "Mihus, I. (2025). КОРПОРАТИВНА КУЛЬТУРА ТА КОРПОРАТИВНА СОЦІАЛЬНА ВІДПОВІДАЛЬНІСТЬ У СИСТЕМІ НЕФІНАНСОВОЇ РЕЗУЛЬТАТИВНОСТІ ПІДПРИЄМСТВА. *Grail of Science*. https://doi.org/10.36074/grail-of-science.12.12.2025.071",
+      "doi": "https://doi.org/10.36074/grail-of-science.12.12.2025.071",
       "year": 2025,
       "cost_author": "Iryna Mihus",
       "cost_author_orcid": "0000-0001-6939-9097"
@@ -2650,6 +2881,13 @@
     {
       "apa": "Mihus, I. (2025). FINANCIAL LITERACY AND MEDIA COMPETENCE AS FACTORS OF RESISTANCE TO DISINFORMATION. https://doi.org/10.36690/ICEAF-2025-115-116",
       "doi": "https://doi.org/10.36690/ICEAF-2025-115-116",
+      "year": 2025,
+      "cost_author": "Iryna Mihus",
+      "cost_author_orcid": "0000-0001-6939-9097"
+    },
+    {
+      "apa": "Mihus, I. (2025). MODELING BLOCKCHAIN GOVERNANCE AS AN ANTI-FRAUD MECHANISM IN CORPORATE FINANCE. *ІННОВАЦІЇ, ПІДПРИЄМНИЦТВО ТА ЕКОНОМІКА СУЧАСНИХ ТРАНСФОРМАЦІЙ У ДЗЕРКАЛІ ТЕОРІЇ ШУМПЕТЕРА*.",
+      "doi": null,
       "year": 2025,
       "cost_author": "Iryna Mihus",
       "cost_author_orcid": "0000-0001-6939-9097"
@@ -2739,13 +2977,6 @@
       "cost_author_orcid": "0000-0003-3602-9289"
     },
     {
-      "apa": "Muluk, N. B. (2025). Association Between Menopause and Voice. *Ear, Nose & Throat Journal*. https://doi.org/10.1177/01455613251395924",
-      "doi": "https://doi.org/10.1177/01455613251395924",
-      "year": 2025,
-      "cost_author": "Nuray Bayar Muluk",
-      "cost_author_orcid": "0000-0003-3602-9289"
-    },
-    {
       "apa": "Muluk, N. B. (2025). Nanomaterials and nanotechnology in otolaryngology: a narrative review. *Nanomedicine*. https://doi.org/10.1080/17435889.2025.2570706",
       "doi": "https://doi.org/10.1080/17435889.2025.2570706",
       "year": 2025,
@@ -2830,6 +3061,13 @@
       "cost_author_orcid": "0000-0003-3602-9289"
     },
     {
+      "apa": "Muluk, N. B. (2025). The differences between the subtypes of obstructive sleep apnea among different provinces in Turkey: a multicenter study. *European Archives of Oto-Rhino-Laryngology*. https://doi.org/10.1007/s00405-025-09271-6",
+      "doi": "https://doi.org/10.1007/s00405-025-09271-6",
+      "year": 2025,
+      "cost_author": "Nuray Bayar Muluk",
+      "cost_author_orcid": "0000-0003-3602-9289"
+    },
+    {
       "apa": "Muluk, N. B. (2025). Efficacy of hypertonic nasal spray with algae in rhinosinusitis. *European Archives of Oto-Rhino-Laryngology*. https://doi.org/10.1007/s00405-025-09266-3",
       "doi": "https://doi.org/10.1007/s00405-025-09266-3",
       "year": 2025,
@@ -2865,7 +3103,7 @@
       "cost_author_orcid": "0000-0003-3602-9289"
     },
     {
-      "apa": "Muluk, N. B. (2025). Evaluation of Olfactory Fossa and Keros Classification in Patients with Unilateral Nasal Mucosal Contact Points. *The Journal of Laryngology and Otology*. https://doi.org/10.1017/S0022215125104088",
+      "apa": "Muluk, N. B. (2025). Evaluation of olfactory fossa and Keros classification in patients with unilateral nasal mucosal contact points. *The Journal of Laryngology and Otology*. https://doi.org/10.1017/S0022215125104088",
       "doi": "https://doi.org/10.1017/S0022215125104088",
       "year": 2025,
       "cost_author": "Nuray Bayar Muluk",
@@ -2895,6 +3133,34 @@
     {
       "apa": "Azevedo, A. I. (2025). Green Exchange-Traded Fund Performance Evaluation Using the EU–EV Risk Model. https://doi.org/10.1007/978-3-031-68949-9_5",
       "doi": "https://doi.org/10.1007/978-3-031-68949-9_5",
+      "year": 2025,
+      "cost_author": "Ana Isabel Azevedo",
+      "cost_author_orcid": "0000-0003-0882-3426"
+    },
+    {
+      "apa": "Azevedo, A. I. (2025). Guest editorial: Distributed ledger technologies and artificial intelligence. *INTERNATIONAL JOURNAL OF WEB INFORMATION SYSTEMS*. https://doi.org/10.1108/IJWIS-10-2025-399",
+      "doi": "https://doi.org/10.1108/IJWIS-10-2025-399",
+      "year": 2025,
+      "cost_author": "Ana Isabel Azevedo",
+      "cost_author_orcid": "0000-0003-0882-3426"
+    },
+    {
+      "apa": "Azevedo, A. I. (2025). ICGR Preface. *Proceedings of the International Conference on Gender Research*.",
+      "doi": null,
+      "year": 2025,
+      "cost_author": "Ana Isabel Azevedo",
+      "cost_author_orcid": "0000-0003-0882-3426"
+    },
+    {
+      "apa": "Azevedo, A. I. (2025). Organizational climate for entrepreneurial intentions: the mediating role of innovative work behavior. *EUROPEAN BUSINESS REVIEW*. https://doi.org/10.1108/EBR-11-2024-0354",
+      "doi": "https://doi.org/10.1108/EBR-11-2024-0354",
+      "year": 2025,
+      "cost_author": "Ana Isabel Azevedo",
+      "cost_author_orcid": "0000-0003-0882-3426"
+    },
+    {
+      "apa": "Azevedo, A. I. (2025). SUSTAINABILITY AND DIGITALISATION IN SOCIAL SOLIDARITY COOPERATIVES: A STUDY IN A CONTEXT OF CHANGE. *Cooperativismo E Economia Social*. https://doi.org/10.35869/ces.v0i47.5965",
+      "doi": "https://doi.org/10.35869/ces.v0i47.5965",
       "year": 2025,
       "cost_author": "Ana Isabel Azevedo",
       "cost_author_orcid": "0000-0003-0882-3426"
@@ -3042,13 +3308,6 @@
     {
       "apa": "Uddin, G. S. (2025). Effect of Prudential Policies on Sovereign Bond Markets: Evidence From the ASEAN‐4 Countries. *International Journal of Finance & Economics*. https://doi.org/10.1002/ijfe.70056",
       "doi": "https://doi.org/10.1002/ijfe.70056",
-      "year": 2025,
-      "cost_author": "Gazi Salah Uddin",
-      "cost_author_orcid": "0000-0002-5744-0192"
-    },
-    {
-      "apa": "Uddin, G. S. (2025). Supply Chain Configuration Adaptations of Highly‐Polluting Firms in Response to Shocks From Environmental Pressures: Case for Centralization or Diversification?. *Business Strategy and the Environment*. https://doi.org/10.1002/bse.70218",
-      "doi": "https://doi.org/10.1002/bse.70218",
       "year": 2025,
       "cost_author": "Gazi Salah Uddin",
       "cost_author_orcid": "0000-0002-5744-0192"
@@ -3271,22 +3530,8 @@
       "cost_author_orcid": "0000-0002-0415-4491"
     },
     {
-      "apa": "Ulukuş, M. Y. (2025). Predicting stress in automobile drivers using LSTMs with feature engineering. *Soft Computing*. https://doi.org/10.1007/s00500-025-10954-9",
-      "doi": "https://doi.org/10.1007/s00500-025-10954-9",
-      "year": 2025,
-      "cost_author": "Mehmet Yasin Ulukuş",
-      "cost_author_orcid": "0000-0002-1574-733X"
-    },
-    {
       "apa": "Ulukuş, M. Y. (2025). Analyzing the impact of charger availability and power rates on electric vehicle charging load patterns. *Sustainable Energy, Grids and Networks*. https://doi.org/10.1016/j.segan.2025.101791",
       "doi": "https://doi.org/10.1016/j.segan.2025.101791",
-      "year": 2025,
-      "cost_author": "Mehmet Yasin Ulukuş",
-      "cost_author_orcid": "0000-0002-1574-733X"
-    },
-    {
-      "apa": "Ulukuş, M. Y. (2025). Predicting Stress in Automobile Drivers Using Lstms with Feature Engineering. *Ssrn*. https://doi.org/10.2139/ssrn.5080386",
-      "doi": "https://doi.org/10.2139/ssrn.5080386",
       "year": 2025,
       "cost_author": "Mehmet Yasin Ulukuş",
       "cost_author_orcid": "0000-0002-1574-733X"
@@ -3304,6 +3549,27 @@
       "year": 2025,
       "cost_author": "Ilma Lili",
       "cost_author_orcid": "0000-0001-9389-6894"
+    },
+    {
+      "apa": "Lili, I. (2025). Measurement System Analysis of IoT Devices for Illuminance Monitoring. *Ceur Workshop Proceedings*.",
+      "doi": null,
+      "year": 2025,
+      "cost_author": "Ilma Lili",
+      "cost_author_orcid": "0000-0001-9389-6894"
+    },
+    {
+      "apa": "Lili, I. (2025). THE ROLE OF ARTIFICIAL INTELLIGENCE IN TRANSFORMING TOURISM SERVICES: THE CASE OF DURRËS, ALBANIA. *Geojournal of Tourism and Geosites*. https://doi.org/10.30892/gtg.61308-1518",
+      "doi": "https://doi.org/10.30892/gtg.61308-1518",
+      "year": 2025,
+      "cost_author": "Ilma Lili",
+      "cost_author_orcid": "0000-0001-9389-6894"
+    },
+    {
+      "apa": "Shehu, J. (2025). Sustainable Financial Risk Intelligence with SDG-Aligned Knowledge Graph. *Proceedings of the 4th International Academic Conference on Research in Engineering and Technology*. https://doi.org/10.33422/retconf.2025.09.102",
+      "doi": "https://doi.org/10.33422/retconf.2025.09.102",
+      "year": 2025,
+      "cost_author": "Jonida Shehu",
+      "cost_author_orcid": "0000-0002-0708-5030"
     },
     {
       "apa": "Şahin, B. Ş. (2025). THE EFFECT OF INVESTORS' RISK APPETITE ON THE BIST PARTICIPATION INDEX. *Yönetim ve Ekonomi Araştırmaları Dergisi*. https://doi.org/10.11611/yead.1567193",
@@ -3446,8 +3712,8 @@
       "cost_author_orcid": "0000-0001-5733-5045"
     },
     {
-      "apa": "SOOD, K. (2025). An Empirical Comparative Analysis of the Gold Market Dynamics of the Indian and U.S. Commodity Markets. *Journal of Risk and Financial Management*. https://doi.org/10.3390/jrfm18100543",
-      "doi": "https://doi.org/10.3390/jrfm18100543",
+      "apa": "SOOD, K. (2025). Human Touch in EdTech Learning: Does Teacher Presence Boost Satisfaction?. *Education Science and Management*. https://doi.org/10.56578/esm030305",
+      "doi": "https://doi.org/10.56578/esm030305",
       "year": 2025,
       "cost_author": "KIRAN SOOD",
       "cost_author_orcid": "0000-0001-6177-5318"
@@ -3460,8 +3726,29 @@
       "cost_author_orcid": "0000-0001-6177-5318"
     },
     {
+      "apa": "SOOD, K. (2025). An Empirical Comparative Analysis of the Gold Market Dynamics of the Indian and U.S. Commodity Markets. *Journal of Risk and Financial Management*. https://doi.org/10.3390/jrfm18100543",
+      "doi": "https://doi.org/10.3390/jrfm18100543",
+      "year": 2025,
+      "cost_author": "KIRAN SOOD",
+      "cost_author_orcid": "0000-0001-6177-5318"
+    },
+    {
       "apa": "SOOD, K. (2025). Artificial Intelligence (AI) Adoption and Governance: Frameworks and Best Practices. *Revolutionizing Healthcare Services Unleashing Innovation Through Generative AI*. https://doi.org/10.1201/9781003531272_12",
       "doi": "https://doi.org/10.1201/9781003531272_12",
+      "year": 2025,
+      "cost_author": "KIRAN SOOD",
+      "cost_author_orcid": "0000-0001-6177-5318"
+    },
+    {
+      "apa": "SOOD, K. (2025). Chapter 2: Persistent Fiscal Deficit as a Determinant of Inflation in Sri Lanka: An ARDL Approach. *Contemporary Studies in Economic and Financial Analysis*. https://doi.org/10.1108/S1569-37592023000111C002",
+      "doi": "https://doi.org/10.1108/S1569-37592023000111C002",
+      "year": 2025,
+      "cost_author": "KIRAN SOOD",
+      "cost_author_orcid": "0000-0001-6177-5318"
+    },
+    {
+      "apa": "SOOD, K. (2025). Chapter 4: The Role of Health-Related Perceptions on Mobile Payment Adoption: Evidence from the Mobile Banking Industry in Sri Lanka. *Contemporary Studies in Economic and Financial Analysis*. https://doi.org/10.1108/S1569-37592023000111C004",
+      "doi": "https://doi.org/10.1108/S1569-37592023000111C004",
       "year": 2025,
       "cost_author": "KIRAN SOOD",
       "cost_author_orcid": "0000-0001-6177-5318"
@@ -3476,6 +3763,13 @@
     {
       "apa": "SOOD, K. (2025). Financial landscape transformation: Technological disruptions. *Financial Landscape Transformation Technological Disruptions*. https://doi.org/10.1108/9781837537501",
       "doi": "https://doi.org/10.1108/9781837537501",
+      "year": 2025,
+      "cost_author": "KIRAN SOOD",
+      "cost_author_orcid": "0000-0001-6177-5318"
+    },
+    {
+      "apa": "SOOD, K. (2025). HR Analytics Research Landscape (2003–2024): A Systematic, Bibliometric, and Content Analysis. *Journal of Economic Sciences Theory and Practice*. https://doi.org/10.30546/jestp.2025.82.02.2005",
+      "doi": "https://doi.org/10.30546/jestp.2025.82.02.2005",
       "year": 2025,
       "cost_author": "KIRAN SOOD",
       "cost_author_orcid": "0000-0001-6177-5318"
@@ -3705,6 +3999,13 @@
       "cost_author_orcid": "0000-0001-5377-6740"
     },
     {
+      "apa": "Linardakis, M. (2025). Gratitude, Empathy, and Parental Typology in Greek Elementary School Children: The Role of Gender and Culture. *Pedagogika*. https://doi.org/10.15823/p.2025.159.3",
+      "doi": "https://doi.org/10.15823/p.2025.159.3",
+      "year": 2025,
+      "cost_author": "Michalis Linardakis",
+      "cost_author_orcid": "0000-0001-5237-2015"
+    },
+    {
       "apa": "Linardakis, M. (2025). Construction and Validation of a Measurement Scale for Preschoolers’ Attitudes Towards Companion Animals (SPACA). *International Journal of Early Childhood*. https://doi.org/10.1007/s13158-025-00456-y",
       "doi": "https://doi.org/10.1007/s13158-025-00456-y",
       "year": 2025,
@@ -3796,13 +4097,6 @@
       "cost_author_orcid": "0000-0003-2883-9863"
     },
     {
-      "apa": "Themistocleous, C. (2025). Authenticity in Travel Servicescapes: Examining Sense of Place Stimuli in Airports. *Tourism Planning & Development*. https://doi.org/10.1080/21568316.2025.2480789",
-      "doi": "https://doi.org/10.1080/21568316.2025.2480789",
-      "year": 2025,
-      "cost_author": "Christos Themistocleous",
-      "cost_author_orcid": "0000-0001-9074-7711"
-    },
-    {
       "apa": "Themistocleous, C. (2025). Improving Crowdfunding Decisions Using Explainable Artificial Intelligence. *Sustainability*. https://doi.org/10.3390/su17041361",
       "doi": "https://doi.org/10.3390/su17041361",
       "year": 2025,
@@ -3817,15 +4111,8 @@
       "cost_author_orcid": "0000-0003-0532-2773"
     },
     {
-      "apa": "Durst, S. (2025). Relationship Between Behavioral Intention and Actual Use of Artificial Intelligence on Knowledge Management and Job Satisfaction: Evidence From India. *Knowledge and Process Management*. https://doi.org/10.1002/kpm.70008",
-      "doi": "https://doi.org/10.1002/kpm.70008",
-      "year": 2025,
-      "cost_author": "Susanne Durst",
-      "cost_author_orcid": "0000-0001-8469-2427"
-    },
-    {
-      "apa": "Durst, S. (2025). One Size Still Does Not Fit All: Configuration Pathways of Environmental, Social, and Governance and Board Diversities for Higher Firm Performances Across One‐ and Two‐Tier Systems. *Business Strategy and the Environment*. https://doi.org/10.1002/bse.70250",
-      "doi": "https://doi.org/10.1002/bse.70250",
+      "apa": "Durst, S. (2025). Examining the impact of family and governmental support on the intention to formalise of women entrepreneurs in Sub-Saharan Africa. *Multidisciplinary Business Review*. https://doi.org/10.35692/07183992.18.2.2",
+      "doi": "https://doi.org/10.35692/07183992.18.2.2",
       "year": 2025,
       "cost_author": "Susanne Durst",
       "cost_author_orcid": "0000-0001-8469-2427"
@@ -4081,6 +4368,27 @@
       "year": 2025,
       "cost_author": "Sérgio Barbosa",
       "cost_author_orcid": "0000-0003-3862-6132"
+    },
+    {
+      "apa": "Barbosa, S. (2025). 8th January and the dark side of WhatsApp. *8th January: Coup defeated, democracy preserved*.",
+      "doi": null,
+      "year": 2025,
+      "cost_author": "Sérgio Barbosa",
+      "cost_author_orcid": "0000-0003-3862-6132"
+    },
+    {
+      "apa": "Ozkok, F. O. (2025). Deep Learning-Based Crop Recommendation Using Soil and Environmental Parameters. *The Eurasia Proceedings of Science, Technology, Engineering and Mathematics*. https://doi.org/10.55549/epstem.1285",
+      "doi": "https://doi.org/10.55549/epstem.1285",
+      "year": 2025,
+      "cost_author": "Fatma Ozge Ozkok",
+      "cost_author_orcid": "0000-0002-1421-4670"
+    },
+    {
+      "apa": "Ozkok, F. O. (2025). Image-Based Air Pollution Classification Using Deep Learning Techniques. *The Eurasia Proceedings of Science Technology Engineering and Mathematics*. https://doi.org/10.55549/epstem.1806639",
+      "doi": "https://doi.org/10.55549/epstem.1806639",
+      "year": 2025,
+      "cost_author": "Fatma Ozge Ozkok",
+      "cost_author_orcid": "0000-0002-1421-4670"
     },
     {
       "apa": "Ozkok, F. O. (2025). Best Individual Guided Immune Plasma Algorithm on Solving Path Planning Problem of Unmanned Combat Aerial Vehicles. *Unmanned Systems*. https://doi.org/10.1142/S2301385025500475",
@@ -5091,6 +5399,13 @@
       "cost_author_orcid": "0000-0001-6127-7538"
     },
     {
+      "apa": "Arroyo, J. (2024). S&P 500 stock selection using machine learning classifiers: A look into the changing role of factors. *Research in International Business and Finance*. https://doi.org/10.1016/j.ribaf.2024.102336",
+      "doi": "https://doi.org/10.1016/j.ribaf.2024.102336",
+      "year": 2024,
+      "cost_author": "Javier Arroyo",
+      "cost_author_orcid": "0000-0001-6127-7538"
+    },
+    {
       "apa": "Arroyo, J. (2024). Concentration of Power and Participation in Online Governance: the Ecosystem of Decentralized Autonomous Organizations. https://doi.org/10.1145/3589335.3651481",
       "doi": "https://doi.org/10.1145/3589335.3651481",
       "year": 2024,
@@ -5296,13 +5611,6 @@
     {
       "apa": "Paccagnini, A. (2024). To Each Their Own: How a Tailored Pandemic Response Approach Could Alleviate Ethical Dilemmas.",
       "doi": null,
-      "year": 2024,
-      "cost_author": "Alessia Paccagnini",
-      "cost_author_orcid": "0000-0002-2421-7242"
-    },
-    {
-      "apa": "Paccagnini, A. (2024). Informativeness of the federal reserve chair communication’s sentiment on the monetary policy uncertainty. *Annals of Operations Research*. https://doi.org/10.1007/s10479-024-06414-6",
-      "doi": "https://doi.org/10.1007/s10479-024-06414-6",
       "year": 2024,
       "cost_author": "Alessia Paccagnini",
       "cost_author_orcid": "0000-0002-2421-7242"
@@ -5595,13 +5903,6 @@
       "cost_author_orcid": "0000-0002-3599-8371"
     },
     {
-      "apa": "Dörry, S. (2024). Creating Low‐Carbon Economies: Probing Transition Dynamics through the Lens of Field Theory. *Tijdschrift voor Economische en Sociale Geografie*. https://doi.org/10.1111/tesg.12627",
-      "doi": "https://doi.org/10.1111/tesg.12627",
-      "year": 2024,
-      "cost_author": "Sabine Dörry",
-      "cost_author_orcid": "0000-0002-3599-8371"
-    },
-    {
       "apa": "Dörry, S. (2024). Green, Alternative or Business as Usual? Critical Geographies of Sustainable Finance. *Tijdschrift voor Economische en Sociale Geografie*. https://doi.org/10.1111/tesg.12661",
       "doi": "https://doi.org/10.1111/tesg.12661",
       "year": 2024,
@@ -5623,13 +5924,6 @@
       "cost_author_orcid": "0000-0002-3599-8371"
     },
     {
-      "apa": "Dörry, S. (2024). Preserving the obligatory passage point: SWIFT and the partial platformisation of global payments. *Geoforum*. https://doi.org/10.1016/j.geoforum.2024.104007",
-      "doi": "https://doi.org/10.1016/j.geoforum.2024.104007",
-      "year": 2024,
-      "cost_author": "Sabine Dörry",
-      "cost_author_orcid": "0000-0002-3599-8371"
-    },
-    {
       "apa": "Dörry, S. (2024). Valuation conflicts in Madagascar’s mining reform: A pragmatic inquiry into surplus distribution from strategic transition minerals. *Environment and Planning F*.",
       "doi": null,
       "year": 2024,
@@ -5639,6 +5933,27 @@
     {
       "apa": "Dörry, S. (2024). Future Finance. *Contemporary Economic Geographies: Inspiring, Critical and Plural Perspectives*.",
       "doi": null,
+      "year": 2024,
+      "cost_author": "Sabine Dörry",
+      "cost_author_orcid": "0000-0002-3599-8371"
+    },
+    {
+      "apa": "Dörry, S. (2024). Creating Low-Carbon Economies: Probing Transition Dynamics through the Lens of Field Theory. *TIJDSCHRIFT VOOR ECONOMISCHE EN SOCIALE GEOGRAFIE*. https://doi.org/10.1111/TESG.12627",
+      "doi": "https://doi.org/10.1111/TESG.12627",
+      "year": 2024,
+      "cost_author": "Sabine Dörry",
+      "cost_author_orcid": "0000-0002-3599-8371"
+    },
+    {
+      "apa": "Dörry, S. (2024). Future Finance. *CONTEMPORARY ECONOMIC GEOGRAPHIES*.",
+      "doi": null,
+      "year": 2024,
+      "cost_author": "Sabine Dörry",
+      "cost_author_orcid": "0000-0002-3599-8371"
+    },
+    {
+      "apa": "Dörry, S. (2024). Preserving the obligatory passage point: SWIFT and the partial platformisation of global payments. *GEOFORUM*. https://doi.org/10.1016/J.GEOFORUM.2024.104007",
+      "doi": "https://doi.org/10.1016/J.GEOFORUM.2024.104007",
       "year": 2024,
       "cost_author": "Sabine Dörry",
       "cost_author_orcid": "0000-0002-3599-8371"
@@ -5854,6 +6169,13 @@
       "cost_author_orcid": "0000-0002-9149-1065"
     },
     {
+      "apa": "Chlebus, M. (2024). COMPARISON OF SEMI-PARAMETRIC AND BENCHMARK VALUE-AT-RISK MODELS IN SEVERAL TIME PERIODS WITH DIFFERENT VOLATILITY LEVELS. *Financial Internet Quarterly*. https://doi.org/10.2478/fiqf-2018-0013",
+      "doi": "https://doi.org/10.2478/fiqf-2018-0013",
+      "year": 2024,
+      "cost_author": "Marcin Chlebus",
+      "cost_author_orcid": "0000-0002-9149-1065"
+    },
+    {
       "apa": "Alexy, M. (2024). Unveiling risk patterns through an in-depth analysis of Slovak company defaults (2014–2018). https://doi.org/10.3846/bm.2024.1279",
       "doi": "https://doi.org/10.3846/bm.2024.1279",
       "year": 2024,
@@ -6022,8 +6344,22 @@
       "cost_author_orcid": "0000-0002-6441-833X"
     },
     {
-      "apa": "Simović, V. (2024). Business Sector Investment in R&amp;D as a Factor for Improving Innovation - Evidence from Hungary, Romania, Bulgaria, and Serbia. *Eastern European Economics*. https://doi.org/10.1080/00128775.2023.2281453",
+      "apa": "Simović, V. (2024). A Novel Approach to Measuring Digital Entrepreneurial Competences Among University Students. *Ssrn*. https://doi.org/10.2139/ssrn.4984799",
+      "doi": "https://doi.org/10.2139/ssrn.4984799",
+      "year": 2024,
+      "cost_author": "Vladimir Simović",
+      "cost_author_orcid": "0000-0002-6441-833X"
+    },
+    {
+      "apa": "Simović, V. (2024). Business Sector Investment in R&D as a Factor for Improving Innovation - Evidence from Hungary, Romania, Bulgaria, and Serbia. *Eastern European Economics*. https://doi.org/10.1080/00128775.2023.2281453",
       "doi": "https://doi.org/10.1080/00128775.2023.2281453",
+      "year": 2024,
+      "cost_author": "Vladimir Simović",
+      "cost_author_orcid": "0000-0002-6441-833X"
+    },
+    {
+      "apa": "Simović, V. (2024). Financial Inclusion-A Driving Force for Women's Entrepreneurship Development. *Journal of Women S Entrepreneurship and Education*. https://doi.org/10.28934/jwee24.34.pp73-92",
+      "doi": "https://doi.org/10.28934/jwee24.34.pp73-92",
       "year": 2024,
       "cost_author": "Vladimir Simović",
       "cost_author_orcid": "0000-0002-6441-833X"
@@ -6031,13 +6367,6 @@
     {
       "apa": "Simović, V. (2024). TOWARDS INCLUSIVE GROWTH: REMOTE WORK AND DIGITAL ENTREPRENEURSHIP AS TOOLS FOR PWD EMPOWERMENT IN OMAN,RUMO AO CRESCIMENTO INCLUSIVO: TRABALHO REMOTO E EMPREENDEDORISMO DIGITAL COMO FERRAMENTAS PARA O EMPODERAMENTO DA PWD EM OMÃ. *Revista de Gestao Social e Ambiental*. https://doi.org/10.24857/rgsa.v18n8-067",
       "doi": "https://doi.org/10.24857/rgsa.v18n8-067",
-      "year": 2024,
-      "cost_author": "Vladimir Simović",
-      "cost_author_orcid": "0000-0002-6441-833X"
-    },
-    {
-      "apa": "Simović, V. (2024). ‘I know that I know nothing’–the perceptions of remote work competencies of the persons with disabilities. *Information Communication and Society*. https://doi.org/10.1080/1369118X.2024.2320903",
-      "doi": "https://doi.org/10.1080/1369118X.2024.2320903",
       "year": 2024,
       "cost_author": "Vladimir Simović",
       "cost_author_orcid": "0000-0002-6441-833X"
@@ -6365,6 +6694,13 @@
       "cost_author_orcid": "0000-0003-4808-2466"
     },
     {
+      "apa": "Kompan, M. (2024). Pessimistic Off-Policy Optimization for Learning to Rank. *Frontiers in Artificial Intelligence and Applications*. https://doi.org/10.3233/faia240703",
+      "doi": "https://doi.org/10.3233/faia240703",
+      "year": 2024,
+      "cost_author": "Michal Kompan",
+      "cost_author_orcid": "0000-0002-4649-5120"
+    },
+    {
       "apa": "Krištoufek, L. (2024). A combined framework to explore cryptocurrency volatility and dependence using multivariate GARCH and Copula modeling. *Physica A: Statistical Mechanics and its Applications*. https://doi.org/10.1016/j.physa.2024.130046",
       "doi": "https://doi.org/10.1016/j.physa.2024.130046",
       "year": 2024,
@@ -6377,6 +6713,13 @@
       "year": 2024,
       "cost_author": "Ladislav Krištoufek",
       "cost_author_orcid": "0000-0003-4843-9373"
+    },
+    {
+      "apa": "Óskarsdóttir, M. (2024). Encoding methods comparison for stress detection. *3rd AIxIA Workshop on Artificial Intelligence For Healthcare, HC@AIxIA 2024, Bolzano, Italy, 27/11/24*.",
+      "doi": null,
+      "year": 2024,
+      "cost_author": "María Óskarsdóttir",
+      "cost_author_orcid": "0000-0001-5095-5356"
     },
     {
       "apa": "Óskarsdóttir, M. (2024). Attention-based dynamic multilayer graph neural networks for loan default prediction. *European Journal of Operational Research*. https://doi.org/10.1016/j.ejor.2024.09.025",
@@ -6393,6 +6736,13 @@
       "cost_author_orcid": "0000-0001-5095-5356"
     },
     {
+      "apa": "Óskarsdóttir, M. (2024). Insights from a socio-temporal approach to student failure prediction through discussion forum dynamics. *2024 IEEE Frontiers in Education Conference, FIE 2024 - Proceedings*. https://doi.org/10.1109/FIE61694.2024.10893540",
+      "doi": "https://doi.org/10.1109/FIE61694.2024.10893540",
+      "year": 2024,
+      "cost_author": "María Óskarsdóttir",
+      "cost_author_orcid": "0000-0001-5095-5356"
+    },
+    {
       "apa": "Óskarsdóttir, M. (2024). An algorithmic approach to identification of gray areas. *European Journal of Operational Research*. https://doi.org/10.1016/j.ejor.2023.09.039",
       "doi": "https://doi.org/10.1016/j.ejor.2023.09.039",
       "year": 2024,
@@ -6402,6 +6752,13 @@
     {
       "apa": "Óskarsdóttir, M. (2024). BreathFinder: a method for non-invasive isolation of respiratory cycles utilizing the thoracic respiratory inductance plethysmography signal. *Nature and Science of Sleep*. https://doi.org/10.2147/NSS.S468431",
       "doi": "https://doi.org/10.2147/NSS.S468431",
+      "year": 2024,
+      "cost_author": "María Óskarsdóttir",
+      "cost_author_orcid": "0000-0001-5095-5356"
+    },
+    {
+      "apa": "Óskarsdóttir, M. (2024). Threads of complexity. *Proceedings of the 17th International Conference on Educational Data Mining, EDM 2024*. https://doi.org/10.5281/zenodo.12730019",
+      "doi": "https://doi.org/10.5281/zenodo.12730019",
       "year": 2024,
       "cost_author": "María Óskarsdóttir",
       "cost_author_orcid": "0000-0001-5095-5356"
@@ -6435,13 +6792,6 @@
       "cost_author_orcid": "0000-0001-5095-5356"
     },
     {
-      "apa": "Óskarsdóttir, M. (2024). Anomaly detection in sleep. *Data Mining and Knowledge Discovery*. https://doi.org/10.1007/s10618-023-00985-x",
-      "doi": "https://doi.org/10.1007/s10618-023-00985-x",
-      "year": 2024,
-      "cost_author": "María Óskarsdóttir",
-      "cost_author_orcid": "0000-0001-5095-5356"
-    },
-    {
       "apa": "Óskarsdóttir, M. (2024). A novel approach in psychiatric healthcare. *Journal of Workplace Learning*. https://doi.org/10.1108/JWL-11-2022-0149",
       "doi": "https://doi.org/10.1108/JWL-11-2022-0149",
       "year": 2024,
@@ -6456,21 +6806,14 @@
       "cost_author_orcid": "0000-0001-5095-5356"
     },
     {
-      "apa": "Óskarsdóttir, M. (2024). Discovering unusual study patterns using anomaly detection and XAI. *Proceedings of the 57th Hawaii International Conference on System Sciences | 2024*.",
+      "apa": "Óskarsdóttir, M. (2024). Discovering unusual study patterns using anomaly detection and XAI. *Proceedings of the 57th Annual Hawaii International Conference on System Sciences, HICSS 2024*.",
       "doi": null,
       "year": 2024,
       "cost_author": "María Óskarsdóttir",
       "cost_author_orcid": "0000-0001-5095-5356"
     },
     {
-      "apa": "Óskarsdóttir, M. (2024). Discovering Unusual Study Patterns Using Anomaly Detection and XAI. *Proceedings of the 57th Annual Hawaii International Conference on System Sciences, HICSS 2024*.",
-      "doi": null,
-      "year": 2024,
-      "cost_author": "María Óskarsdóttir",
-      "cost_author_orcid": "0000-0001-5095-5356"
-    },
-    {
-      "apa": "Óskarsdóttir, M. (2024). Encoding Methods Comparison for Stress Detection. *3rd AIxIA Workshop on Artificial Intelligence For Healthcare, HC@AIxIA 2024, Bolzano, Italy, 27/11/24*.",
+      "apa": "Óskarsdóttir, M. (2024). Introduction to the minitrack on learning analytics 2024. *Proceedings of the Annual Hawaii International Conference on System Sciences*.",
       "doi": null,
       "year": 2024,
       "cost_author": "María Óskarsdóttir",
@@ -6479,27 +6822,6 @@
     {
       "apa": "Óskarsdóttir, M. (2024). INFLECT-DGNN. *IEEE Access*. https://doi.org/10.1109/ACCESS.2024.3443533",
       "doi": "https://doi.org/10.1109/ACCESS.2024.3443533",
-      "year": 2024,
-      "cost_author": "María Óskarsdóttir",
-      "cost_author_orcid": "0000-0001-5095-5356"
-    },
-    {
-      "apa": "Óskarsdóttir, M. (2024). Insights from a Socio-Temporal Approach to Student Failure Prediction through Discussion Forum Dynamics. *2024 IEEE Frontiers in Education Conference, FIE 2024 - Proceedings*. https://doi.org/10.1109/FIE61694.2024.10893540",
-      "doi": "https://doi.org/10.1109/FIE61694.2024.10893540",
-      "year": 2024,
-      "cost_author": "María Óskarsdóttir",
-      "cost_author_orcid": "0000-0001-5095-5356"
-    },
-    {
-      "apa": "Óskarsdóttir, M. (2024). Introduction to the Minitrack on Learning Analytics 2024. *Proceedings of the Annual Hawaii International Conference on System Sciences*.",
-      "doi": null,
-      "year": 2024,
-      "cost_author": "María Óskarsdóttir",
-      "cost_author_orcid": "0000-0001-5095-5356"
-    },
-    {
-      "apa": "Óskarsdóttir, M. (2024). Threads of Complexity. *Proceedings of the 17th International Conference on Educational Data Mining, EDM 2024*. https://doi.org/10.5281/zenodo.12730019",
-      "doi": "https://doi.org/10.5281/zenodo.12730019",
       "year": 2024,
       "cost_author": "María Óskarsdóttir",
       "cost_author_orcid": "0000-0001-5095-5356"
@@ -6736,15 +7058,15 @@
       "cost_author_orcid": "0000-0001-6465-1097"
     },
     {
-      "apa": "TIDJANI, C. (2024). Fintech, financial inclusion, and sustainable development in the African region. *Frontiers in Applied Mathematics and Statistics*. https://doi.org/10.3389/fams.2024.1276218",
-      "doi": "https://doi.org/10.3389/fams.2024.1276218",
+      "apa": "TIDJANI, C. (2024). Enhancing portfolio management using artificial intelligence: literature review. *Frontiers in Artificial Intelligence*. https://doi.org/10.3389/frai.2024.1371502",
+      "doi": "https://doi.org/10.3389/frai.2024.1371502",
       "year": 2024,
       "cost_author": "Chemseddine TIDJANI",
       "cost_author_orcid": "0000-0002-1058-9520"
     },
     {
-      "apa": "TIDJANI, C. (2024). Enhancing portfolio management using artificial intelligence: literature review. *Frontiers in Artificial Intelligence*. https://doi.org/10.3389/frai.2024.1371502",
-      "doi": "https://doi.org/10.3389/frai.2024.1371502",
+      "apa": "TIDJANI, C. (2024). Fintech, financial inclusion, and sustainable development in the African region. *Frontiers in Applied Mathematics and Statistics*. https://doi.org/10.3389/fams.2024.1276218",
+      "doi": "https://doi.org/10.3389/fams.2024.1276218",
       "year": 2024,
       "cost_author": "Chemseddine TIDJANI",
       "cost_author_orcid": "0000-0002-1058-9520"
@@ -6778,7 +7100,7 @@
       "cost_author_orcid": "0000-0002-2646-9937"
     },
     {
-      "apa": "Iannario, M. (2024). Modeling Financial Risk Attitude: The Role of Education And Financial Literacy. *Financial Internet Quarterly*. https://doi.org/10.2478/fiqf-2024-0008",
+      "apa": "Iannario, M. (2024). MODELING FINANCIAL RISK ATTITUDE. *Financial Internet Quarterly*. https://doi.org/10.2478/fiqf-2024-0008",
       "doi": "https://doi.org/10.2478/fiqf-2024-0008",
       "year": 2024,
       "cost_author": "Maria Iannario",
@@ -7028,6 +7350,13 @@
       "year": 2024,
       "cost_author": "Min-Bin Lin",
       "cost_author_orcid": "0000-0003-0224-6787"
+    },
+    {
+      "apa": "Nasir, J. A. (2024). Leveraging Large Language Models for Predicting Stock Option Valuation and Financial Risk Mitigation. *Proceedings - 24th IEEE International Conference on Data Mining Workshops, ICDMW 2024*. https://doi.org/10.1109/ICDMW65004.2024.00019",
+      "doi": "https://doi.org/10.1109/ICDMW65004.2024.00019",
+      "year": 2024,
+      "cost_author": "Jamal Abdul Nasir",
+      "cost_author_orcid": "0000-0002-7866-0020"
     },
     {
       "apa": "Sejdini, I. (2024). MAPPING THE PSYCHOLOGICAL LANDSCAPE OF SOCIAL PREFERENCES AND ATTITUDES TOWARDS VOLUNTARY INSURANCE PRODUCTS IN THE WESTERN BALKAN REGION. *Regional Science Inquiry*.",
@@ -7282,15 +7611,22 @@
       "cost_author_orcid": "0000-0003-0336-5219"
     },
     {
-      "apa": "Akar, M. (2024). New soliton solutions of fractional Biswas–Milovic equation with Kerr, parabolic and cubic-quartic nonlinearities. *Modern Physics Letters B*. https://doi.org/10.1142/S0217984924503561",
-      "doi": "https://doi.org/10.1142/S0217984924503561",
+      "apa": "Akar, M. (2024). Degree-Based Topological Descriptors of Hexaphenylbenzene Molecule Graphs. *POLYCYCLIC AROMATIC COMPOUNDS*. https://doi.org/10.1080/10406638.2023.2190133",
+      "doi": "https://doi.org/10.1080/10406638.2023.2190133",
       "year": 2024,
       "cost_author": "Mutlu Akar",
       "cost_author_orcid": "0000-0003-3718-7449"
     },
     {
-      "apa": "Akar, M. (2024). Degree-Based Topological Descriptors of Hexaphenylbenzene Molecule Graphs. *Polycyclic Aromatic Compounds*. https://doi.org/10.1080/10406638.2023.2190133",
-      "doi": "https://doi.org/10.1080/10406638.2023.2190133",
+      "apa": "Akar, M. (2024). Machine learning classification models for the patients who have heart failure. *SIGMA JOURNAL OF ENGINEERING AND NATURAL SCIENCES-SIGMA MUHENDISLIK VE FEN BILIMLERI DERGISI*. https://doi.org/10.14744/SIGMA.2023.00095",
+      "doi": "https://doi.org/10.14744/SIGMA.2023.00095",
+      "year": 2024,
+      "cost_author": "Mutlu Akar",
+      "cost_author_orcid": "0000-0003-3718-7449"
+    },
+    {
+      "apa": "Akar, M. (2024). New soliton solutions of fractional Biswas-Milovic equation with Kerr, parabolic and cubic-quartic nonlinearities. *MODERN PHYSICS LETTERS B*. https://doi.org/10.1142/S0217984924503561",
+      "doi": "https://doi.org/10.1142/S0217984924503561",
       "year": 2024,
       "cost_author": "Mutlu Akar",
       "cost_author_orcid": "0000-0003-3718-7449"
@@ -7322,13 +7658,6 @@
       "year": 2024,
       "cost_author": "Lennart John Baals",
       "cost_author_orcid": "0000-0002-7737-9675"
-    },
-    {
-      "apa": "Belbe, S. (2024). Exploring the spatial clustering and spillover effects of COVID-19 vaccination uptake in Romania: an analysis at municipality level. *AStA Advances in Statistical Analysis*. https://doi.org/10.1007/s10182-024-00520-3",
-      "doi": "https://doi.org/10.1007/s10182-024-00520-3",
-      "year": 2024,
-      "cost_author": "Stefana Belbe",
-      "cost_author_orcid": "0000-0002-1838-620X"
     },
     {
       "apa": "Belbe, S. (2024). Evaluation of the space-time effects of Covid-19 on household loans and savings in Romania - A spatial panel data approach at county level. *Emerging Markets Review*. https://doi.org/10.1016/j.ememar.2024.101209",
@@ -7415,6 +7744,13 @@
       "cost_author_orcid": "0000-0001-6939-9097"
     },
     {
+      "apa": "Mihus, I. (2024). THE CHANGE OF THE MONETARY PARADIGM. *Financial Internet Quarterly*. https://doi.org/10.2478/fiqf-2024-0014",
+      "doi": "https://doi.org/10.2478/fiqf-2024-0014",
+      "year": 2024,
+      "cost_author": "Iryna Mihus",
+      "cost_author_orcid": "0000-0001-6939-9097"
+    },
+    {
       "apa": "Mihus, I. (2024). A COMPARATIVE ANALYSIS OF THE DIGITAL COMPETENCIES DEVELOPMENT IN ADULT EDUCATION. *Pedagogy and Education Management Review*. https://doi.org/10.36690/2733-2039-2024-2-18-27",
       "doi": "https://doi.org/10.36690/2733-2039-2024-2-18-27",
       "year": 2024,
@@ -7452,13 +7788,6 @@
     {
       "apa": "Mihus, I. (2024). Money-saving practices in the rural area  of South Wollo in the case of Tewlederie  district ACSI branch. *Recent advances in green technologies  and sustainable development*. https://doi.org/10.1201/9781003450917-18",
       "doi": "https://doi.org/10.1201/9781003450917-18",
-      "year": 2024,
-      "cost_author": "Iryna Mihus",
-      "cost_author_orcid": "0000-0001-6939-9097"
-    },
-    {
-      "apa": "Mihus, I. (2024). The Change of the Monetary Paradigm: Financial Security and Cryptocurrency. *Financial Internet Quarterly*. https://doi.org/10.2478/fiqf-2024-0014",
-      "doi": "https://doi.org/10.2478/fiqf-2024-0014",
       "year": 2024,
       "cost_author": "Iryna Mihus",
       "cost_author_orcid": "0000-0001-6939-9097"
@@ -7744,15 +8073,8 @@
       "cost_author_orcid": "0000-0003-3602-9289"
     },
     {
-      "apa": "Azevedo, A. I. (2024). A Bibliometric Analysis of the Literature on Blockchain. *CAPSI*.",
-      "doi": null,
-      "year": 2024,
-      "cost_author": "Ana Isabel Azevedo",
-      "cost_author_orcid": "0000-0003-0882-3426"
-    },
-    {
-      "apa": "Azevedo, A. I. (2024). Streaming services consumer behaviour: a Netflix user case study in Brazil and Portugal. *Revista da Micro e Pequena Empresa*. https://doi.org/10.48099/1982-2537/2023v17n3p2031",
-      "doi": "https://doi.org/10.48099/1982-2537/2023v17n3p2031",
+      "apa": "Azevedo, A. I. (2024). A Bibliometric Analysis of the Literature on Blockchain. *CAPSI*. https://doi.org/10.18803/capsi.v22.2024.56-82",
+      "doi": "https://doi.org/10.18803/capsi.v22.2024.56-82",
       "year": 2024,
       "cost_author": "Ana Isabel Azevedo",
       "cost_author_orcid": "0000-0003-0882-3426"
@@ -8563,6 +8885,13 @@
       "cost_author_orcid": "0000-0003-3384-3795"
     },
     {
+      "apa": "Sakowski, P. (2024). INVESTMENT STRATEGIES THAT BEAT THE MARKET. WHAT CAN WE SQUEEZE FROM THE MARKET?. *Financial Internet Quarterly*. https://doi.org/10.2478/fiqf-2018-0026",
+      "doi": "https://doi.org/10.2478/fiqf-2018-0026",
+      "year": 2024,
+      "cost_author": "Paweł Sakowski",
+      "cost_author_orcid": "0000-0003-3384-3795"
+    },
+    {
       "apa": "Eyiah-Donkor, E. (2024). Forecasting the price of oil: A cautionary note. *Journal of Commodity Markets*. https://doi.org/10.1016/j.jcomm.2023.100378",
       "doi": "https://doi.org/10.1016/j.jcomm.2023.100378",
       "year": 2024,
@@ -8591,15 +8920,15 @@
       "cost_author_orcid": "0000-0002-9881-5915"
     },
     {
-      "apa": "Roy, J. K. (2024). FinTech Credit Using CBDC. https://doi.org/10.4018/979-8-3693-1882-9.ch010",
-      "doi": "https://doi.org/10.4018/979-8-3693-1882-9.ch010",
+      "apa": "Roy, J. K. (2024). Cryptocurrency Market's Anomaly Impact: A Statistical Method. *Barishal University Journal of Business Studies*.",
+      "doi": null,
       "year": 2024,
       "cost_author": "Jewel Kumar Roy",
       "cost_author_orcid": "0000-0002-9881-5915"
     },
     {
-      "apa": "Roy, J. K. (2024). Cryptocurrency Market's Anomaly Impact: A Statistical Method. *Barishal University Journal of Business Studies*.",
-      "doi": null,
+      "apa": "Roy, J. K. (2024). FinTech credit using CBDC: Transformation of lending market. *Exploring Central Bank Digital Currencies Concepts Frameworks Models and Challenges*. https://doi.org/10.4018/979-8-3693-1882-9.ch010",
+      "doi": "https://doi.org/10.4018/979-8-3693-1882-9.ch010",
       "year": 2024,
       "cost_author": "Jewel Kumar Roy",
       "cost_author_orcid": "0000-0002-9881-5915"
@@ -8701,6 +9030,48 @@
       "year": 2024,
       "cost_author": "Mehmet Fidan",
       "cost_author_orcid": "0000-0003-2883-9863"
+    },
+    {
+      "apa": "Bernard, F. S. (2024). Intersection of Economic Intelligence, Blockchain and Public Administration. *International Conferences on E-Society 2024*.",
+      "doi": null,
+      "year": 2024,
+      "cost_author": "Frédérik Sinan Bernard",
+      "cost_author_orcid": "0009-0000-4558-1417"
+    },
+    {
+      "apa": "Bernard, F. S. (2024). 3D Systematic Literature Review: AI, Networks, and Humans to Detect Crowdfunding Fraud. *Unpublished*. https://doi.org/10.13140/RG.2.2.32330.79045",
+      "doi": "https://doi.org/10.13140/RG.2.2.32330.79045",
+      "year": 2024,
+      "cost_author": "Frédérik Sinan Bernard",
+      "cost_author_orcid": "0009-0000-4558-1417"
+    },
+    {
+      "apa": "Bernard, F. S. (2024). AI 4 Crowdfunding A hands-on roadmap to study and understand crowdfunding data using critical thinking AI. *Unpublished*. https://doi.org/10.13140/RG.2.2.36105.66405",
+      "doi": "https://doi.org/10.13140/RG.2.2.36105.66405",
+      "year": 2024,
+      "cost_author": "Frédérik Sinan Bernard",
+      "cost_author_orcid": "0009-0000-4558-1417"
+    },
+    {
+      "apa": "Bernard, F. S. (2024). AI-Driven Failed Trials in Investment Strategies: A Network Data Analysis Approach. *Unpublished*. https://doi.org/10.13140/RG.2.2.30653.06887",
+      "doi": "https://doi.org/10.13140/RG.2.2.30653.06887",
+      "year": 2024,
+      "cost_author": "Frédérik Sinan Bernard",
+      "cost_author_orcid": "0009-0000-4558-1417"
+    },
+    {
+      "apa": "Bernard, F. S. (2024). Crowdfunding Fraud Detection: A Systematic Review Highlights AI and Blockchain using Topic Modeling. https://doi.org/10.2139/ssrn.4948895",
+      "doi": "https://doi.org/10.2139/ssrn.4948895",
+      "year": 2024,
+      "cost_author": "Frédérik Sinan Bernard",
+      "cost_author_orcid": "0009-0000-4558-1417"
+    },
+    {
+      "apa": "Bernard, F. S. (2024). What do we Know About Fraud Detection in Peer-to-Peer Lending? A Systematic Literature Review. *Unpublished*. https://doi.org/10.13140/RG.2.2.20586.73924",
+      "doi": "https://doi.org/10.13140/RG.2.2.20586.73924",
+      "year": 2024,
+      "cost_author": "Frédérik Sinan Bernard",
+      "cost_author_orcid": "0009-0000-4558-1417"
     },
     {
       "apa": "Themistocleous, C. (2024). Sustainable marketing. https://doi.org/10.4337/9781800880344.ch40",
@@ -9683,6 +10054,13 @@
       "cost_author_orcid": "0000-0002-6113-4649"
     },
     {
+      "apa": "Das, R. (2023). A review on fog computing: Issues, characteristics, challenges, and potential applications. *Telematics and Informatics Reports*. https://doi.org/10.1016/J.TELER.2023.100049",
+      "doi": "https://doi.org/10.1016/J.TELER.2023.100049",
+      "year": 2023,
+      "cost_author": "Resul Das",
+      "cost_author_orcid": "0000-0002-6113-4649"
+    },
+    {
       "apa": "Das, R. (2023). Layered management approach to cyber security of IoT solutions. *International Journal of Grid and Utility Computing*. https://doi.org/10.1504/IJGUC.2023.133442",
       "doi": "https://doi.org/10.1504/IJGUC.2023.133442",
       "year": 2023,
@@ -10460,6 +10838,13 @@
       "cost_author_orcid": "0000-0001-5818-789X"
     },
     {
+      "apa": "Pele, D. T. (2023). Are cryptos becoming alternative assets?. *The European Journal of Finance*. https://doi.org/10.1080/1351847X.2021.1960403",
+      "doi": "https://doi.org/10.1080/1351847X.2021.1960403",
+      "year": 2023,
+      "cost_author": "Daniel Traian Pele",
+      "cost_author_orcid": "0000-0002-5891-5495"
+    },
+    {
       "apa": "Arakelian, V. (2023). An Overview - Stress Test Designs for the Evaluation of AI and ML Models Under Shifting Financial Conditions to Improve the Robustness of Models. *SSRN Electronic Journal*. https://doi.org/10.2139/ssrn.4634266",
       "doi": "https://doi.org/10.2139/ssrn.4634266",
       "year": 2023,
@@ -10747,13 +11132,6 @@
       "cost_author_orcid": "0000-0003-4927-2755"
     },
     {
-      "apa": "Dörry, S. (2023). Hierarchical tendencies, functional specializations, and (in)stability across European banking centers. *European Urban and Regional Studies*. https://doi.org/10.1177/09697764231161241",
-      "doi": "https://doi.org/10.1177/09697764231161241",
-      "year": 2023,
-      "cost_author": "Sabine Dörry",
-      "cost_author_orcid": "0000-0002-3599-8371"
-    },
-    {
       "apa": "Dörry, S. (2023). OPC LUX: Climate Policy Observatory, Luxembourg, Annual Report 2023.",
       "doi": null,
       "year": 2023,
@@ -10768,15 +11146,22 @@
       "cost_author_orcid": "0000-0002-3599-8371"
     },
     {
-      "apa": "Dörry, S. (2023). Global networks of money and information at the crossroads: Correspondent banking and SWIFT. *Global Networks*. https://doi.org/10.1111/glob.12408",
-      "doi": "https://doi.org/10.1111/glob.12408",
+      "apa": "Dörry, S. (2023). Spaces of Global Production. *International Encyclopedia of Geography*. https://doi.org/10.1002/9781118786352.wbieg2171",
+      "doi": "https://doi.org/10.1002/9781118786352.wbieg2171",
       "year": 2023,
       "cost_author": "Sabine Dörry",
       "cost_author_orcid": "0000-0002-3599-8371"
     },
     {
-      "apa": "Dörry, S. (2023). Spaces of Global Production. *International Encyclopedia of Geography*. https://doi.org/10.1002/9781118786352.wbieg2171",
-      "doi": "https://doi.org/10.1002/9781118786352.wbieg2171",
+      "apa": "Dörry, S. (2023). Global networks of money and information at the crossroads: Correspondent banking and SWIFT. *GLOBAL NETWORKS-A JOURNAL OF TRANSNATIONAL AFFAIRS*. https://doi.org/10.1111/GLOB.12408",
+      "doi": "https://doi.org/10.1111/GLOB.12408",
+      "year": 2023,
+      "cost_author": "Sabine Dörry",
+      "cost_author_orcid": "0000-0002-3599-8371"
+    },
+    {
+      "apa": "Dörry, S. (2023). Hierarchical tendencies, functional specializations, and (in)stability across European banking centers. *EUROPEAN URBAN AND REGIONAL STUDIES*. https://doi.org/10.1177/09697764231161241",
+      "doi": "https://doi.org/10.1177/09697764231161241",
       "year": 2023,
       "cost_author": "Sabine Dörry",
       "cost_author_orcid": "0000-0002-3599-8371"
@@ -10833,13 +11218,6 @@
     {
       "apa": "Hajek, P. (2023). Combining weighted SMOTE with ensemble learning for the class-imbalanced prediction of small business credit risk. *Complex & Intelligent Systems*. https://doi.org/10.1007/S40747-021-00614-4",
       "doi": "https://doi.org/10.1007/S40747-021-00614-4",
-      "year": 2023,
-      "cost_author": "Petr Hajek",
-      "cost_author_orcid": "0000-0001-5579-1215"
-    },
-    {
-      "apa": "Hajek, P. (2023). Data-driven decadal climate forecasting using Wasserstein time-series generative adversarial networks. *Annals of Operations Research*. https://doi.org/10.1007/S10479-023-05722-7",
-      "doi": "https://doi.org/10.1007/S10479-023-05722-7",
       "year": 2023,
       "cost_author": "Petr Hajek",
       "cost_author_orcid": "0000-0001-5579-1215"
@@ -11055,8 +11433,8 @@
       "cost_author_orcid": "0000-0003-0018-4025"
     },
     {
-      "apa": "Bredin, D. (2023). Revisiting the Silver Crisis. *Journal of Commodity Markets*. https://doi.org/10.1016/j.jcomm.2022.100288",
-      "doi": "https://doi.org/10.1016/j.jcomm.2022.100288",
+      "apa": "Bredin, D. (2023). Revisiting the Silver Crisis. *JOURNAL OF COMMODITY MARKETS*. https://doi.org/10.1016/J.JCOMM.2022.100288",
+      "doi": "https://doi.org/10.1016/J.JCOMM.2022.100288",
       "year": 2023,
       "cost_author": "Don Bredin",
       "cost_author_orcid": "0000-0003-0018-4025"
@@ -11734,6 +12112,20 @@
       "cost_author_orcid": "0000-0001-5095-5356"
     },
     {
+      "apa": "Óskarsdóttir, M. (2023). Two sides of the same pillow. *International Conference on Information Systems, ICIS 2023*.",
+      "doi": null,
+      "year": 2023,
+      "cost_author": "María Óskarsdóttir",
+      "cost_author_orcid": "0000-0001-5095-5356"
+    },
+    {
+      "apa": "Óskarsdóttir, M. (2023). Anomaly detection in sleep. *Data Mining and Knowledge Discovery*. https://doi.org/10.1007/s10618-023-00985-x",
+      "doi": "https://doi.org/10.1007/s10618-023-00985-x",
+      "year": 2023,
+      "cost_author": "María Óskarsdóttir",
+      "cost_author_orcid": "0000-0001-5095-5356"
+    },
+    {
       "apa": "Óskarsdóttir, M. (2023). A learning analytics-driven intervention to support students' learning activity and experiences. *Digitalization and Digital Competence in Educational Contexts*. https://doi.org/10.4324/9781003355694-10",
       "doi": "https://doi.org/10.4324/9781003355694-10",
       "year": 2023,
@@ -11741,7 +12133,7 @@
       "cost_author_orcid": "0000-0001-5095-5356"
     },
     {
-      "apa": "Óskarsdóttir, M. (2023). Error Propagation from Sleep Stage Classification to Derived Sleep Parameters in Machine Learning on Data from Wearables. *Current Sleep Medicine Reports*. https://doi.org/10.1007/s40675-023-00253-w",
+      "apa": "Óskarsdóttir, M. (2023). Error propagation from sleep stage classification to derived sleep parameters in machine learning on data from wearables. *Current Sleep Medicine Reports*. https://doi.org/10.1007/s40675-023-00253-w",
       "doi": "https://doi.org/10.1007/s40675-023-00253-w",
       "year": 2023,
       "cost_author": "María Óskarsdóttir",
@@ -11755,6 +12147,20 @@
       "cost_author_orcid": "0000-0001-5095-5356"
     },
     {
+      "apa": "Óskarsdóttir, M. (2023). Using the electrodermal activity signal and machine learning for diagnosing sleep. *Frontiers in Sleep*. https://doi.org/10.3389/frsle.2023.1127697",
+      "doi": "https://doi.org/10.3389/frsle.2023.1127697",
+      "year": 2023,
+      "cost_author": "María Óskarsdóttir",
+      "cost_author_orcid": "0000-0001-5095-5356"
+    },
+    {
+      "apa": "Óskarsdóttir, M. (2023). Introduction to the Minitrack on Learning Analytics 2023. *Proceedings of the Annual Hawaii International Conference on System Sciences*.",
+      "doi": null,
+      "year": 2023,
+      "cost_author": "María Óskarsdóttir",
+      "cost_author_orcid": "0000-0001-5095-5356"
+    },
+    {
       "apa": "Óskarsdóttir, M. (2023). Exploration of sleep events in the latent space of variational autoencoders on a breath-by-breath basis. *Hawaii International Conference on System Sciences 2023 (HICSS-56)*.",
       "doi": null,
       "year": 2023,
@@ -11762,14 +12168,14 @@
       "cost_author_orcid": "0000-0001-5095-5356"
     },
     {
-      "apa": "Óskarsdóttir, M. (2023). Making the most of slides and lecture captures for better performance: a learning analytics case study in higher education. *Hawaii International Conference on System Sciences 2023 (HICSS-56)*.",
+      "apa": "Óskarsdóttir, M. (2023). Making the most of slides and lecture captures for better performance: a learning analytics case study in higher education. *Proceedings of the 56th Annual Hawaii International Conference on System Sciences, HICSS 2023*.",
       "doi": null,
       "year": 2023,
       "cost_author": "María Óskarsdóttir",
       "cost_author_orcid": "0000-0001-5095-5356"
     },
     {
-      "apa": "Óskarsdóttir, M. (2023). A New Digital Health Program for Patients With Inflammatory Bowel Disease: Preliminary Program Evaluation. *JMIR Formative Research*. https://doi.org/10.2196/39331",
+      "apa": "Óskarsdóttir, M. (2023). A new digital health program for patients with inflammatory bowel disease: preliminary program evaluation. *JMIR Formative Research*. https://doi.org/10.2196/39331",
       "doi": "https://doi.org/10.2196/39331",
       "year": 2023,
       "cost_author": "María Óskarsdóttir",
@@ -11783,36 +12189,15 @@
       "cost_author_orcid": "0000-0001-5095-5356"
     },
     {
-      "apa": "Óskarsdóttir, M. (2023). Making the Most of Slides and Lecture Captures for Better Performance. *Proceedings of the 56th Annual Hawaii International Conference on System Sciences, HICSS 2023*.",
+      "apa": "Óskarsdóttir, M. (2023). The friendly chatbot. *29th Annual Americas Conference on Information Systems, AMCIS 2023*.",
       "doi": null,
       "year": 2023,
       "cost_author": "María Óskarsdóttir",
       "cost_author_orcid": "0000-0001-5095-5356"
     },
     {
-      "apa": "Óskarsdóttir, M. (2023). THE FRIENDLY CHATBOT. *29th Annual Americas Conference on Information Systems, AMCIS 2023*.",
+      "apa": "Óskarsdóttir, M. (2023). Towards a deeper understanding of sleep stages through their representation in the latent space of variational autoencoders. *Proceedings of the 56th Annual Hawaii International Conference on System Sciences, HICSS 2023*.",
       "doi": null,
-      "year": 2023,
-      "cost_author": "María Óskarsdóttir",
-      "cost_author_orcid": "0000-0001-5095-5356"
-    },
-    {
-      "apa": "Óskarsdóttir, M. (2023). Towards a Deeper Understanding of Sleep Stages through their Representation in the Latent Space of Variational Autoencoders. *Proceedings of the 56th Annual Hawaii International Conference on System Sciences, HICSS 2023*.",
-      "doi": null,
-      "year": 2023,
-      "cost_author": "María Óskarsdóttir",
-      "cost_author_orcid": "0000-0001-5095-5356"
-    },
-    {
-      "apa": "Óskarsdóttir, M. (2023). Two Sides of the Same Pillow. *International Conference on Information Systems, ICIS 2023*.",
-      "doi": null,
-      "year": 2023,
-      "cost_author": "María Óskarsdóttir",
-      "cost_author_orcid": "0000-0001-5095-5356"
-    },
-    {
-      "apa": "Óskarsdóttir, M. (2023). Using the electrodermal activity signal and machine learning for diagnosing sleep. *Frontiers in Sleep*. https://doi.org/10.3389/frsle.2023.1127697",
-      "doi": "https://doi.org/10.3389/frsle.2023.1127697",
       "year": 2023,
       "cost_author": "María Óskarsdóttir",
       "cost_author_orcid": "0000-0001-5095-5356"
@@ -12350,6 +12735,13 @@
       "cost_author_orcid": "0000-0002-3651-9934"
     },
     {
+      "apa": "Xhumari, E. (2023). A comparative study of Credit Scoring and Risk Management Techniques in Fintech: Machine Learning vs. Regression Analysis. *Ceur Workshop Proceedings*.",
+      "doi": null,
+      "year": 2023,
+      "cost_author": "Elda Xhumari",
+      "cost_author_orcid": "0000-0002-1206-6424"
+    },
+    {
       "apa": "Lin, M. (2023). Measuring Tokenomics.",
       "doi": null,
       "year": 2023,
@@ -12616,7 +13008,14 @@
       "cost_author_orcid": "0000-0001-8120-0001"
     },
     {
-      "apa": "Akar, M. (2023). On exact solutions of the (2+1)-dimensional time conformable Maccari system. *International Journal of Modern Physics B*. https://doi.org/10.1142/S0217979223502193",
+      "apa": "Akar, M. (2023). HIGHER-ORDER ACCELERATIONS AND POLES UNDER THE ONEPARAMETER PLANAR DUAL MOTIONS AND THEIR INVERSE MOTIONS. *JOURNAL OF SCIENCE AND ARTS*. https://doi.org/10.46939/J.SCI.ARTS-23.4-A08",
+      "doi": "https://doi.org/10.46939/J.SCI.ARTS-23.4-A08",
+      "year": 2023,
+      "cost_author": "Mutlu Akar",
+      "cost_author_orcid": "0000-0003-3718-7449"
+    },
+    {
+      "apa": "Akar, M. (2023). On exact solutions of the (2+1)-dimensional time conformable Maccari system. *INTERNATIONAL JOURNAL OF MODERN PHYSICS B*. https://doi.org/10.1142/S0217979223502193",
       "doi": "https://doi.org/10.1142/S0217979223502193",
       "year": 2023,
       "cost_author": "Mutlu Akar",
@@ -13183,8 +13582,8 @@
       "cost_author_orcid": "0000-0003-0882-3426"
     },
     {
-      "apa": "Azevedo, A. I. (2023). Cooperatives and the Use of Artificial Intelligence: A Critical View. *Sustainability (Switzerland)*. https://doi.org/10.3390/su15010329",
-      "doi": "https://doi.org/10.3390/su15010329",
+      "apa": "Azevedo, A. I. (2023). Cooperatives and the Use of Artificial Intelligence: A Critical View. *SUSTAINABILITY*. https://doi.org/10.3390/SU15010329",
+      "doi": "https://doi.org/10.3390/SU15010329",
       "year": 2023,
       "cost_author": "Ana Isabel Azevedo",
       "cost_author_orcid": "0000-0003-0882-3426"
@@ -13204,6 +13603,13 @@
       "cost_author_orcid": "0000-0003-0882-3426"
     },
     {
+      "apa": "Azevedo, A. I. (2023). Exercício Guiado Microsoft Access. https://doi.org/10.5281/zenodo.8183473",
+      "doi": "https://doi.org/10.5281/zenodo.8183473",
+      "year": 2023,
+      "cost_author": "Ana Isabel Azevedo",
+      "cost_author_orcid": "0000-0003-0882-3426"
+    },
+    {
       "apa": "Azevedo, A. I. (2023). Grid Computing: Main Tools Identified in Scientific Research. *Iberian Conference on Information Systems and Technologies, CISTI*. https://doi.org/10.23919/CISTI58278.2023.10211778",
       "doi": "https://doi.org/10.23919/CISTI58278.2023.10211778",
       "year": 2023,
@@ -13211,7 +13617,7 @@
       "cost_author_orcid": "0000-0003-0882-3426"
     },
     {
-      "apa": "Azevedo, A. I. (2023). Integration of the technology acceptance model and the information systems success model in the analysis of Moodle's satisfaction and continuity of use. *International Journal of Information and Learning Technology*. https://doi.org/10.1108/IJILT-12-2022-0231",
+      "apa": "Azevedo, A. I. (2023). Integration of the technology acceptance model and the information systems success model in the analysis of Moodle's satisfaction and continuity of use. *INTERNATIONAL JOURNAL OF INFORMATION AND LEARNING TECHNOLOGY*. https://doi.org/10.1108/IJILT-12-2022-0231",
       "doi": "https://doi.org/10.1108/IJILT-12-2022-0231",
       "year": 2023,
       "cost_author": "Ana Isabel Azevedo",
@@ -13239,15 +13645,15 @@
       "cost_author_orcid": "0000-0003-0882-3426"
     },
     {
-      "apa": "Azevedo, A. I. (2023). The impact of COVID-19 on e-commerce: A systematic review of the literature on  the purchasing behavior of online retail consumers . *Dia do Investigador CEOS.PP | DICEOS23*. https://doi.org/10.56002/ceos.0084b ",
-      "doi": "https://doi.org/10.56002/ceos.0084b ",
+      "apa": "Azevedo, A. I. (2023). Towards a Digital Transformation Model for Service Cooperatives. *XVI Congress RulesCOOP*. https://doi.org/10.56002/ceos.0082b",
+      "doi": "https://doi.org/10.56002/ceos.0082b",
       "year": 2023,
       "cost_author": "Ana Isabel Azevedo",
       "cost_author_orcid": "0000-0003-0882-3426"
     },
     {
-      "apa": "Azevedo, A. I. (2023). Towards a Digital Transformation Model for Service Cooperatives. *XVI Congress RulesCOOP*. https://doi.org/10.56002/ceos.0082b",
-      "doi": "https://doi.org/10.56002/ceos.0082b",
+      "apa": "Azevedo, A. I. (2023). Vol. 3 (2023): Artigos dos alunos da edição 2023 do Mestrado em Negócio Eletrónico e alunos Erasmus. https://doi.org/10.56002/ceos.0128b",
+      "doi": "https://doi.org/10.56002/ceos.0128b",
       "year": 2023,
       "cost_author": "Ana Isabel Azevedo",
       "cost_author_orcid": "0000-0003-0882-3426"
@@ -13435,6 +13841,13 @@
       "cost_author_orcid": "0000-0002-7362-9163"
     },
     {
+      "apa": "Uddin, G. S. (2023). The role of uncertainty and sentiment for intraday volatility connectedness between oil and financial markets. https://doi.org/10.33119/kaewps2023095",
+      "doi": "https://doi.org/10.33119/kaewps2023095",
+      "year": 2023,
+      "cost_author": "Gazi Salah Uddin",
+      "cost_author_orcid": "0000-0002-5744-0192"
+    },
+    {
       "apa": "Uddin, G. S. (2023). Impact of crude oil volatility jumps on sustainable investments: Evidence from India. *Journal of Futures Markets*. https://doi.org/10.1002/fut.22442",
       "doi": "https://doi.org/10.1002/fut.22442",
       "year": 2023,
@@ -13517,6 +13930,20 @@
       "year": 2023,
       "cost_author": "Gizay DAVER",
       "cost_author_orcid": "0000-0001-5427-0741"
+    },
+    {
+      "apa": "Sengur, D. (2023). Bibliometric Analysis of Sustainable Leadership Using Visual Mapping Technique. *International Journal of Contemporary Educational Research*. https://doi.org/10.52380/ijcer.2023.10.3.551",
+      "doi": "https://doi.org/10.52380/ijcer.2023.10.3.551",
+      "year": 2023,
+      "cost_author": "Donus Sengur",
+      "cost_author_orcid": "0000-0002-8786-6557"
+    },
+    {
+      "apa": "Sengur, D. (2023). Using of MATLAB Statistics Toolbox for Data Analysis in Social Sciences with Chat GPT-3 prompts. *Turkish Journal of Science and Technology*. https://doi.org/10.55525/tjst.1301937",
+      "doi": "https://doi.org/10.55525/tjst.1301937",
+      "year": 2023,
+      "cost_author": "Donus Sengur",
+      "cost_author_orcid": "0000-0002-8786-6557"
     },
     {
       "apa": "Akyıldız, S. T. (2023). Turkish EFL Teachers’ Self-efficacy Levels in the Implementation of Self-Regulated Learning. *Disiplinlerarası Eğitim Araştırmaları Dergisi*. https://doi.org/10.57135/jier.1367235",
@@ -13692,6 +14119,13 @@
       "year": 2023,
       "cost_author": "Anxhela Kosta",
       "cost_author_orcid": "0000-0003-3751-5641"
+    },
+    {
+      "apa": "Lili, I. (2023). The use of smart devices (IOT) to monitor the air quality: a case study at the Faculty of Natural Sciences. *Ceur Workshop Proceedings*.",
+      "doi": null,
+      "year": 2023,
+      "cost_author": "Ilma Lili",
+      "cost_author_orcid": "0000-0001-9389-6894"
     },
     {
       "apa": "Şahin, B. Ş. (2023). Bankaların Finansal Karlılık Oranlarıyla Finansal Sağlamlık Göstergeleri İlişkisi: Türkiye’de Granger Nedensellik Analizi. *Maliye Finans Yazıları*. https://doi.org/10.33203/mfy.1192630",
@@ -16382,8 +16816,15 @@
       "cost_author_orcid": "0000-0002-3599-8371"
     },
     {
-      "apa": "Dörry, S. (2022). Luxembourg and Ireland in global financial networks: Analysing the changing structure of European investment funds. *Transactions of the Institute of British Geographers*. https://doi.org/10.1111/tran.12517",
-      "doi": "https://doi.org/10.1111/tran.12517",
+      "apa": "Dörry, S. (2022). Luxembourg and Ireland in global financial networks: Analysing the changing structure of European investment funds. *TRANSACTIONS OF THE INSTITUTE OF BRITISH GEOGRAPHERS*. https://doi.org/10.1111/TRAN.12517",
+      "doi": "https://doi.org/10.1111/TRAN.12517",
+      "year": 2022,
+      "cost_author": "Sabine Dörry",
+      "cost_author_orcid": "0000-0002-3599-8371"
+    },
+    {
+      "apa": "Dörry, S. (2022). The dark side of innovation in financial centres: legal designs and territorialities of law. *REGIONAL STUDIES*. https://doi.org/10.1080/00343404.2022.2107629",
+      "doi": "https://doi.org/10.1080/00343404.2022.2107629",
       "year": 2022,
       "cost_author": "Sabine Dörry",
       "cost_author_orcid": "0000-0002-3599-8371"
@@ -16564,15 +17005,15 @@
       "cost_author_orcid": "0000-0002-2936-951X"
     },
     {
-      "apa": "Bredin, D. (2022). Food Prices, Ethics and Forms of Speculation. *Journal of Business Ethics*. https://doi.org/10.1007/s10551-021-04842-z",
-      "doi": "https://doi.org/10.1007/s10551-021-04842-z",
+      "apa": "Bredin, D. (2022). COVID risk narratives: a computational linguistic approach to the econometric identification of narrative risk during a pandemic. *Digital Finance*. https://doi.org/10.1007/s42521-021-00045-3",
+      "doi": "https://doi.org/10.1007/s42521-021-00045-3",
       "year": 2022,
       "cost_author": "Don Bredin",
       "cost_author_orcid": "0000-0003-0018-4025"
     },
     {
-      "apa": "Bredin, D. (2022). COVID risk narratives: a computational linguistic approach to the econometric identification of narrative risk during a pandemic. *Digital Finance*. https://doi.org/10.1007/s42521-021-00045-3",
-      "doi": "https://doi.org/10.1007/s42521-021-00045-3",
+      "apa": "Bredin, D. (2022). Food Prices, Ethics and Forms of Speculation. *JOURNAL OF BUSINESS ETHICS*. https://doi.org/10.1007/S10551-021-04842-Z",
+      "doi": "https://doi.org/10.1007/S10551-021-04842-Z",
       "year": 2022,
       "cost_author": "Don Bredin",
       "cost_author_orcid": "0000-0003-0018-4025"
@@ -17383,7 +17824,7 @@
       "cost_author_orcid": "0000-0001-5095-5356"
     },
     {
-      "apa": "Óskarsdóttir, M. (2022). Analysis of Discussion Forum Interactions for Different Teaching Modalities based on Temporal Social Networks. *NetSciLA 2022 Workshop \"Networks and Learning Analytics: Addressing Educational Challenges\", NetSciLA 2022, Virtual, Online, 22/03/22*.",
+      "apa": "Óskarsdóttir, M. (2022). Analysis of discussion forum interactions for different teaching modalities based on temporal social networks. *NetSciLA 2022 Workshop \"Networks and Learning Analytics: Addressing Educational Challenges\", NetSciLA 2022, Virtual, Online, 22/03/22*.",
       "doi": null,
       "year": 2022,
       "cost_author": "María Óskarsdóttir",
@@ -17418,7 +17859,7 @@
       "cost_author_orcid": "0000-0001-5095-5356"
     },
     {
-      "apa": "Óskarsdóttir, M. (2022). Towards a Digital Sleep Diary Standard. *28th Americas Conference on Information Systems, AMCIS 2022*.",
+      "apa": "Óskarsdóttir, M. (2022). Towards a digital sleep diary standard. *28th Americas Conference on Information Systems, AMCIS 2022*.",
       "doi": null,
       "year": 2022,
       "cost_author": "María Óskarsdóttir",
@@ -17691,8 +18132,8 @@
       "cost_author_orcid": "0000-0001-6465-1097"
     },
     {
-      "apa": "TIDJANI, C. (2022). LES MÉCANISMES DE RÉPARTITION DES RISQUES DANS LES PARTENARIATS PUBLIC-PRIVÉ EN ALGÉRIE. *Les Cahiers du Cread*.",
-      "doi": null,
+      "apa": "TIDJANI, C. (2022). LES MÉCANISMES DE RÉPARTITION DES RISQUES DANS LES PARTENARIATS PUBLIC-PRIVÉ EN ALGÉRIE. *Les Cahiers du Cread*. https://doi.org/10.4314/CREAD.V38I4.7",
+      "doi": "https://doi.org/10.4314/CREAD.V38I4.7",
       "year": 2022,
       "cost_author": "Chemseddine TIDJANI",
       "cost_author_orcid": "0000-0002-1058-9520"
@@ -18293,22 +18734,29 @@
       "cost_author_orcid": "0000-0003-0336-5219"
     },
     {
-      "apa": "Akar, M. (2022). Analytical solutions of (2+1)-dimensional time conformable Schrödinger equation using improved sub-equation method. *Optik*. https://doi.org/10.1016/j.ijleo.2022.169660",
-      "doi": "https://doi.org/10.1016/j.ijleo.2022.169660",
+      "apa": "Akar, M. (2022). A generalization of Euler's formula in Clifford algebras. *MATHEMATICAL METHODS IN THE APPLIED SCIENCES*. https://doi.org/10.1002/MMA.8213",
+      "doi": "https://doi.org/10.1002/MMA.8213",
       "year": 2022,
       "cost_author": "Mutlu Akar",
       "cost_author_orcid": "0000-0003-3718-7449"
     },
     {
-      "apa": "Akar, M. (2022). A generalization of Euler's formula in Clifford algebras. *Mathematical Methods in the Applied Sciences*. https://doi.org/10.1002/mma.8213",
-      "doi": "https://doi.org/10.1002/mma.8213",
+      "apa": "Akar, M. (2022). Analytical solutions of (2+1)-dimensional time conformable Schrodinger equation using improved sub-equation method. *OPTIK*. https://doi.org/10.1016/J.IJLEO.2022.169660",
+      "doi": "https://doi.org/10.1016/J.IJLEO.2022.169660",
       "year": 2022,
       "cost_author": "Mutlu Akar",
       "cost_author_orcid": "0000-0003-3718-7449"
     },
     {
-      "apa": "Akar, M. (2022). Clifford algebra multivectors and kernels for melanoma classification. *Mathematical Methods in the Applied Sciences*. https://doi.org/10.1002/mma.8034",
-      "doi": "https://doi.org/10.1002/mma.8034",
+      "apa": "Akar, M. (2022). Clifford algebra multivectors and kernels for melanoma classification. *MATHEMATICAL METHODS IN THE APPLIED SCIENCES*. https://doi.org/10.1002/MMA.8034",
+      "doi": "https://doi.org/10.1002/MMA.8034",
+      "year": 2022,
+      "cost_author": "Mutlu Akar",
+      "cost_author_orcid": "0000-0003-3718-7449"
+    },
+    {
+      "apa": "Akar, M. (2022). NUMERICAL SOLUTIONS OF DIFFERENTIAL-ALGEBRAIC EQUATIONS (DAEs) USING LEGENDRE POLYNOMIALS APPROXIMATIONS. *JOURNAL OF SCIENCE AND ARTS*. https://doi.org/10.46939/J.SCI.ARTS-22.2-A17",
+      "doi": "https://doi.org/10.46939/J.SCI.ARTS-22.2-A17",
       "year": 2022,
       "cost_author": "Mutlu Akar",
       "cost_author_orcid": "0000-0003-3718-7449"
@@ -18727,6 +19175,13 @@
       "cost_author_orcid": "0000-0003-0882-3426"
     },
     {
+      "apa": "Azevedo, A. I. (2022). Dataset of the questionaries' responses. https://doi.org/10.5281/zenodo.7493061",
+      "doi": "https://doi.org/10.5281/zenodo.7493061",
+      "year": 2022,
+      "cost_author": "Ana Isabel Azevedo",
+      "cost_author_orcid": "0000-0003-0882-3426"
+    },
+    {
       "apa": "Azevedo, A. I. (2022). Diversidade e igualdade de género na investigação e ensino de sistemas de informação. *Sistemas de Informação nas Organizações - Diagnósticos e Prospetivas*.",
       "doi": null,
       "year": 2022,
@@ -18734,8 +19189,8 @@
       "cost_author_orcid": "0000-0003-0882-3426"
     },
     {
-      "apa": "Azevedo, A. I. (2022). Human Mobility Restrictions and COVID-19 Infection Rates: Analysis of Mobility Data and Coronavirus Spread in Poland and Portugal. *International Journal of Environmental Research and Public Health*. https://doi.org/10.3390/ijerph192114455",
-      "doi": "https://doi.org/10.3390/ijerph192114455",
+      "apa": "Azevedo, A. I. (2022). Human Mobility Restrictions and COVID-19 Infection Rates: Analysis of Mobility Data and Coronavirus Spread in Poland and Portugal. *INTERNATIONAL JOURNAL OF ENVIRONMENTAL RESEARCH AND PUBLIC HEALTH*. https://doi.org/10.3390/IJERPH192114455",
+      "doi": "https://doi.org/10.3390/IJERPH192114455",
       "year": 2022,
       "cost_author": "Ana Isabel Azevedo",
       "cost_author_orcid": "0000-0003-0882-3426"
@@ -18748,7 +19203,7 @@
       "cost_author_orcid": "0000-0003-0882-3426"
     },
     {
-      "apa": "Azevedo, A. I. (2022). Portuguese social solidarity cooperatives between recovery and resilience in the context of covid-19: preliminary results of the COOPVID Project. *CIRIEC-Espana Revista de Economia Publica, Social y Cooperativa*. https://doi.org/10.7203/CIRIEC-E.104.21486",
+      "apa": "Azevedo, A. I. (2022). Portuguese social solidarity cooperatives between recovery and resilience in the context of covid-19: preliminary results of the COOPVID Project. *CIRIEC-ESPANA REVISTA DE ECONOMIA PUBLICA SOCIAL Y COOPERATIVA*. https://doi.org/10.7203/CIRIEC-E.104.21486",
       "doi": "https://doi.org/10.7203/CIRIEC-E.104.21486",
       "year": 2022,
       "cost_author": "Ana Isabel Azevedo",
@@ -18769,7 +19224,7 @@
       "cost_author_orcid": "0000-0003-0882-3426"
     },
     {
-      "apa": "Azevedo, A. I. (2022). Teachers' and Students' Perception Regarding the Use of Moodle. *International Conference on Computer Supported Education, CSEDU - Proceedings*. https://doi.org/10.5220/0011121800003182",
+      "apa": "Azevedo, A. I. (2022). Teachers' and Students' Perception Regarding the Use of Moodle. *CSEDU: PROCEEDINGS OF THE 14TH INTERNATIONAL CONFERENCE ON COMPUTER SUPPORTED EDUCATION - VOL 1*. https://doi.org/10.5220/0011121800003182",
       "doi": "https://doi.org/10.5220/0011121800003182",
       "year": 2022,
       "cost_author": "Ana Isabel Azevedo",
@@ -18792,6 +19247,13 @@
     {
       "apa": "Azevedo, A. I. (2022). Transformação digital dos modelos de negócio e do trabalho. *Sistemas de Informação nas Organizações - Diagnósticos e Prospetivas*.",
       "doi": null,
+      "year": 2022,
+      "cost_author": "Ana Isabel Azevedo",
+      "cost_author_orcid": "0000-0003-0882-3426"
+    },
+    {
+      "apa": "Azevedo, A. I. (2022). Volume 2 dos Cadernos de Investigação do Mestrado em Negócio Eletrónico e alunos Erasmus. https://doi.org/10.56002/ceos.0127b",
+      "doi": "https://doi.org/10.56002/ceos.0127b",
       "year": 2022,
       "cost_author": "Ana Isabel Azevedo",
       "cost_author_orcid": "0000-0003-0882-3426"
@@ -19061,6 +19523,13 @@
       "year": 2022,
       "cost_author": "Gizay DAVER",
       "cost_author_orcid": "0000-0001-5427-0741"
+    },
+    {
+      "apa": "Sengur, D. (2022). EEG, EMG and ECG based Determination of Psychosocial Risk Levels in Teachers based on Wavelet Extreme Learning Machine Autoencoders. *Journal of Polytechnic*. https://doi.org/10.2339/POLITEKNIK.886593",
+      "doi": "https://doi.org/10.2339/POLITEKNIK.886593",
+      "year": 2022,
+      "cost_author": "Donus Sengur",
+      "cost_author_orcid": "0000-0002-8786-6557"
     },
     {
       "apa": "Akyıldız, S. T. (2022). Using WhatsApp to support EFL reading comprehension skills with Turkish early secondary learners. *The Language Learning Journal*. https://doi.org/10.1080/09571736.2020.1865433",
@@ -19847,8 +20316,8 @@
       "cost_author_orcid": "0000-0003-1323-1716"
     },
     {
-      "apa": "Roy, J. K. (2022). Evaluating the Return Volatility of  Cryptocurrency Market: An Econometrics  Modelling Method. *Acta Polytechnica Hungarica*.",
-      "doi": null,
+      "apa": "Roy, J. K. (2022). Evaluating the Return Volatility of Cryptocurrency Market: An Econometrics Modelling Method. *Acta Polytechnica Hungarica*. https://doi.org/10.12700/APH.19.5.2022.5.6",
+      "doi": "https://doi.org/10.12700/APH.19.5.2022.5.6",
       "year": 2022,
       "cost_author": "Jewel Kumar Roy",
       "cost_author_orcid": "0000-0002-9881-5915"
@@ -19978,6 +20447,13 @@
       "year": 2022,
       "cost_author": "Mehmet Fidan",
       "cost_author_orcid": "0000-0003-2883-9863"
+    },
+    {
+      "apa": "Bernard, F. S. (2022). Framing a Theory and Practice Roadmap for Crypto-Economic Intelligence Systems.",
+      "doi": null,
+      "year": 2022,
+      "cost_author": "Frédérik Sinan Bernard",
+      "cost_author_orcid": "0009-0000-4558-1417"
     },
     {
       "apa": "Durst, S. (2022). The impact of knowledge risk management on sustainability. *Journal of Knowledge Management*. https://doi.org/10.1108/jkm-09-2021-0691",
@@ -21233,7 +21709,7 @@
       "cost_author_orcid": "0000-0003-4807-1345"
     },
     {
-      "apa": "Iosifidis, A. (2021). Multilinear Compressive Learning. *IEEE Transactions on Neural Networks and Learning Systems *. https://doi.org/10.1109/TNNLS.2020.2984831",
+      "apa": "Iosifidis, A. (2021). Multilinear Compressive Learning. *IEEE Transactions on Neural Networks and Learning Systems*. https://doi.org/10.1109/TNNLS.2020.2984831",
       "doi": "https://doi.org/10.1109/TNNLS.2020.2984831",
       "year": 2021,
       "cost_author": "Alexandros Iosifidis",
@@ -21527,7 +22003,7 @@
       "cost_author_orcid": "0000-0003-4807-1345"
     },
     {
-      "apa": "Iosifidis, A. (2021). Hypersphere-Based Weight Imprinting for Few-Shot Learning on Embedded Devices. *IEEE Transactions on Neural Networks and Learning Systems *. https://doi.org/10.1109/TNNLS.2020.2979745",
+      "apa": "Iosifidis, A. (2021). Hypersphere-Based Weight Imprinting for Few-Shot Learning on Embedded Devices. *IEEE Transactions on Neural Networks and Learning Systems*. https://doi.org/10.1109/TNNLS.2020.2979745",
       "doi": "https://doi.org/10.1109/TNNLS.2020.2979745",
       "year": 2021,
       "cost_author": "Alexandros Iosifidis",
@@ -22071,13 +22547,6 @@
       "year": 2021,
       "cost_author": "Alla Petukhina",
       "cost_author_orcid": "0000-0001-5818-789X"
-    },
-    {
-      "apa": "Pele, D. T. (2021). Are cryptos becoming alternative assets?. *European Journal of Finance*. https://doi.org/10.1080/1351847X.2021.1960403",
-      "doi": "https://doi.org/10.1080/1351847X.2021.1960403",
-      "year": 2021,
-      "cost_author": "Daniel Traian Pele",
-      "cost_author_orcid": "0000-0002-5891-5495"
     },
     {
       "apa": "Pele, D. T. (2021). Evolution of Public Health Expenditure Financed by the Romanian Social Health Insurance Scheme From 1999 to 2019. *Frontiers in Public Health*. https://doi.org/10.3389/fpubh.2021.795869",
@@ -22808,15 +23277,15 @@
       "cost_author_orcid": "0000-0002-7576-2064"
     },
     {
-      "apa": "Bredin, D. (2021). Forecasting WTI crude oil futures returns: Does the term structure help?. *Energy Economics*. https://doi.org/10.1016/j.eneco.2021.105350",
-      "doi": "https://doi.org/10.1016/j.eneco.2021.105350",
+      "apa": "Bredin, D. (2021). Forecasting WTI crude oil futures returns: Does the term structure help?. *ENERGY ECONOMICS*. https://doi.org/10.1016/J.ENECO.2021.105350",
+      "doi": "https://doi.org/10.1016/J.ENECO.2021.105350",
       "year": 2021,
       "cost_author": "Don Bredin",
       "cost_author_orcid": "0000-0003-0018-4025"
     },
     {
-      "apa": "Bredin, D. (2021). Is British output growth related to its uncertainty? Evidence using eight centuries of data. *Scottish Journal of Political Economy*. https://doi.org/10.1111/sjpe.12270",
-      "doi": "https://doi.org/10.1111/sjpe.12270",
+      "apa": "Bredin, D. (2021). Is British output growth related to its uncertainty? Evidence using eight centuries of data. *SCOTTISH JOURNAL OF POLITICAL ECONOMY*. https://doi.org/10.1111/SJPE.12270",
+      "doi": "https://doi.org/10.1111/SJPE.12270",
       "year": 2021,
       "cost_author": "Don Bredin",
       "cost_author_orcid": "0000-0003-0018-4025"
@@ -23410,14 +23879,14 @@
       "cost_author_orcid": "0000-0001-5095-5356"
     },
     {
-      "apa": "Óskarsdóttir, M. (2021). Analysis of Tainted Transactions in the Bitcoin Blockchain Transaction Network. *Complex Networks and Their Applications IX - Volume 2, Proceedings of the Ninth International Conference on Complex Networks and Their Applications COMPLEX NETWORKS 2020*. https://doi.org/10.1007/978-3-030-65351-4_46",
+      "apa": "Óskarsdóttir, M. (2021). Analysis of tainted transactions in the bitcoin blockchain transaction network. *Complex Networks and Their Applications IX - Volume 2, Proceedings of the Ninth International Conference on Complex Networks and Their Applications COMPLEX NETWORKS 2020*. https://doi.org/10.1007/978-3-030-65351-4_46",
       "doi": "https://doi.org/10.1007/978-3-030-65351-4_46",
       "year": 2021,
       "cost_author": "María Óskarsdóttir",
       "cost_author_orcid": "0000-0001-5095-5356"
     },
     {
-      "apa": "Óskarsdóttir, M. (2021). Gaining Insights on Student Course Selection in Higher Education with Community Detection. *Proceedings of the 14th International Conference on Educational Data Mining, EDM 2021*.",
+      "apa": "Óskarsdóttir, M. (2021). Gaining insights on student course selection in higher education with community detection. *Proceedings of the 14th International Conference on Educational Data Mining, EDM 2021*.",
       "doi": null,
       "year": 2021,
       "cost_author": "María Óskarsdóttir",
@@ -24145,6 +24614,13 @@
       "cost_author_orcid": "0000-0002-1206-6424"
     },
     {
+      "apa": "Xhumari, E. (2021). A review of web crawling approaches. *Ceur Workshop Proceedings*.",
+      "doi": null,
+      "year": 2021,
+      "cost_author": "Elda Xhumari",
+      "cost_author_orcid": "0000-0002-1206-6424"
+    },
+    {
       "apa": "Ozcan, A. (2021). Energy Load Forecasting Using a Dual-Stage Attention-Based Recurrent Neural Network. *Sensors*. https://doi.org/10.3390/s21217115",
       "doi": "https://doi.org/10.3390/s21217115",
       "year": 2021,
@@ -24341,13 +24817,6 @@
       "cost_author_orcid": "0000-0003-0857-0764"
     },
     {
-      "apa": "ALKAN, A. (2021). Evaluation of medical specialties in terms of gender. *Cukurova Medical Journal*. https://doi.org/10.17826/CUMJ.906459",
-      "doi": "https://doi.org/10.17826/CUMJ.906459",
-      "year": 2021,
-      "cost_author": "Ahmet ALKAN",
-      "cost_author_orcid": "0000-0003-0857-0764"
-    },
-    {
       "apa": "ALKAN, A. (2021). Frontal cortex neuron type classification with deep learning and recurrence plot. *Traitement du Signal*. https://doi.org/10.18280/ts.380327",
       "doi": "https://doi.org/10.18280/ts.380327",
       "year": 2021,
@@ -24476,6 +24945,13 @@
     {
       "apa": "Akar, M. (2021). The Essentials of Clifford Algebras with Maple Programming. *Sakarya University Journal of Science*. https://doi.org/10.16984/saufenbilder.869402",
       "doi": "https://doi.org/10.16984/saufenbilder.869402",
+      "year": 2021,
+      "cost_author": "Mutlu Akar",
+      "cost_author_orcid": "0000-0003-3718-7449"
+    },
+    {
+      "apa": "Akar, M. (2021). HOLDITCH-TYPE THEOREMS FOR THE POLAR MOMENT OF INERTIA UNDER THE 1-PARAMETER CLOSED PLANAR HOMOTHETIC MOTION. *JOURNAL OF SCIENCE AND ARTS*. https://doi.org/10.46939/J.SCI.ARTS-21.2-A01",
+      "doi": "https://doi.org/10.46939/J.SCI.ARTS-21.2-A01",
       "year": 2021,
       "cost_author": "Mutlu Akar",
       "cost_author_orcid": "0000-0003-3718-7449"
@@ -24866,13 +25342,6 @@
       "cost_author_orcid": "0000-0001-7316-9796"
     },
     {
-      "apa": "Azevedo, A. I. (2021). Escola de Verão em Transformação Digital -Dimensões Organizacionais e Societais. *Fórum Interno P.PORTO*.",
-      "doi": null,
-      "year": 2021,
-      "cost_author": "Ana Isabel Azevedo",
-      "cost_author_orcid": "0000-0003-0882-3426"
-    },
-    {
       "apa": "Azevedo, A. I. (2021). Transformação Digital - Uma inevitabilidade para as organizações cooperativas.",
       "doi": null,
       "year": 2021,
@@ -24887,6 +25356,13 @@
       "cost_author_orcid": "0000-0003-0882-3426"
     },
     {
+      "apa": "Azevedo, A. I. (2021). Cadernos de Investigação do Mestrado em Negócio Eletrónico. https://doi.org/10.56002/ceos.0125b",
+      "doi": "https://doi.org/10.56002/ceos.0125b",
+      "year": 2021,
+      "cost_author": "Ana Isabel Azevedo",
+      "cost_author_orcid": "0000-0003-0882-3426"
+    },
+    {
       "apa": "Azevedo, A. I. (2021). Covid-19 as the trigger for digital transformation: The case of the bicycle industry in Portugal. *Cadernos de Investigação do Mestrado em Negócio Eletrónico*. https://doi.org/10.56002/ceos.0025_cimne_1_1",
       "doi": "https://doi.org/10.56002/ceos.0025_cimne_1_1",
       "year": 2021,
@@ -24894,15 +25370,15 @@
       "cost_author_orcid": "0000-0003-0882-3426"
     },
     {
-      "apa": "Azevedo, A. I. (2021). Data Mining, Business Intelligence, Grid and Utility Computing: A Bibliometric Review of the Literature from 2015 to 2020. *International Conference on Enterprise Information Systems, ICEIS - Proceedings*.",
-      "doi": null,
+      "apa": "Azevedo, A. I. (2021). Data Mining, Business Intelligence, Grid and Utility Computing: A Bibliometric Review of the Literature from 2015 to 2020. *PROCEEDINGS OF THE 23RD INTERNATIONAL CONFERENCE ON ENTERPRISE INFORMATION SYSTEMS (ICEIS 2021), VOL 1*. https://doi.org/10.5220/0010527303670373",
+      "doi": "https://doi.org/10.5220/0010527303670373",
       "year": 2021,
       "cost_author": "Ana Isabel Azevedo",
       "cost_author_orcid": "0000-0003-0882-3426"
     },
     {
-      "apa": "Azevedo, A. I. (2021). Designing and Implementing a Dashboard with Key Performance Indicators for a Higher Education Institution. *International Conference on Computer Supported Education, CSEDU - Proceedings*.",
-      "doi": null,
+      "apa": "Azevedo, A. I. (2021). Designing and Implementing a Dashboard with Key Performance Indicators for a Higher Education Institution. *CSEDU: PROCEEDINGS OF THE 13TH INTERNATIONAL CONFERENCE ON COMPUTER SUPPORTED EDUCATION - VOL 1*. https://doi.org/10.5220/0010539501650172",
+      "doi": "https://doi.org/10.5220/0010539501650172",
       "year": 2021,
       "cost_author": "Ana Isabel Azevedo",
       "cost_author_orcid": "0000-0003-0882-3426"
@@ -24952,6 +25428,13 @@
     {
       "apa": "Azevedo, A. I. (2021). Special Issue: Learning Analytics: Understanding, Optimizing and Impacts. *International Journal of Information and Learning Technology*.",
       "doi": null,
+      "year": 2021,
+      "cost_author": "Ana Isabel Azevedo",
+      "cost_author_orcid": "0000-0003-0882-3426"
+    },
+    {
+      "apa": "Azevedo, A. I. (2021). Vol. 1 (2021): Artigos dos alunos da edição 2021 do Mestrado em Negócio Eletrónico. https://doi.org/10.56002/ceos.0126b",
+      "doi": "https://doi.org/10.56002/ceos.0126b",
       "year": 2021,
       "cost_author": "Ana Isabel Azevedo",
       "cost_author_orcid": "0000-0003-0882-3426"
@@ -25403,6 +25886,13 @@
       "year": 2021,
       "cost_author": "Gizay DAVER",
       "cost_author_orcid": "0000-0001-5427-0741"
+    },
+    {
+      "apa": "Sengur, D. (2021). KOVİD-19 Salgını Sırasında Öğrencilerin Öğrenme Alışkanlıklarının Schur Ayrıştırma Tabanlı Dalgacık Aşırı Öğrenme Makineleri ile Tahmini. *International Journal of Pure and Applied Sciences*. https://doi.org/10.29132/ijpas.868021",
+      "doi": "https://doi.org/10.29132/ijpas.868021",
+      "year": 2021,
+      "cost_author": "Donus Sengur",
+      "cost_author_orcid": "0000-0002-8786-6557"
     },
     {
       "apa": "Akyıldız, S. T. (2021). Examining Prospective Teachers’ Metacognitive Learning Strategies and Self-Regulated Online Learning Levels During Covid-19 Pandemic. *International Journal of Contemporary Educational Research*. https://doi.org/10.33200/ijcer.912897",
@@ -26028,7 +26518,7 @@
       "cost_author_orcid": "0000-0001-5227-2014"
     },
     {
-      "apa": "Roy, J. K. (2021). Global Financial Crisis in 21<sup>st</sup>Century: A Brief Analysis of Stock Exchanges. *Proceedings of 2nd IEEE International Conference on Computational Intelligence and Knowledge Economy, ICCIKE 2021*. https://doi.org/10.1109/ICCIKE51210.2021.9410680",
+      "apa": "Roy, J. K. (2021). Global Financial Crisis in 21stCentury: A Brief Analysis of Stock Exchanges. *Proceedings of 2nd IEEE International Conference on Computational Intelligence and Knowledge Economy Iccike 2021*. https://doi.org/10.1109/ICCIKE51210.2021.9410680",
       "doi": "https://doi.org/10.1109/ICCIKE51210.2021.9410680",
       "year": 2021,
       "cost_author": "Jewel Kumar Roy",
@@ -26665,7 +27155,7 @@
       "cost_author_orcid": "0000-0003-0451-0529"
     },
     {
-      "apa": "Rodrigo, G. (2020). Theory for the FCC-ee. *11th FCC-ee workshop*. https://doi.org/10.23731/CYRM-2020-003",
+      "apa": "Rodrigo, G. (2020). Theory for the FCC-ee. *11th FCC-ee Workshop*. https://doi.org/10.23731/CYRM-2020-003",
       "doi": "https://doi.org/10.23731/CYRM-2020-003",
       "year": 2020,
       "cost_author": "German Rodrigo",
@@ -27358,14 +27848,14 @@
       "cost_author_orcid": "0000-0003-4807-1345"
     },
     {
-      "apa": "Iosifidis, A. (2020). Deep Adaptive Input Normalization for Time Series Forecasting. *IEEE Transactions on Neural Networks and Learning Systems *. https://doi.org/10.1109/TNNLS.2019.2944933",
+      "apa": "Iosifidis, A. (2020). Deep Adaptive Input Normalization for Time Series Forecasting. *IEEE Transactions on Neural Networks and Learning Systems*. https://doi.org/10.1109/TNNLS.2019.2944933",
       "doi": "https://doi.org/10.1109/TNNLS.2019.2944933",
       "year": 2020,
       "cost_author": "Alexandros Iosifidis",
       "cost_author_orcid": "0000-0003-4807-1345"
     },
     {
-      "apa": "Iosifidis, A. (2020). Using Deep Learning for price prediction by exploiting stationary limit order book features. *Applied Soft Computing Journal*. https://doi.org/10.1016/j.asoc.2020.106401",
+      "apa": "Iosifidis, A. (2020). Using Deep Learning for price prediction by exploiting stationary limit order book features. *Applied Soft Computing*. https://doi.org/10.1016/j.asoc.2020.106401",
       "doi": "https://doi.org/10.1016/j.asoc.2020.106401",
       "year": 2020,
       "cost_author": "Alexandros Iosifidis",
@@ -27379,7 +27869,7 @@
       "cost_author_orcid": "0000-0003-4807-1345"
     },
     {
-      "apa": "Iosifidis, A. (2020). Heterogeneous Multilayer Generalized Operational Perceptron. *IEEE Transactions on Neural Networks and Learning Systems *. https://doi.org/10.1109/TNNLS.2019.2914082",
+      "apa": "Iosifidis, A. (2020). Heterogeneous Multilayer Generalized Operational Perceptron. *IEEE Transactions on Neural Networks and Learning Systems*. https://doi.org/10.1109/TNNLS.2019.2914082",
       "doi": "https://doi.org/10.1109/TNNLS.2019.2914082",
       "year": 2020,
       "cost_author": "Alexandros Iosifidis",
@@ -28422,6 +28912,20 @@
       "cost_author_orcid": "0000-0002-3599-8371"
     },
     {
+      "apa": "Dörry, S. (2020). Postwachstum finanzieren? Grüne Finanzprodukte für veränderte Produktionslogiken. *Postwachstumsgeographien*. https://doi.org/10.1515/9783839451809",
+      "doi": "https://doi.org/10.1515/9783839451809",
+      "year": 2020,
+      "cost_author": "Sabine Dörry",
+      "cost_author_orcid": "0000-0002-3599-8371"
+    },
+    {
+      "apa": "Dörry, S. (2020). The craft of weakening the prospects for human fulfilment and wellbeing. *ENVIRONMENT AND PLANNING A-ECONOMY AND SPACE*.",
+      "doi": null,
+      "year": 2020,
+      "cost_author": "Sabine Dörry",
+      "cost_author_orcid": "0000-0002-3599-8371"
+    },
+    {
       "apa": "Polzin, F. (2020). How to finance the transition to low-carbon energy in Europe?. *Energy Policy*. https://doi.org/10.1016/j.enpol.2020.111863",
       "doi": "https://doi.org/10.1016/j.enpol.2020.111863",
       "year": 2020,
@@ -28723,8 +29227,8 @@
       "cost_author_orcid": "0000-0003-0018-4025"
     },
     {
-      "apa": "Bredin, D. (2020). The investment behavior of Qualified Foreign Institutional Investors in China. *Journal of Multinational Financial Management*. https://doi.org/10.1016/j.mulfin.2020.100614",
-      "doi": "https://doi.org/10.1016/j.mulfin.2020.100614",
+      "apa": "Bredin, D. (2020). The investment behavior of Qualified Foreign Institutional Investors in China. *JOURNAL OF MULTINATIONAL FINANCIAL MANAGEMENT*. https://doi.org/10.1016/J.MULFIN.2020.100614",
+      "doi": "https://doi.org/10.1016/J.MULFIN.2020.100614",
       "year": 2020,
       "cost_author": "Don Bredin",
       "cost_author_orcid": "0000-0003-0018-4025"
@@ -29311,7 +29815,7 @@
       "cost_author_orcid": "0000-0001-5095-5356"
     },
     {
-      "apa": "Óskarsdóttir, M. (2020). Mining Behavioural Patterns in Urban Mobility Sequences Using Foursquare Check-in Data from Tokyo. *Complex Networks and Their Applications VIII - Volume 2 Proceedings of the 8th International Conference on Complex Networks and Their Applications COMPLEX NETWORKS 2019*. https://doi.org/10.1007/978-3-030-36683-4_74",
+      "apa": "Óskarsdóttir, M. (2020). Mining behavioural patterns in urban mobility sequences using foursquare check-in data from Tokyo. *Complex Networks and Their Applications VIII - Volume 2 Proceedings of the 8th International Conference on Complex Networks and Their Applications COMPLEX NETWORKS 2019*. https://doi.org/10.1007/978-3-030-36683-4_74",
       "doi": "https://doi.org/10.1007/978-3-030-36683-4_74",
       "year": 2020,
       "cost_author": "María Óskarsdóttir",
@@ -30452,8 +30956,8 @@
       "cost_author_orcid": "0000-0001-7316-9796"
     },
     {
-      "apa": "Azevedo, A. I. (2020). Correlation between the spread of covid-19 and the interest in personal protective measures in poland and portugal. *Healthcare (Switzerland)*. https://doi.org/10.3390/healthcare8030203",
-      "doi": "https://doi.org/10.3390/healthcare8030203",
+      "apa": "Azevedo, A. I. (2020). Correlation between the Spread of COVID-19 and the Interest in Personal Protective Measures in Poland and Portugal. *Healthcare*. https://doi.org/10.3390/HEALTHCARE8030203",
+      "doi": "https://doi.org/10.3390/HEALTHCARE8030203",
       "year": 2020,
       "cost_author": "Ana Isabel Azevedo",
       "cost_author_orcid": "0000-0003-0882-3426"
@@ -30487,7 +30991,7 @@
       "cost_author_orcid": "0000-0003-0882-3426"
     },
     {
-      "apa": "Azevedo, A. I. (2020). Streaming services consumer behaviour: A netflix user case study in brazil and portugal. *ICETE 2020 - Proceedings of the 17th International Joint Conference on e-Business and Telecommunications*. https://doi.org/10.5220/0010014801730180",
+      "apa": "Azevedo, A. I. (2020). Streaming Services Consumer Behaviour: A Netflix User Case Study in Brazil and Portugal. *ICE-B: PROCEEDINGS OF THE 17TH INTERNATIONAL JOINT CONFERENCE ON E-BUSINESS AND TELECOMMUNICATIONS, VOL 3: ICE-B*. https://doi.org/10.5220/0010014801730180",
       "doi": "https://doi.org/10.5220/0010014801730180",
       "year": 2020,
       "cost_author": "Ana Isabel Azevedo",
@@ -30940,6 +31444,20 @@
       "year": 2020,
       "cost_author": "Gizay DAVER",
       "cost_author_orcid": "0000-0001-5427-0741"
+    },
+    {
+      "apa": "Sengur, D. (2020). Öğretmen Performans Değerlendirmesine İlişkin Görüşlerin İncelenmesi. *SDU International Journal of Educational Studies*. https://doi.org/10.33710/sduijes.639961",
+      "doi": "https://doi.org/10.33710/sduijes.639961",
+      "year": 2020,
+      "cost_author": "Donus Sengur",
+      "cost_author_orcid": "0000-0002-8786-6557"
+    },
+    {
+      "apa": "Sengur, D. (2020). Efficient approach for EEG-based emotion recognition. *Electronics Letters*. https://doi.org/10.1049/EL.2020.2685",
+      "doi": "https://doi.org/10.1049/EL.2020.2685",
+      "year": 2020,
+      "cost_author": "Donus Sengur",
+      "cost_author_orcid": "0000-0002-8786-6557"
     },
     {
       "apa": "Akyıldız, S. T. (2020). Üniversite Öğrencilerinin Eleştirel Düşünme Engellerinin Bazı Değişkenler Açısından İncelenmesi (Fırat Üniversitesi Örneği). *The Journal of International Lingual Social and Educational Sciences*. https://doi.org/10.34137/jilses.790840",
